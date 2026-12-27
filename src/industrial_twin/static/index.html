@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#E9EDF1">
+  <title>ForgeTwin Studio 0.4 • Industrial Twin Workbench</title>
+  <link href="/app.css" rel="stylesheet">
+<link rel="stylesheet" href="/navigation_v050.css"><link rel="stylesheet" href="/industrial_theme_v066.css">
+</head>
+<body>
+<div id="shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">F<span>✳</span></div><div><strong>FORGETWIN</strong><small>INDUSTRIAL DIGITAL TWIN</small></div></div>
+    <div class="nav-section-label">3D ENGINEERING</div><a class="nav-link" href="/robot-studio"><span class="nav-icon">⌁</span><span><strong>Robot Programming Studio v0.29</strong><small>6D robot paths · proxy collision · reach cloud</small></span></a><a class="nav-link" href="/robotpaths"><span class="nav-icon">⌁</span><span><strong>Cobot Path Studio</strong><small>IK · waypoint planning · scenario comparison</small></span></a><a class="nav-link" href="/world3d" style="text-decoration:none;color:var(--ft-accent-text);border:1px solid var(--ft-line);background:var(--ft-panel);"><span class="nav-icon">⬡</span><span><strong>3D Factory World</strong><small>Full WebGL scene • CAD-like equipment</small></span></a><div class="nav-section-label">WORKSPACES</div>
+    <nav id="navigation" aria-label="Workspaces">
+      <button class="nav-link active" data-mode="monitor"><span class="nav-icon">◉</span><span><strong>Live Monitoring</strong><small>Synthetic operational stream</small></span></button>
+      <button class="nav-link" data-mode="simulation"><span class="nav-icon">⬡</span><span><strong>Simulation</strong><small>Deterministic production</small></span></button>
+      <button class="nav-link" data-mode="hybrid"><span class="nav-icon">⇄</span><span><strong>Hybrid Analysis</strong><small>Compare independent runs</small></span></button>
+      <button class="nav-link" data-mode="commissioning"><span class="nav-icon">☷</span><span><strong>Virtual Commissioning</strong><small>Isolated controller tests</small></span></button>
+      <div class="nav-section-label nav-tool-heading">ENGINEERING TOOLS</div>
+      <button class="nav-link" data-mode="layout"><span class="nav-icon">▦</span><span><strong>Facility Designer</strong><small>Plan-view layout editing</small></span></button>
+    </nav>
+    <div class="nav-section-label">SYSTEM</div>
+    <div class="sidebar-info"><div class="dot-online"></div><span>Local pilot environment</span></div>
+    <div class="sidebar-info"><span class="nav-icon">▣</span><span>Python + SQLite • Offline</span></div>
+    <div class="sidebar-bottom"><div class="safety-label">ISOLATED DIGITAL TWIN PILOT</div><p>No PLC connection, certified safety control or physically validated predictions.</p><div class="version">FORGETWIN WORKBENCH / 0.14.0</div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><div class="eyebrow" id="breadcrumb">WORKSPACE / LIVE MONITORING</div><h1 id="page-title">Production Overview</h1><p class="subtitle" id="page-description">Observe a source-tagged synthetic production stream in real time.</p></div><div class="top-status"><span class="pill source">SOURCE: SIMULATED</span><span class="pill workspace-pill">NO PLC WRITES</span><span class="pill" id="serviceStatus">CONNECTING</span></div></header>
+    <div class="main-content">
+      <div class="workbench-bar"><div class="workbench-environment"><span class="env-pulse"></span><span>HALL 01</span><span class="workbench-separator">/</span><strong>SYNTHETIC DIGITAL TWIN</strong><span class="env-safe">OFFLINE · NO PLC OUTPUTS</span></div><div class="workbench-actions"><span id="runSlug" class="run-slug">INITIALIZING</span><button id="commandButton" type="button" class="command-button" title="Open command palette">⌕ Search commands <kbd>Ctrl K</kbd></button></div></div>
+      <section class="metrics" id="metrics" aria-label="Operational KPIs">
+        <div class="metric"><label>FINISHED PARTS</label><strong id="metricDelivered">—</strong><span id="metricCreated">Created —</span></div>
+        <div class="metric"><label>THROUGHPUT / HOUR</label><strong id="metricThroughput">—</strong><span>Virtual simulation rate</span></div>
+        <div class="metric"><label>WORK IN PROGRESS</label><strong id="metricWip">—</strong><span>Inventory conservation enabled</span></div>
+        <div class="metric"><label>MEAN CYCLE TIME</label><strong id="metricCycle">—</strong><span>Virtual seconds per completed part</span></div>
+      </section>
+      <section class="workspace-grid">
+        <div class="scene-card">
+          <div class="card-header"><div><h2>Hall 01 <span class="subhead">/ Factory Scene</span></h2><p>Seven generic equipment assets · Interactive 3D projection</p></div><div class="scene-tools"><button id="resetCamera" title="Reset view">Reset View</button><span class="scene-clock" id="virtualClock">T+0000s</span></div></div>
+          <div class="canvas-wrap"><canvas id="scene" tabindex="0" role="img" aria-label="Interactive isometric 3D scene of the generic production cell. Drag to orbit, scroll to zoom, click equipment to inspect."></canvas><div class="canvas-hint">Drag to orbit · Scroll to zoom · Select equipment</div><div class="legend"><span><i class="legend-dot run"></i> Active</span><span><i class="legend-dot idle"></i> Idle</span><span><i class="legend-dot alarm"></i> Fault / Blocked</span></div></div>
+          <div class="scene-footer"><div><span class="footer-tag">COORDINATE SYSTEM</span> Right-handed · Z-up · SI units</div><div id="frameStatus">Awaiting simulation state</div></div>
+        </div>
+        <div class="inspect-card"><div class="card-header"><div><h2>Asset Inspector</h2><p>Live virtual-state details</p></div><div class="inspector-icon">◈</div></div><div id="assetInfo"><p class="muted">Select a machine in the 3D scene or asset list.</p></div><div class="asset-list-title">ASSETS <span id="assetCount">0</span></div><div class="asset-list" id="assetList"></div></div>
+      </section>
+      <section id="modeContent" class="mode-content" aria-live="polite"></section>
+      <section id="analyticsPanel" class="analytics-grid" aria-label="Engineering insights"></section>
+      <section class="bottom-grid">
+        <div class="panel"><div class="card-header"><div><h2>Event Timeline</h2><p>Source-tagged simulated events · recent 100</p></div><a href="/api/v1/events.csv" id="csvLink" class="secondary-link" download>Export CSV ↗</a></div><div class="event-filter-row"><label class="sr-only" for="eventSearch">Filter events</label><input id="eventSearch" type="search" placeholder="Filter by event, machine, part ID…" autocomplete="off"><span id="eventMatches" class="tiny-counter"></span></div><div id="eventList" class="event-list"></div></div>
+        <div class="panel"><div class="card-header"><div><h2>Engineering Status</h2><p>Demonstrator scope and integrity</p></div></div><div id="engineeringPanel"></div></div>
+      </section>
+      <p style="margin:16px 0;padding:14px;border:1px solid var(--ft-line);border-radius:4px;background:var(--ft-panel);"><a href="/fries" style="color:var(--ft-accent-text);font-weight:700;text-decoration:none;">🍟 Open the new complete French Fries 3D Factory World →</a></p><footer class="footer">ForgeTwin is an open-source reference pilot · Not a safety system · No real physical equipment connected</footer>
+    </div>
+  </main>
+</div>
+<div id="notice" role="status" aria-live="polite"></div>
+<script src="/app.js" defer></script>
+<script src="/studio.js" defer></script>
+<script src="/pro.js" defer></script>
+<a href="/manufacturing" style="position:fixed;bottom:12px;right:12px;padding:9px 15px;background:var(--ft-panel);color:var(--ft-accent-text);border:1px solid var(--ft-line);border-radius:4px;text-decoration:none;z-index:9000;font:12px system-ui;">▦ CAM · Gantry · Analytics</a><script src="/navigation_v050.js" defer></script><script src="/industrial_interaction_v066.js"></script></body>
+</html>

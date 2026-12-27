@@ -1,0 +1,154 @@
+{
+  "assets": [
+    {
+      "id": "kuka_kr210",
+      "name": "KUKA KR 210 R2700-2",
+      "category": "Heavy Robots",
+      "footprint_m": [
+        7.0,
+        7.0
+      ],
+      "nominal_height_m": 3.7,
+      "model_path": "res://assets/models/kuka_kr210.glb",
+      "accuracy": "SCHEMATIC_ONLY",
+      "payload_kg": 210,
+      "reach_m": 2.701,
+      "axes": 6
+    },
+    {
+      "id": "kuka_kr500",
+      "name": "KUKA KR 500 R2830",
+      "category": "Heavy Robots",
+      "footprint_m": [
+        7.0,
+        7.0
+      ],
+      "nominal_height_m": 3.7,
+      "model_path": "res://assets/models/kuka_kr500.glb",
+      "accuracy": "SCHEMATIC_ONLY",
+      "payload_kg": 500,
+      "reach_m": 2.826,
+      "axes": 6
+    },
+    {
+      "id": "kuka_titan",
+      "name": "KUKA KR 1000 titan",
+      "category": "Heavy Robots",
+      "footprint_m": [
+        8.0,
+        8.0
+      ],
+      "nominal_height_m": 3.7,
+      "model_path": "res://assets/models/kuka_titan.glb",
+      "accuracy": "SCHEMATIC_ONLY",
+      "payload_kg": 1000,
+      "reach_m": 3.202,
+      "axes": 6
+    },
+    {
+      "id": "abb_irb6700",
+      "name": "ABB IRB 6700-235/2.65",
+      "category": "Heavy Robots",
+      "footprint_m": [
+        7.0,
+        7.0
+      ],
+      "nominal_height_m": 3.7,
+      "model_path": "res://assets/models/abb_irb6700.glb",
+      "accuracy": "SCHEMATIC_ONLY",
+      "payload_kg": 235,
+      "reach_m": 2.65,
+      "axes": 6
+    },
+    {
+      "id": "abb_irb8700",
+      "name": "ABB IRB 8700-800/3.50",
+      "category": "Heavy Robots",
+      "footprint_m": [
+        8.5,
+        8.5
+      ],
+      "nominal_height_m": 3.7,
+      "model_path": "res://assets/models/abb_irb8700.glb",
+      "accuracy": "SCHEMATIC_ONLY",
+      "payload_kg": 800,
+      "reach_m": 3.5,
+      "axes": 6
+    },
+    {
+      "id": "fanuc_m900",
+      "name": "FANUC M-900iB/360",
+      "category": "Heavy Robots",
+      "footprint_m": [
+        7.0,
+        7.0
+      ],
+      "nominal_height_m": 3.7,
+      "model_path": "res://assets/models/fanuc_m900.glb",
+      "accuracy": "SCHEMATIC_ONLY",
+      "payload_kg": 360,
+      "reach_m": 2.655,
+      "axes": 6
+    },
+    {
+      "id": "fanuc_m2000",
+      "name": "FANUC M-2000iA/900L",
+      "category": "Heavy Robots",
+      "footprint_m": [
+        11.0,
+        11.0
+      ],
+      "nominal_height_m": 3.7,
+      "model_path": "res://assets/models/fanuc_m2000.glb",
+      "accuracy": "SCHEMATIC_ONLY",
+      "payload_kg": 900,
+      "reach_m": 4.683,
+      "axes": 6
+    },
+    {
+      "id": "fanuc_m410",
+      "name": "FANUC M-410iC/315",
+      "category": "Heavy Robots",
+      "footprint_m": [
+        8.0,
+        8.0
+      ],
+      "nominal_height_m": 3.7,
+      "model_path": "res://assets/models/fanuc_m410.glb",
+      "accuracy": "SCHEMATIC_ONLY",
+      "payload_kg": 315,
+      "reach_m": 3.143,
+      "axes": 4
+    },
+    {
+      "id": "yaskawa_gp225",
+      "name": "Yaskawa Motoman GP225",
+      "category": "Heavy Robots",
+      "footprint_m": [
+        7.0,
+        7.0
+      ],
+      "nominal_height_m": 3.7,
+      "model_path": "res://assets/models/yaskawa_gp225.glb",
+      "accuracy": "SCHEMATIC_ONLY",
+      "payload_kg": 225,
+      "reach_m": 2.702,
+      "axes": 6
+    },
+    {
+      "id": "kawasaki_bx200l",
+      "name": "Kawasaki BX200L",
+      "category": "Heavy Robots",
+      "footprint_m": [
+        6.5,
+        6.5
+      ],
+      "nominal_height_m": 3.7,
+      "model_path": "res://assets/models/kawasaki_bx200l.glb",
+      "accuracy": "SCHEMATIC_ONLY",
+      "payload_kg": 200,
+      "reach_m": 2.597,
+      "axes": 6
+    }
+  ]
+}

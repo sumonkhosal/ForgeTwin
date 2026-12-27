@@ -1,0 +1,25 @@
+{
+  "schema_version": "forgetwin-gantry-additions-1",
+  "assets": [
+    {
+      "id": "overhead_xyz_gantry_v013",
+      "name": "Overhead XYZ Gantry \u00b7 8 m \u00d7 4.5 m \u00d7 2.8 m",
+      "category": "Material Handling",
+      "footprint_m": [
+        8.65,
+        5.0
+      ],
+      "nominal_height_m": 4.15,
+      "model_path": "res://assets/models/overhead_xyz_gantry_reference.glb",
+      "cad_path": "gantry_cad/overhead_xyz_gantry_reference.step",
+      "source": "Independent parametric original geometry; no OEM claims",
+      "accuracy": "Generic structure, not verified load-rated gantry",
+      "parameters": {
+        "scale": 1,
+        "yaw_deg": 0
+      },
+      "part_count": 29,
+      "glb_bytes": 21648
+    }
+  ]
+}

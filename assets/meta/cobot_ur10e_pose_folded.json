@@ -1,0 +1,864 @@
+{
+  "slug": "cobot_ur10e_pose_folded",
+  "title": "UR10e-class articulated cobot visual study (independently modeled)",
+  "units_step": "millimetres",
+  "units_glb": "metres",
+  "bounds_mm": [
+    -734.7,
+    -245.2,
+    -0.0,
+    215.0,
+    215.0,
+    1630.3
+  ],
+  "parts": 125,
+  "triangles_glb": 51792,
+  "components": [
+    {
+      "name": "01_Foot_Plate",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 10243486.8
+    },
+    {
+      "name": "Ground_anchor_-175_-175",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 8444.6
+    },
+    {
+      "name": "Ground_anchor_-175_175",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 8444.6
+    },
+    {
+      "name": "Ground_anchor_175_-175",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 8444.6
+    },
+    {
+      "name": "Ground_anchor_175_175",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 8444.6
+    },
+    {
+      "name": "02_Robot_Pedestal_Tube",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 8812167.4
+    },
+    {
+      "name": "03_Pedestal_Adapter_Flange",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 1379284.8
+    },
+    {
+      "name": "04_Mounting_Base_Cylinder",
+      "group": "joint_1",
+      "material": "dark",
+      "volume_mm3": 3175521.9
+    },
+    {
+      "name": "05_Mounting_Base_Silver_Ring",
+      "group": "joint_1",
+      "material": "metal",
+      "volume_mm3": 109830.1
+    },
+    {
+      "name": "Mounting_ring_bolt_0",
+      "group": "joint_1",
+      "material": "silver",
+      "volume_mm3": 2650.7
+    },
+    {
+      "name": "Mounting_ring_bolt_1",
+      "group": "joint_1",
+      "material": "silver",
+      "volume_mm3": 2650.7
+    },
+    {
+      "name": "Mounting_ring_bolt_2",
+      "group": "joint_1",
+      "material": "silver",
+      "volume_mm3": 2650.7
+    },
+    {
+      "name": "Mounting_ring_bolt_3",
+      "group": "joint_1",
+      "material": "silver",
+      "volume_mm3": 2650.7
+    },
+    {
+      "name": "Mounting_ring_bolt_4",
+      "group": "joint_1",
+      "material": "silver",
+      "volume_mm3": 2650.7
+    },
+    {
+      "name": "Mounting_ring_bolt_5",
+      "group": "joint_1",
+      "material": "silver",
+      "volume_mm3": 2650.7
+    },
+    {
+      "name": "Mounting_ring_bolt_6",
+      "group": "joint_1",
+      "material": "silver",
+      "volume_mm3": 2650.7
+    },
+    {
+      "name": "Mounting_ring_bolt_7",
+      "group": "joint_1",
+      "material": "silver",
+      "volume_mm3": 2650.7
+    },
+    {
+      "name": "J1_rotary_core",
+      "group": "joint_1",
+      "material": "dark",
+      "volume_mm3": 2601213.6
+    },
+    {
+      "name": "J1_machined_ring",
+      "group": "joint_1",
+      "material": "metal",
+      "volume_mm3": 168993.2
+    },
+    {
+      "name": "J1_blue_dome",
+      "group": "joint_1",
+      "material": "blue",
+      "volume_mm3": 358541.8
+    },
+    {
+      "name": "J1_center_cap",
+      "group": "joint_1",
+      "material": "silver",
+      "volume_mm3": 25347.1
+    },
+    {
+      "name": "J1_cap_bolt_0",
+      "group": "joint_1",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J1_cap_bolt_1",
+      "group": "joint_1",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J1_cap_bolt_2",
+      "group": "joint_1",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J1_cap_bolt_3",
+      "group": "joint_1",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J1_cap_bolt_4",
+      "group": "joint_1",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J1_cap_bolt_5",
+      "group": "joint_1",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J2_rotary_core",
+      "group": "joint_2",
+      "material": "dark",
+      "volume_mm3": 2709586.0
+    },
+    {
+      "name": "J2_machined_ring",
+      "group": "joint_2",
+      "material": "metal",
+      "volume_mm3": 176033.8
+    },
+    {
+      "name": "J2_blue_dome",
+      "group": "joint_2",
+      "material": "blue",
+      "volume_mm3": 373479.5
+    },
+    {
+      "name": "J2_center_cap",
+      "group": "joint_2",
+      "material": "silver",
+      "volume_mm3": 26403.1
+    },
+    {
+      "name": "J2_cap_bolt_0",
+      "group": "joint_2",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J2_cap_bolt_1",
+      "group": "joint_2",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J2_cap_bolt_2",
+      "group": "joint_2",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J2_cap_bolt_3",
+      "group": "joint_2",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J2_cap_bolt_4",
+      "group": "joint_2",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J2_cap_bolt_5",
+      "group": "joint_2",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J3_rotary_core",
+      "group": "joint_3",
+      "material": "dark",
+      "volume_mm3": 2140907.4
+    },
+    {
+      "name": "J3_machined_ring",
+      "group": "joint_3",
+      "material": "metal",
+      "volume_mm3": 139088.4
+    },
+    {
+      "name": "J3_blue_dome",
+      "group": "joint_3",
+      "material": "blue",
+      "volume_mm3": 295094.9
+    },
+    {
+      "name": "J3_center_cap",
+      "group": "joint_3",
+      "material": "silver",
+      "volume_mm3": 20861.7
+    },
+    {
+      "name": "J3_cap_bolt_0",
+      "group": "joint_3",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J3_cap_bolt_1",
+      "group": "joint_3",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J3_cap_bolt_2",
+      "group": "joint_3",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J3_cap_bolt_3",
+      "group": "joint_3",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J3_cap_bolt_4",
+      "group": "joint_3",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J3_cap_bolt_5",
+      "group": "joint_3",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J4_rotary_core",
+      "group": "joint_4",
+      "material": "dark",
+      "volume_mm3": 1639132.3
+    },
+    {
+      "name": "J4_machined_ring",
+      "group": "joint_4",
+      "material": "metal",
+      "volume_mm3": 106489.6
+    },
+    {
+      "name": "J4_blue_dome",
+      "group": "joint_4",
+      "material": "blue",
+      "volume_mm3": 225932.0
+    },
+    {
+      "name": "J4_center_cap",
+      "group": "joint_4",
+      "material": "silver",
+      "volume_mm3": 15972.2
+    },
+    {
+      "name": "J4_cap_bolt_0",
+      "group": "joint_4",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J4_cap_bolt_1",
+      "group": "joint_4",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J4_cap_bolt_2",
+      "group": "joint_4",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J4_cap_bolt_3",
+      "group": "joint_4",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J4_cap_bolt_4",
+      "group": "joint_4",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J4_cap_bolt_5",
+      "group": "joint_4",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J5_rotary_core",
+      "group": "joint_5",
+      "material": "dark",
+      "volume_mm3": 1354654.8
+    },
+    {
+      "name": "J5_machined_ring",
+      "group": "joint_5",
+      "material": "metal",
+      "volume_mm3": 88007.9
+    },
+    {
+      "name": "J5_blue_dome",
+      "group": "joint_5",
+      "material": "blue",
+      "volume_mm3": 186720.7
+    },
+    {
+      "name": "J5_center_cap",
+      "group": "joint_5",
+      "material": "silver",
+      "volume_mm3": 13200.2
+    },
+    {
+      "name": "J5_cap_bolt_0",
+      "group": "joint_5",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J5_cap_bolt_1",
+      "group": "joint_5",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J5_cap_bolt_2",
+      "group": "joint_5",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J5_cap_bolt_3",
+      "group": "joint_5",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J5_cap_bolt_4",
+      "group": "joint_5",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J5_cap_bolt_5",
+      "group": "joint_5",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J6_rotary_core",
+      "group": "joint_6",
+      "material": "dark",
+      "volume_mm3": 995256.6
+    },
+    {
+      "name": "J6_machined_ring",
+      "group": "joint_6",
+      "material": "metal",
+      "volume_mm3": 64658.9
+    },
+    {
+      "name": "J6_blue_dome",
+      "group": "joint_6",
+      "material": "blue",
+      "volume_mm3": 137182.5
+    },
+    {
+      "name": "J6_center_cap",
+      "group": "joint_6",
+      "material": "silver",
+      "volume_mm3": 9698.1
+    },
+    {
+      "name": "J6_cap_bolt_0",
+      "group": "joint_6",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J6_cap_bolt_1",
+      "group": "joint_6",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J6_cap_bolt_2",
+      "group": "joint_6",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J6_cap_bolt_3",
+      "group": "joint_6",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J6_cap_bolt_4",
+      "group": "joint_6",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "J6_cap_bolt_5",
+      "group": "joint_6",
+      "material": "metal",
+      "volume_mm3": 392.7
+    },
+    {
+      "name": "Link_1_structural_tube",
+      "group": "joint_1",
+      "material": "silver",
+      "volume_mm3": 2112358.8
+    },
+    {
+      "name": "Link_1_metal_collar_A",
+      "group": "joint_1",
+      "material": "steel",
+      "volume_mm3": 435280.2
+    },
+    {
+      "name": "Link_1_metal_collar_B",
+      "group": "joint_1",
+      "material": "steel",
+      "volume_mm3": 435280.2
+    },
+    {
+      "name": "Link_1_parallel_cable",
+      "group": "joint_1",
+      "material": "black",
+      "volume_mm3": 45982.5
+    },
+    {
+      "name": "Link_1_rib_25",
+      "group": "joint_1",
+      "material": "light",
+      "volume_mm3": 180151.5
+    },
+    {
+      "name": "Link_1_rib_50",
+      "group": "joint_1",
+      "material": "light",
+      "volume_mm3": 180151.5
+    },
+    {
+      "name": "Link_1_rib_75",
+      "group": "joint_1",
+      "material": "light",
+      "volume_mm3": 180151.5
+    },
+    {
+      "name": "Link_2_structural_tube",
+      "group": "joint_2",
+      "material": "silver",
+      "volume_mm3": 8900524.1
+    },
+    {
+      "name": "Link_2_metal_collar_A",
+      "group": "joint_2",
+      "material": "steel",
+      "volume_mm3": 509773.7
+    },
+    {
+      "name": "Link_2_metal_collar_B",
+      "group": "joint_2",
+      "material": "steel",
+      "volume_mm3": 509773.7
+    },
+    {
+      "name": "Link_2_parallel_cable",
+      "group": "joint_2",
+      "material": "black",
+      "volume_mm3": 155913.2
+    },
+    {
+      "name": "Link_2_rib_25",
+      "group": "joint_2",
+      "material": "light",
+      "volume_mm3": 221714.8
+    },
+    {
+      "name": "Link_2_rib_50",
+      "group": "joint_2",
+      "material": "light",
+      "volume_mm3": 221714.8
+    },
+    {
+      "name": "Link_2_rib_75",
+      "group": "joint_2",
+      "material": "light",
+      "volume_mm3": 221714.8
+    },
+    {
+      "name": "Link_3_structural_tube",
+      "group": "joint_3",
+      "material": "silver",
+      "volume_mm3": 7126646.2
+    },
+    {
+      "name": "Link_3_metal_collar_A",
+      "group": "joint_3",
+      "material": "steel",
+      "volume_mm3": 423436.4
+    },
+    {
+      "name": "Link_3_metal_collar_B",
+      "group": "joint_3",
+      "material": "steel",
+      "volume_mm3": 423436.4
+    },
+    {
+      "name": "Link_3_parallel_cable",
+      "group": "joint_3",
+      "material": "black",
+      "volume_mm3": 145441.8
+    },
+    {
+      "name": "Link_3_rib_25",
+      "group": "joint_3",
+      "material": "light",
+      "volume_mm3": 197436.5
+    },
+    {
+      "name": "Link_3_rib_50",
+      "group": "joint_3",
+      "material": "light",
+      "volume_mm3": 197436.5
+    },
+    {
+      "name": "Link_3_rib_75",
+      "group": "joint_3",
+      "material": "light",
+      "volume_mm3": 197436.5
+    },
+    {
+      "name": "Link_4_structural_tube",
+      "group": "joint_4",
+      "material": "silver",
+      "volume_mm3": 1208562.4
+    },
+    {
+      "name": "Link_4_metal_collar_A",
+      "group": "joint_4",
+      "material": "steel",
+      "volume_mm3": 247086.3
+    },
+    {
+      "name": "Link_4_metal_collar_B",
+      "group": "joint_4",
+      "material": "steel",
+      "volume_mm3": 247086.3
+    },
+    {
+      "name": "Link_4_parallel_cable",
+      "group": "joint_4",
+      "material": "black",
+      "volume_mm3": 44315.8
+    },
+    {
+      "name": "Link_4_rib_25",
+      "group": "joint_4",
+      "material": "light",
+      "volume_mm3": 105601.5
+    },
+    {
+      "name": "Link_4_rib_50",
+      "group": "joint_4",
+      "material": "light",
+      "volume_mm3": 105601.5
+    },
+    {
+      "name": "Link_4_rib_75",
+      "group": "joint_4",
+      "material": "light",
+      "volume_mm3": 105601.5
+    },
+    {
+      "name": "Link_5_structural_tube",
+      "group": "joint_5",
+      "material": "silver",
+      "volume_mm3": 728942.5
+    },
+    {
+      "name": "Link_5_metal_collar_A",
+      "group": "joint_5",
+      "material": "steel",
+      "volume_mm3": 188194.0
+    },
+    {
+      "name": "Link_5_metal_collar_B",
+      "group": "joint_5",
+      "material": "steel",
+      "volume_mm3": 188194.0
+    },
+    {
+      "name": "Link_5_parallel_cable",
+      "group": "joint_5",
+      "material": "black",
+      "volume_mm3": 30498.1
+    },
+    {
+      "name": "Link_5_rib_25",
+      "group": "joint_5",
+      "material": "light",
+      "volume_mm3": 97156.9
+    },
+    {
+      "name": "Link_5_rib_50",
+      "group": "joint_5",
+      "material": "light",
+      "volume_mm3": 97156.9
+    },
+    {
+      "name": "Link_5_rib_75",
+      "group": "joint_5",
+      "material": "light",
+      "volume_mm3": 97156.9
+    },
+    {
+      "name": "Link_6_structural_tube",
+      "group": "joint_6",
+      "material": "silver",
+      "volume_mm3": 448537.0
+    },
+    {
+      "name": "Link_6_metal_collar_A",
+      "group": "joint_6",
+      "material": "steel",
+      "volume_mm3": 130690.3
+    },
+    {
+      "name": "Link_6_metal_collar_B",
+      "group": "joint_6",
+      "material": "steel",
+      "volume_mm3": 130690.3
+    },
+    {
+      "name": "Link_6_parallel_cable",
+      "group": "joint_6",
+      "material": "black",
+      "volume_mm3": 29658.4
+    },
+    {
+      "name": "Link_6_rib_25",
+      "group": "joint_6",
+      "material": "light",
+      "volume_mm3": 63510.4
+    },
+    {
+      "name": "Link_6_rib_50",
+      "group": "joint_6",
+      "material": "light",
+      "volume_mm3": 63510.4
+    },
+    {
+      "name": "Link_6_rib_75",
+      "group": "joint_6",
+      "material": "light",
+      "volume_mm3": 63510.4
+    },
+    {
+      "name": "Tool_ISO_Pattern_Flange",
+      "group": "tool",
+      "material": "metal",
+      "volume_mm3": 167669.9
+    },
+    {
+      "name": "Gripper_Base_Block",
+      "group": "tool",
+      "material": "dark",
+      "volume_mm3": 826528.3
+    },
+    {
+      "name": "Pneumatic_Parallel_Gripper_Jaw_-1",
+      "group": "tool",
+      "material": "metal",
+      "volume_mm3": 62838.1
+    },
+    {
+      "name": "Gripper_Rubber_Pad_-1",
+      "group": "tool",
+      "material": "rubber",
+      "volume_mm3": 13657.1
+    },
+    {
+      "name": "Pneumatic_Parallel_Gripper_Jaw_1",
+      "group": "tool",
+      "material": "metal",
+      "volume_mm3": 62838.1
+    },
+    {
+      "name": "Gripper_Rubber_Pad_1",
+      "group": "tool",
+      "material": "rubber",
+      "volume_mm3": 13657.1
+    }
+  ],
+  "caveats": [
+    "Original independently modeled visual engineering study, not OEM CAD",
+    "Exterior fine details approximate unless explicitly specified",
+    "Not a validated collision, dynamic, safety or machine manufacturing model"
+  ],
+  "reference": [
+    "https://www.universal-robots.com/manuals/EN/HTML/SW10_12/Content/prod-usr-man/complianceUR10e/H_g5_sections/appendix_g5/tech_spec_sheet.htm",
+    "https://www.universal-robots.com/br/developer/hardware-and-motion/robot-motion-dh-parameters/"
+  ],
+  "documented_parameters": {
+    "reach_mm": 1300,
+    "mounting_footprint_diameter_mm": 190,
+    "axes": 6,
+    "dh_a_mm": [
+      0.0,
+      -612.7,
+      -571.55,
+      0,
+      0,
+      0
+    ],
+    "dh_d_mm": [
+      180.7,
+      0,
+      0,
+      174.15,
+      119.85,
+      116.55
+    ],
+    "dh_alpha_rad": [
+      1.5707963267948966,
+      0,
+      0,
+      1.5707963267948966,
+      -1.5707963267948966,
+      0
+    ]
+  },
+  "home_q_rad": [
+    0,
+    -1.0471975511965976,
+    2.0943951023931953,
+    -1.5707963267948966,
+    -1.5707963267948966,
+    0
+  ],
+  "position_xyz_mm": [
+    [
+      0.0,
+      0.0,
+      820.0
+    ],
+    [
+      0.0,
+      0.0,
+      1000.7
+    ],
+    [
+      -306.35,
+      0.0,
+      1531.314
+    ],
+    [
+      -592.125,
+      0.0,
+      1036.337
+    ],
+    [
+      -592.125,
+      -174.15,
+      1036.337
+    ],
+    [
+      -652.05,
+      -174.15,
+      932.544
+    ],
+    [
+      -551.115,
+      -174.15,
+      874.269
+    ]
+  ],
+  "accuracy": {
+    "dh_parameters": "manufacturer published",
+    "link_outer_shapes": "visual approximation",
+    "joint_motion": "FK demonstrator only; no collision/dynamic validation"
+  },
+  "joint_groups": [
+    "joint_1",
+    "joint_2",
+    "joint_3",
+    "joint_4",
+    "joint_5",
+    "joint_6"
+  ]
+}

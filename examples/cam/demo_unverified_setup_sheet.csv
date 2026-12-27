@@ -1,0 +1,6 @@
+operation,stage,kind,tool_id,tool_name,tool_diameter_mm,feed_mm_min,rpm,motion_count,distance_mm,ideal_motion_s,stop_go_motion_s,tool_change_s,fixed_s,duration_s
+1,Surface preparation,face,2,Flat end mill Ø10,10.0,750.0,5000,32,2062.971,161.878,162.555,0.0,0.0,162.555
+2,Internal pocket milling,pocket,2,Flat end mill Ø10,10.0,750.0,5000,60,1741.971,119.368,120.836,0.0,0.0,120.836
+3,Secondary detail re-pass (not verified rest machining),pocket,1,Flat end mill Ø6,6.0,540.0,5000,162,3458.201,363.114,365.494,16.0,16.0,381.494
+4,Drilling,drill,4,Twist drill Ø5,5.0,180.0,4000,6,186.403,15.09,15.514,16.0,16.0,31.514
+5,Outside profile,contour,2,Flat end mill Ø10,10.0,750.0,5000,19,1576.673,114.732,115.383,16.0,16.0,131.383

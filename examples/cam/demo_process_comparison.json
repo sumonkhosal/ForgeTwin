@@ -1,0 +1,190 @@
+{
+  "request": {
+    "stock_mm": [
+      180,
+      120,
+      20
+    ],
+    "safe_z_mm": 12,
+    "features": [
+      {
+        "type": "face",
+        "x_mm": 20,
+        "y_mm": 18,
+        "width_mm": 138,
+        "height_mm": 94,
+        "depth_mm": 0.5
+      },
+      {
+        "type": "pocket",
+        "x_mm": 40,
+        "y_mm": 33,
+        "width_mm": 58,
+        "height_mm": 45,
+        "depth_mm": 5
+      },
+      {
+        "type": "hole",
+        "x_mm": 121,
+        "y_mm": 87,
+        "diameter_mm": 5,
+        "depth_mm": 8
+      },
+      {
+        "type": "hole",
+        "x_mm": 143,
+        "y_mm": 33,
+        "diameter_mm": 5,
+        "depth_mm": 8
+      },
+      {
+        "type": "contour",
+        "x_mm": 27,
+        "y_mm": 23,
+        "width_mm": 129,
+        "height_mm": 78,
+        "depth_mm": 5
+      }
+    ],
+    "strategy": "smart",
+    "cad_source": false,
+    "operator_review_confirmed": false
+  },
+  "schema_version": "forgetwin-cam-process-026",
+  "mode": "UNVERIFIED_COMPARATIVE_PROCESS_STUDY",
+  "timing_assumptions": {
+    "timing_mode": "stop_go",
+    "tool_change_s": 16.0,
+    "misc_s": 18.0,
+    "spindle_start_s": 0.0,
+    "accel_mm_s2": 800.0
+  },
+  "baseline_modeled_s": 464.102,
+  "fastest_illustrative_id": "original",
+  "candidates": [
+    {
+      "id": "original",
+      "label": "Current reviewed setup",
+      "available": true,
+      "modeled_cycle_s": 464.102,
+      "ideal_distance_s": 460.881,
+      "stop_go_s": 464.102,
+      "delta_vs_baseline_s": 0.0,
+      "tool_changes": 2,
+      "unique_tools": [
+        2,
+        4
+      ],
+      "operations": 4,
+      "motion_segments": 117,
+      "stage_sequence": [
+        "Surface preparation",
+        "Internal pocket milling",
+        "Drilling",
+        "Outside profile"
+      ]
+    },
+    {
+      "id": "single_small",
+      "label": "Single \u00d86 end mill",
+      "available": true,
+      "modeled_cycle_s": 660.169,
+      "ideal_distance_s": 656.711,
+      "stop_go_s": 660.169,
+      "delta_vs_baseline_s": 196.067,
+      "tool_changes": 3,
+      "unique_tools": [
+        1,
+        2,
+        4
+      ],
+      "operations": 4,
+      "motion_segments": 159,
+      "stage_sequence": [
+        "Surface preparation",
+        "Internal pocket milling",
+        "Drilling",
+        "Outside profile"
+      ]
+    },
+    {
+      "id": "single_big",
+      "label": "Single \u00d810 end mill",
+      "available": true,
+      "modeled_cycle_s": 464.102,
+      "ideal_distance_s": 460.881,
+      "stop_go_s": 464.102,
+      "delta_vs_baseline_s": 0.0,
+      "tool_changes": 2,
+      "unique_tools": [
+        2,
+        4
+      ],
+      "operations": 4,
+      "motion_segments": 117,
+      "stage_sequence": [
+        "Surface preparation",
+        "Internal pocket milling",
+        "Drilling",
+        "Outside profile"
+      ]
+    },
+    {
+      "id": "two_tool_detail",
+      "label": "\u00d810 broad pass \u2192 \u00d86 detail re-pass",
+      "available": true,
+      "modeled_cycle_s": 845.783,
+      "ideal_distance_s": 840.182,
+      "stop_go_s": 845.783,
+      "delta_vs_baseline_s": 381.681,
+      "tool_changes": 3,
+      "unique_tools": [
+        1,
+        2,
+        4
+      ],
+      "operations": 5,
+      "motion_segments": 279,
+      "stage_sequence": [
+        "Surface preparation",
+        "Internal pocket milling",
+        "Secondary detail re-pass (not verified rest machining)",
+        "Drilling",
+        "Outside profile"
+      ]
+    },
+    {
+      "id": "two_tool_detail_slow",
+      "label": "\u00d810 broad pass \u2192 \u00d86 reduced-feed re-pass",
+      "available": true,
+      "modeled_cycle_s": 999.78,
+      "ideal_distance_s": 994.705,
+      "stop_go_s": 999.78,
+      "delta_vs_baseline_s": 535.678,
+      "tool_changes": 3,
+      "unique_tools": [
+        1,
+        2,
+        4
+      ],
+      "operations": 5,
+      "motion_segments": 279,
+      "stage_sequence": [
+        "Surface preparation",
+        "Internal pocket milling",
+        "Secondary detail re-pass (not verified rest machining)",
+        "Drilling",
+        "Outside profile"
+      ]
+    }
+  ],
+  "machine_ready": false,
+  "requires_operator_review": true,
+  "warnings": [
+    "Two-tool detail is a complete second pocket sweep, NOT true rest machining or verified finishing.",
+    "Cutters, feeds, stepover and machining order lack actual material/engagement/stock-equivalence validation.",
+    "Stop-go timing assumes every move starts and ends at rest with one linear acceleration; it is not real machine kinematics.",
+    "No controller, cutting force, tool wear, thermal load, holder geometry or actual tool-change durations are proven.",
+    "No candidate may be run on a physical CNC; external CAM and machinist approval are required."
+  ]
+}

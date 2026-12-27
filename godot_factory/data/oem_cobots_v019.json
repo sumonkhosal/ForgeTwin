@@ -1,0 +1,5 @@
+{
+  "schema": "forge-oem-cobots-godot-v019",
+  "assets": [],
+  "note": "No manufacturer CAD bundled. Populated only when a user explicitly imports lawfully obtained models with --copy-to-godot."
+}

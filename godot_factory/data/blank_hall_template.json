@@ -1,0 +1,18 @@
+{
+  "schema_version": "forgetwin-godot-factory-v1",
+  "origin": "SIMULATED",
+  "plant": "Blank Modular Factory",
+  "units": "metres, kg, s, C",
+  "stages": [],
+  "config": {
+    "workforce_total": 0,
+    "conveyor_speed_mps": 0.55,
+    "forklift_speed_mps": 0.8,
+    "belt_length_m": 3.7,
+    "belt_width_m": 1.25,
+    "fryer_target_c": 173
+  },
+  "fleet_paths_world": [],
+  "ergonomic_sample_initialized": true,
+  "empty_factory": true
+}

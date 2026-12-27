@@ -1,0 +1,1420 @@
+{
+  "schema": "forgetwin-universal-project-1",
+  "name": "FT Classic 1600 | Fictional production network \u2014 editable migration",
+  "days": 21,
+  "seed": 42,
+  "electricity_eur_kwh": 0.19,
+  "labor_eur_hour": 35.0,
+  "plants": [
+    {
+      "id": "engine",
+      "name": "Engine manufacturing",
+      "workers": 12,
+      "shift_hours": 16,
+      "width": 40,
+      "depth": 30
+    },
+    {
+      "id": "gear",
+      "name": "Transmission manufacturing",
+      "workers": 10,
+      "shift_hours": 16,
+      "width": 40,
+      "depth": 30
+    },
+    {
+      "id": "axle",
+      "name": "Axles and suspension",
+      "workers": 10,
+      "shift_hours": 16,
+      "width": 40,
+      "depth": 30
+    },
+    {
+      "id": "press",
+      "name": "Press shop",
+      "workers": 10,
+      "shift_hours": 16,
+      "width": 40,
+      "depth": 30
+    },
+    {
+      "id": "body",
+      "name": "Body-in-white",
+      "workers": 14,
+      "shift_hours": 16,
+      "width": 40,
+      "depth": 30
+    },
+    {
+      "id": "paint",
+      "name": "Paint shop",
+      "workers": 10,
+      "shift_hours": 16,
+      "width": 40,
+      "depth": 30
+    },
+    {
+      "id": "assembly",
+      "name": "Chassis & final assembly",
+      "workers": 24,
+      "shift_hours": 16,
+      "width": 40,
+      "depth": 30
+    },
+    {
+      "id": "quality",
+      "name": "Testing & dispatch",
+      "workers": 12,
+      "shift_hours": 16,
+      "width": 40,
+      "depth": 30
+    },
+    {
+      "id": "port",
+      "name": "Export terminal",
+      "workers": 4,
+      "shift_hours": 16,
+      "width": 40,
+      "depth": 30
+    },
+    {
+      "id": "dealer_eu",
+      "name": "European PDI & delivery",
+      "workers": 5,
+      "shift_hours": 16,
+      "width": 40,
+      "depth": 30
+    },
+    {
+      "id": "dealer_ex",
+      "name": "Overseas PDI & delivery",
+      "workers": 5,
+      "shift_hours": 16,
+      "width": 40,
+      "depth": 30
+    }
+  ],
+  "materials": [
+    {
+      "id": "axle_steel",
+      "name": "Axle Steel"
+    },
+    {
+      "id": "axles",
+      "name": "Axles"
+    },
+    {
+      "id": "bare_shell",
+      "name": "Bare Shell"
+    },
+    {
+      "id": "beam",
+      "name": "Beam"
+    },
+    {
+      "id": "bearings",
+      "name": "Bearings"
+    },
+    {
+      "id": "body_steel",
+      "name": "Body Steel"
+    },
+    {
+      "id": "brake_kit",
+      "name": "Brake Kit"
+    },
+    {
+      "id": "case",
+      "name": "Case"
+    },
+    {
+      "id": "castings",
+      "name": "Castings"
+    },
+    {
+      "id": "coated",
+      "name": "Coated"
+    },
+    {
+      "id": "engine_parts",
+      "name": "Engine Parts"
+    },
+    {
+      "id": "engines",
+      "name": "Engines"
+    },
+    {
+      "id": "final_kit",
+      "name": "Final Kit"
+    },
+    {
+      "id": "finished",
+      "name": "Finished"
+    },
+    {
+      "id": "gear_castings",
+      "name": "Gear Castings"
+    },
+    {
+      "id": "gear_steel",
+      "name": "Gear Steel"
+    },
+    {
+      "id": "gearboxes",
+      "name": "Gearboxes"
+    },
+    {
+      "id": "gearset",
+      "name": "Gearset"
+    },
+    {
+      "id": "housing",
+      "name": "Housing"
+    },
+    {
+      "id": "longblock",
+      "name": "Longblock"
+    },
+    {
+      "id": "married",
+      "name": "Married"
+    },
+    {
+      "id": "paint_chem",
+      "name": "Paint Chem"
+    },
+    {
+      "id": "painted_shell",
+      "name": "Painted Shell"
+    },
+    {
+      "id": "pan_steel",
+      "name": "Pan Steel"
+    },
+    {
+      "id": "panels",
+      "name": "Panels"
+    },
+    {
+      "id": "pans",
+      "name": "Pans"
+    },
+    {
+      "id": "platform",
+      "name": "Platform"
+    },
+    {
+      "id": "prepared",
+      "name": "Prepared"
+    },
+    {
+      "id": "repaired",
+      "name": "Repaired"
+    },
+    {
+      "id": "rework",
+      "name": "Rework"
+    },
+    {
+      "id": "rolling_chassis",
+      "name": "Rolling Chassis"
+    },
+    {
+      "id": "subshell",
+      "name": "Subshell"
+    },
+    {
+      "id": "trim_kit",
+      "name": "Trim Kit"
+    },
+    {
+      "id": "trimmed_shell",
+      "name": "Trimmed Shell"
+    },
+    {
+      "id": "untested",
+      "name": "Untested"
+    },
+    {
+      "id": "wheel_kit",
+      "name": "Wheel Kit"
+    }
+  ],
+  "buffers": [
+    {
+      "id": "castings",
+      "plant": "engine",
+      "material": "castings",
+      "capacity": 220,
+      "initial": 72
+    },
+    {
+      "id": "engine_parts",
+      "plant": "engine",
+      "material": "engine_parts",
+      "capacity": 220,
+      "initial": 72
+    },
+    {
+      "id": "gear_castings",
+      "plant": "gear",
+      "material": "gear_castings",
+      "capacity": 220,
+      "initial": 72
+    },
+    {
+      "id": "gear_steel",
+      "plant": "gear",
+      "material": "gear_steel",
+      "capacity": 220,
+      "initial": 72
+    },
+    {
+      "id": "bearings",
+      "plant": "gear",
+      "material": "bearings",
+      "capacity": 220,
+      "initial": 72
+    },
+    {
+      "id": "axle_steel",
+      "plant": "axle",
+      "material": "axle_steel",
+      "capacity": 220,
+      "initial": 72
+    },
+    {
+      "id": "brake_kit",
+      "plant": "axle",
+      "material": "brake_kit",
+      "capacity": 220,
+      "initial": 72
+    },
+    {
+      "id": "body_steel",
+      "plant": "press",
+      "material": "body_steel",
+      "capacity": 220,
+      "initial": 72
+    },
+    {
+      "id": "pan_steel",
+      "plant": "press",
+      "material": "pan_steel",
+      "capacity": 220,
+      "initial": 72
+    },
+    {
+      "id": "paint_chem",
+      "plant": "paint",
+      "material": "paint_chem",
+      "capacity": 220,
+      "initial": 72
+    },
+    {
+      "id": "wheel_kit",
+      "plant": "assembly",
+      "material": "wheel_kit",
+      "capacity": 220,
+      "initial": 72
+    },
+    {
+      "id": "trim_kit",
+      "plant": "assembly",
+      "material": "trim_kit",
+      "capacity": 220,
+      "initial": 72
+    },
+    {
+      "id": "final_kit",
+      "plant": "assembly",
+      "material": "final_kit",
+      "capacity": 220,
+      "initial": 72
+    },
+    {
+      "id": "case",
+      "plant": "engine",
+      "material": "case",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "longblock",
+      "plant": "engine",
+      "material": "longblock",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "engines",
+      "plant": "engine",
+      "material": "engines",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "housing",
+      "plant": "gear",
+      "material": "housing",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "gearset",
+      "plant": "gear",
+      "material": "gearset",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "gearboxes",
+      "plant": "gear",
+      "material": "gearboxes",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "beam",
+      "plant": "axle",
+      "material": "beam",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "axles",
+      "plant": "axle",
+      "material": "axles",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "panels",
+      "plant": "press",
+      "material": "panels",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "pans",
+      "plant": "press",
+      "material": "pans",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "subshell",
+      "plant": "body",
+      "material": "subshell",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "bare_shell",
+      "plant": "body",
+      "material": "bare_shell",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "prepared",
+      "plant": "paint",
+      "material": "prepared",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "coated",
+      "plant": "paint",
+      "material": "coated",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "painted_shell",
+      "plant": "paint",
+      "material": "painted_shell",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "platform",
+      "plant": "assembly",
+      "material": "platform",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "rolling_chassis",
+      "plant": "assembly",
+      "material": "rolling_chassis",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "trimmed_shell",
+      "plant": "assembly",
+      "material": "trimmed_shell",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "married",
+      "plant": "assembly",
+      "material": "married",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "untested",
+      "plant": "assembly",
+      "material": "untested",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "finished",
+      "plant": "quality",
+      "material": "finished",
+      "capacity": 100,
+      "initial": 0
+    },
+    {
+      "id": "repaired",
+      "plant": "quality",
+      "material": "repaired",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "delivered_eu",
+      "plant": "dealer_eu",
+      "material": "finished",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "delivered_ex",
+      "plant": "dealer_ex",
+      "material": "finished",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "engine_at_assembly",
+      "plant": "assembly",
+      "material": "engines",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "gearbox_at_assembly",
+      "plant": "assembly",
+      "material": "gearboxes",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "axle_at_assembly",
+      "plant": "assembly",
+      "material": "axles",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "panels_at_body",
+      "plant": "body",
+      "material": "panels",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "pans_at_assembly",
+      "plant": "assembly",
+      "material": "pans",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "bare_at_paint",
+      "plant": "paint",
+      "material": "bare_shell",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "paint_at_assembly",
+      "plant": "assembly",
+      "material": "painted_shell",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "untested_at_quality",
+      "plant": "quality",
+      "material": "untested",
+      "capacity": 60,
+      "initial": 0
+    },
+    {
+      "id": "eu_inbound",
+      "plant": "dealer_eu",
+      "material": "finished",
+      "capacity": 100,
+      "initial": 0
+    },
+    {
+      "id": "port_stock",
+      "plant": "port",
+      "material": "finished",
+      "capacity": 100,
+      "initial": 0
+    },
+    {
+      "id": "ex_inbound",
+      "plant": "dealer_ex",
+      "material": "finished",
+      "capacity": 100,
+      "initial": 0
+    },
+    {
+      "id": "rework",
+      "plant": "quality",
+      "material": "rework",
+      "capacity": 60,
+      "initial": 0
+    }
+  ],
+  "stations": [
+    {
+      "id": "E10",
+      "name": "Crankcase machining",
+      "plant": "engine",
+      "kind": "cnc",
+      "inputs": {
+        "castings": 1
+      },
+      "output": "case",
+      "minutes": 24,
+      "positions": 3,
+      "workers": 1,
+      "kw": 22,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 3,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "E20",
+      "name": "Rotating assembly & long block",
+      "plant": "engine",
+      "kind": "bench",
+      "inputs": {
+        "case": 1,
+        "engine_parts": 1
+      },
+      "output": "longblock",
+      "minutes": 30,
+      "positions": 4,
+      "workers": 2,
+      "kw": 4,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 11,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "E30",
+      "name": "Engine dress & test",
+      "plant": "engine",
+      "kind": "test",
+      "inputs": {
+        "longblock": 1
+      },
+      "output": "engines",
+      "minutes": 20,
+      "positions": 3,
+      "workers": 1,
+      "kw": 18,
+      "continuous": false,
+      "reject_pct": 1.0,
+      "reject_to": "",
+      "x": 19,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "G10",
+      "name": "Housing machining",
+      "plant": "gear",
+      "kind": "cnc",
+      "inputs": {
+        "gear_castings": 1
+      },
+      "output": "housing",
+      "minutes": 20,
+      "positions": 3,
+      "workers": 1,
+      "kw": 19,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 3,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "G20",
+      "name": "Gear cutting & shaft set",
+      "plant": "gear",
+      "kind": "lathe",
+      "inputs": {
+        "gear_steel": 1
+      },
+      "output": "gearset",
+      "minutes": 30,
+      "positions": 4,
+      "workers": 1,
+      "kw": 17,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 11,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "G30",
+      "name": "Transaxle assembly & test",
+      "plant": "gear",
+      "kind": "bench",
+      "inputs": {
+        "housing": 1,
+        "gearset": 1,
+        "bearings": 1
+      },
+      "output": "gearboxes",
+      "minutes": 26,
+      "positions": 4,
+      "workers": 2,
+      "kw": 7,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 19,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "A10",
+      "name": "Beam fabrication & welding",
+      "plant": "axle",
+      "kind": "weld",
+      "inputs": {
+        "axle_steel": 1
+      },
+      "output": "beam",
+      "minutes": 18,
+      "positions": 3,
+      "workers": 1,
+      "kw": 21,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 3,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "A20",
+      "name": "Axle & brake assembly",
+      "plant": "axle",
+      "kind": "bench",
+      "inputs": {
+        "beam": 1,
+        "brake_kit": 1
+      },
+      "output": "axles",
+      "minutes": 25,
+      "positions": 4,
+      "workers": 2,
+      "kw": 5,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 11,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "P10",
+      "name": "Body panel stamping",
+      "plant": "press",
+      "kind": "press",
+      "inputs": {
+        "body_steel": 1
+      },
+      "output": "panels",
+      "minutes": 10,
+      "positions": 2,
+      "workers": 2,
+      "kw": 90,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 3,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "P20",
+      "name": "Floorpan & tunnel forming",
+      "plant": "press",
+      "kind": "press",
+      "inputs": {
+        "pan_steel": 1
+      },
+      "output": "pans",
+      "minutes": 12,
+      "positions": 2,
+      "workers": 2,
+      "kw": 85,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 11,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "B10",
+      "name": "Subassembly joining",
+      "plant": "body",
+      "kind": "weld",
+      "inputs": {
+        "panels_at_body": 1
+      },
+      "output": "subshell",
+      "minutes": 24,
+      "positions": 3,
+      "workers": 1,
+      "kw": 25,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 3,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "B20",
+      "name": "Framing & body inspection",
+      "plant": "body",
+      "kind": "weld",
+      "inputs": {
+        "subshell": 1
+      },
+      "output": "bare_shell",
+      "minutes": 26,
+      "positions": 4,
+      "workers": 2,
+      "kw": 28,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 11,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "T10",
+      "name": "Pretreatment",
+      "plant": "paint",
+      "kind": "tank",
+      "inputs": {
+        "bare_at_paint": 1,
+        "paint_chem": 1
+      },
+      "output": "prepared",
+      "minutes": 40,
+      "positions": 5,
+      "workers": 1,
+      "kw": 12,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 3,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "T20",
+      "name": "Primer / topcoat application",
+      "plant": "paint",
+      "kind": "paint",
+      "inputs": {
+        "prepared": 1
+      },
+      "output": "coated",
+      "minutes": 22,
+      "positions": 3,
+      "workers": 1,
+      "kw": 30,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 11,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "T30",
+      "name": "Curing oven dwell",
+      "plant": "paint",
+      "kind": "oven",
+      "inputs": {
+        "coated": 1
+      },
+      "output": "painted_shell",
+      "minutes": 90,
+      "positions": 12,
+      "workers": 0,
+      "kw": 15,
+      "continuous": true,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 19,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "C10",
+      "name": "Platform welding",
+      "plant": "assembly",
+      "kind": "weld",
+      "inputs": {
+        "pans_at_assembly": 1
+      },
+      "output": "platform",
+      "minutes": 21,
+      "positions": 3,
+      "workers": 1,
+      "kw": 25,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 3,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "C20",
+      "name": "Rolling chassis & drivetrain",
+      "plant": "assembly",
+      "kind": "bench",
+      "inputs": {
+        "platform": 1,
+        "engine_at_assembly": 1,
+        "gearbox_at_assembly": 1,
+        "axle_at_assembly": 1,
+        "wheel_kit": 1
+      },
+      "output": "rolling_chassis",
+      "minutes": 32,
+      "positions": 4,
+      "workers": 2,
+      "kw": 8,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 11,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "C30",
+      "name": "Body trim, wiring & glazing",
+      "plant": "assembly",
+      "kind": "bench",
+      "inputs": {
+        "paint_at_assembly": 1,
+        "trim_kit": 1
+      },
+      "output": "trimmed_shell",
+      "minutes": 35,
+      "positions": 5,
+      "workers": 2,
+      "kw": 5,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 19,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "C40",
+      "name": "Body-to-platform marriage",
+      "plant": "assembly",
+      "kind": "lift",
+      "inputs": {
+        "rolling_chassis": 1,
+        "trimmed_shell": 1
+      },
+      "output": "married",
+      "minutes": 18,
+      "positions": 3,
+      "workers": 2,
+      "kw": 8,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 27,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "C50",
+      "name": "Final assembly & fluids",
+      "plant": "assembly",
+      "kind": "bench",
+      "inputs": {
+        "married": 1,
+        "final_kit": 1
+      },
+      "output": "untested",
+      "minutes": 24,
+      "positions": 4,
+      "workers": 2,
+      "kw": 6,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 3,
+      "z": 11,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "Q10",
+      "name": "Rolling-road / leak inspection",
+      "plant": "quality",
+      "kind": "test",
+      "inputs": {
+        "untested_at_quality": 1
+      },
+      "output": "finished",
+      "minutes": 18,
+      "positions": 3,
+      "workers": 1,
+      "kw": 15,
+      "continuous": false,
+      "reject_pct": 4.0,
+      "reject_to": "rework",
+      "x": 3,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "Q20",
+      "name": "Quality rework",
+      "plant": "quality",
+      "kind": "bench",
+      "inputs": {
+        "rework": 1
+      },
+      "output": "repaired",
+      "minutes": 45,
+      "positions": 2,
+      "workers": 2,
+      "kw": 6,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 11,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "Q30",
+      "name": "Retest",
+      "plant": "quality",
+      "kind": "test",
+      "inputs": {
+        "repaired": 1
+      },
+      "output": "finished",
+      "minutes": 15,
+      "positions": 1,
+      "workers": 1,
+      "kw": 15,
+      "continuous": false,
+      "reject_pct": 10.0,
+      "reject_to": "",
+      "x": 19,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "D10",
+      "name": "Pre-delivery inspection",
+      "plant": "dealer_eu",
+      "kind": "bench",
+      "inputs": {
+        "eu_inbound": 1
+      },
+      "output": "delivered_eu",
+      "minutes": 24,
+      "positions": 3,
+      "workers": 1,
+      "kw": 4,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 3,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    },
+    {
+      "id": "D20",
+      "name": "Pre-delivery inspection",
+      "plant": "dealer_ex",
+      "kind": "bench",
+      "inputs": {
+        "ex_inbound": 1
+      },
+      "output": "delivered_ex",
+      "minutes": 24,
+      "positions": 3,
+      "workers": 1,
+      "kw": 4,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 3,
+      "z": 3,
+      "width": 5,
+      "depth": 4,
+      "height": 3
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "buy-castings",
+      "name": "Foundry",
+      "buffer": "castings",
+      "lead_min": 1800,
+      "review_min": 720,
+      "reorder_point": 90,
+      "target": 180,
+      "cost_eur": 225
+    },
+    {
+      "id": "buy-engine_parts",
+      "name": "Precision powertrain supplier",
+      "buffer": "engine_parts",
+      "lead_min": 2520,
+      "review_min": 720,
+      "reorder_point": 90,
+      "target": 180,
+      "cost_eur": 380
+    },
+    {
+      "id": "buy-gear_castings",
+      "name": "Foundry",
+      "buffer": "gear_castings",
+      "lead_min": 1800,
+      "review_min": 720,
+      "reorder_point": 90,
+      "target": 180,
+      "cost_eur": 95
+    },
+    {
+      "id": "buy-gear_steel",
+      "name": "Steel & forgings",
+      "buffer": "gear_steel",
+      "lead_min": 2160,
+      "review_min": 720,
+      "reorder_point": 90,
+      "target": 180,
+      "cost_eur": 105
+    },
+    {
+      "id": "buy-bearings",
+      "name": "Bearing supplier",
+      "buffer": "bearings",
+      "lead_min": 2160,
+      "review_min": 720,
+      "reorder_point": 90,
+      "target": 180,
+      "cost_eur": 75
+    },
+    {
+      "id": "buy-axle_steel",
+      "name": "Steel & forgings",
+      "buffer": "axle_steel",
+      "lead_min": 1800,
+      "review_min": 720,
+      "reorder_point": 90,
+      "target": 180,
+      "cost_eur": 88
+    },
+    {
+      "id": "buy-brake_kit",
+      "name": "Brake supplier",
+      "buffer": "brake_kit",
+      "lead_min": 2520,
+      "review_min": 720,
+      "reorder_point": 90,
+      "target": 180,
+      "cost_eur": 135
+    },
+    {
+      "id": "buy-body_steel",
+      "name": "Steel service centre",
+      "buffer": "body_steel",
+      "lead_min": 2160,
+      "review_min": 720,
+      "reorder_point": 90,
+      "target": 180,
+      "cost_eur": 310
+    },
+    {
+      "id": "buy-pan_steel",
+      "name": "Steel service centre",
+      "buffer": "pan_steel",
+      "lead_min": 2160,
+      "review_min": 720,
+      "reorder_point": 90,
+      "target": 180,
+      "cost_eur": 160
+    },
+    {
+      "id": "buy-paint_chem",
+      "name": "Coatings supplier",
+      "buffer": "paint_chem",
+      "lead_min": 1440,
+      "review_min": 720,
+      "reorder_point": 90,
+      "target": 180,
+      "cost_eur": 125
+    },
+    {
+      "id": "buy-wheel_kit",
+      "name": "Wheel and tyre supplier",
+      "buffer": "wheel_kit",
+      "lead_min": 1800,
+      "review_min": 720,
+      "reorder_point": 90,
+      "target": 180,
+      "cost_eur": 220
+    },
+    {
+      "id": "buy-trim_kit",
+      "name": "Glass / electrical / trim suppliers",
+      "buffer": "trim_kit",
+      "lead_min": 2880,
+      "review_min": 720,
+      "reorder_point": 90,
+      "target": 180,
+      "cost_eur": 395
+    },
+    {
+      "id": "buy-final_kit",
+      "name": "Fasteners / fluids / exterior supplier",
+      "buffer": "final_kit",
+      "lead_min": 1440,
+      "review_min": 720,
+      "reorder_point": 90,
+      "target": 180,
+      "cost_eur": 145
+    }
+  ],
+  "routes": [
+    {
+      "id": "EG",
+      "name": "truck",
+      "source": "engines",
+      "destination": "engine_at_assembly",
+      "lead_min": 110,
+      "interval_min": 180,
+      "capacity": 30,
+      "fleet": 2,
+      "cost_eur": 185
+    },
+    {
+      "id": "GG",
+      "name": "truck",
+      "source": "gearboxes",
+      "destination": "gearbox_at_assembly",
+      "lead_min": 220,
+      "interval_min": 240,
+      "capacity": 40,
+      "fleet": 3,
+      "cost_eur": 300
+    },
+    {
+      "id": "AG",
+      "name": "truck",
+      "source": "axles",
+      "destination": "axle_at_assembly",
+      "lead_min": 80,
+      "interval_min": 180,
+      "capacity": 36,
+      "fleet": 2,
+      "cost_eur": 140
+    },
+    {
+      "id": "PB",
+      "name": "tugger",
+      "source": "panels",
+      "destination": "panels_at_body",
+      "lead_min": 12,
+      "interval_min": 30,
+      "capacity": 8,
+      "fleet": 2,
+      "cost_eur": 14
+    },
+    {
+      "id": "PC",
+      "name": "tugger",
+      "source": "pans",
+      "destination": "pans_at_assembly",
+      "lead_min": 15,
+      "interval_min": 30,
+      "capacity": 8,
+      "fleet": 2,
+      "cost_eur": 15
+    },
+    {
+      "id": "BT",
+      "name": "carrier",
+      "source": "bare_shell",
+      "destination": "bare_at_paint",
+      "lead_min": 15,
+      "interval_min": 30,
+      "capacity": 8,
+      "fleet": 2,
+      "cost_eur": 15
+    },
+    {
+      "id": "TA",
+      "name": "carrier",
+      "source": "painted_shell",
+      "destination": "paint_at_assembly",
+      "lead_min": 15,
+      "interval_min": 30,
+      "capacity": 8,
+      "fleet": 2,
+      "cost_eur": 15
+    },
+    {
+      "id": "AQ",
+      "name": "carrier",
+      "source": "untested",
+      "destination": "untested_at_quality",
+      "lead_min": 10,
+      "interval_min": 30,
+      "capacity": 8,
+      "fleet": 2,
+      "cost_eur": 12
+    },
+    {
+      "id": "EU",
+      "name": "car carrier",
+      "source": "finished",
+      "destination": "eu_inbound",
+      "lead_min": 480,
+      "interval_min": 360,
+      "capacity": 18,
+      "fleet": 4,
+      "cost_eur": 650
+    },
+    {
+      "id": "PE",
+      "name": "rail",
+      "source": "finished",
+      "destination": "port_stock",
+      "lead_min": 420,
+      "interval_min": 720,
+      "capacity": 32,
+      "fleet": 2,
+      "cost_eur": 1250
+    },
+    {
+      "id": "EX",
+      "name": "RoRo",
+      "source": "port_stock",
+      "destination": "ex_inbound",
+      "lead_min": 10080,
+      "interval_min": 1440,
+      "capacity": 40,
+      "fleet": 8,
+      "cost_eur": 5400
+    }
+  ],
+  "demand": [
+    {
+      "id": "delivered_eu",
+      "buffer": "delivered_eu",
+      "daily": 48
+    },
+    {
+      "id": "delivered_ex",
+      "buffer": "delivered_ex",
+      "daily": 16
+    }
+  ]
+}

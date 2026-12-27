@@ -1,0 +1,154 @@
+{
+  "cam_job": {
+    "stock_mm": [
+      450,
+      120,
+      20
+    ],
+    "safe_z_mm": 12,
+    "rapid_mm_min": 5000,
+    "operations": [
+      {
+        "type": "drill",
+        "tool_id": 4,
+        "points_mm": [
+          [
+            25,
+            25
+          ],
+          [
+            65,
+            25
+          ]
+        ],
+        "depth_mm": 5,
+        "feed_mm_min": 180
+      },
+      {
+        "type": "contour",
+        "tool_id": 2,
+        "rect_mm": [
+          310,
+          20,
+          62,
+          35
+        ],
+        "depth_mm": 3,
+        "stepdown_mm": 3,
+        "feed_mm_min": 650
+      }
+    ]
+  },
+  "robot": {
+    "model": "ur10e",
+    "start_joints_rad": [
+      0.52,
+      -1.35,
+      1.57,
+      -0.43,
+      1.48,
+      0.28
+    ],
+    "base_frame": {
+      "translation_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "tool_frame": {
+      "translation_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "workpiece_frame": {
+    "translation_m": [
+      -0.6289095288793972,
+      -0.5729424318748495,
+      0.5487754774593171
+    ],
+    "rpy_deg": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "tcp_orientation_rpy_deg": [
+    77.61196317315134,
+    -14.602943729435934,
+    -51.71813628412459
+  ],
+  "rail_positions_m": [
+    0.0,
+    0.2,
+    0.45
+  ],
+  "sample_step_mm": 30.0,
+  "robot_rapid_mm_min": 6500.0,
+  "cutting_feed_scale": 1.0,
+  "joint_speed_rad_s": 1.1,
+  "tool_change_s": 14.0,
+  "collision_scene": {
+    "obstacles": [
+      {
+        "name": "Reference elbow clearance demonstration fixture",
+        "min_m": [
+          0.0006560000000000003,
+          -0.0020239999999999998,
+          0.65438
+        ],
+        "max_m": [
+          0.032656000000000004,
+          0.029976000000000003,
+          0.68638
+        ]
+      }
+    ],
+    "self_collision": true,
+    "floor_z_m": null
+  },
+  "review_confirmed": true,
+  "external_axis": {
+    "kind": "rail_x",
+    "lower_m": [
+      -0.1
+    ],
+    "upper_m": [
+      0.8
+    ],
+    "start_m": [
+      0.0
+    ],
+    "velocity_m_s": [
+      0.27
+    ],
+    "acceleration_m_s2": [
+      0.55
+    ]
+  },
+  "candidate_positions_m": [
+    [
+      0.0
+    ],
+    [
+      0.2
+    ],
+    [
+      0.45
+    ]
+  ],
+  "objective": "min_time"
+}

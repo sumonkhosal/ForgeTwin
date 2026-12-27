@@ -1,0 +1,126 @@
+{
+  "tree": {
+    "part": "finished",
+    "qty": 1,
+    "stage": "Q10",
+    "children": [
+      {
+        "part": "environment_reviewed",
+        "qty": 1,
+        "stage": "C50",
+        "children": [
+          {
+            "part": "integrated",
+            "qty": 1,
+            "stage": "C40",
+            "children": [
+              {
+                "part": "frames",
+                "qty": 1,
+                "stage": "E30",
+                "children": [
+                  {
+                    "part": "frame_dwell",
+                    "qty": 1,
+                    "stage": "F20",
+                    "children": [
+                      {
+                        "part": "frame_reviewed",
+                        "qty": 1,
+                        "stage": "F10",
+                        "children": [
+                          {
+                            "part": "airframe_kits",
+                            "qty": 1,
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "part": "electronics_ready",
+                "qty": 1,
+                "stage": "E20",
+                "children": [
+                  {
+                    "part": "electronics_received",
+                    "qty": 1,
+                    "stage": "E10",
+                    "children": [
+                      {
+                        "part": "electronics_kits",
+                        "qty": 1,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "part": "modules_ready",
+                "qty": 1,
+                "stage": "M20",
+                "children": [
+                  {
+                    "part": "modules_received",
+                    "qty": 1,
+                    "stage": "M10",
+                    "children": [
+                      {
+                        "part": "module_kits",
+                        "qty": 1,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "part": "imaging_ready",
+                "qty": 1,
+                "stage": "O20",
+                "children": [
+                  {
+                    "part": "imaging_received",
+                    "qty": 1,
+                    "stage": "O10",
+                    "children": [
+                      {
+                        "part": "imaging_kits",
+                        "qty": 1,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "part": "power_kits",
+                "qty": 1,
+                "children": []
+              },
+              {
+                "part": "packaging_kits",
+                "qty": 1,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "purchased_kits_per_unit": {
+    "airframe_kits": 1,
+    "electronics_kits": 1,
+    "module_kits": 1,
+    "imaging_kits": 1,
+    "power_kits": 1,
+    "packaging_kits": 1
+  },
+  "nominal_purchased_cost_eur": 1505,
+  "scope": "Nominal kit-level BOM without yield, scrap or replacements"
+}

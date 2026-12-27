@@ -1,0 +1,502 @@
+{
+  "schema_version": "forgetwin-cam-strategy-025",
+  "mode": "UNVERIFIED_COMPARATIVE_STUDY",
+  "baseline_cycle_s": 439.24,
+  "fastest_illustrative_id": "raster_t2_reference",
+  "fastest_illustrative_cycle_s": 436.88,
+  "candidates": [
+    {
+      "id": "original",
+      "available": true,
+      "cycle_s": 439.24,
+      "delta_vs_original_s": 0.0,
+      "timing_s": {
+        "cutting_s": 384.079,
+        "plunge_s": 21.853,
+        "rapid_s": 7.309,
+        "assumed_tool_change_s": 16.0,
+        "assumed_misc_s": 10.0,
+        "cutting_distance_mm": 4947.484,
+        "rapid_distance_mm": 609.069,
+        "total_recomputed_s": 439.241
+      },
+      "tools": [
+        2,
+        4
+      ],
+      "pocket_patterns": [
+        "offset"
+      ],
+      "operations": 4,
+      "tool_changes": 2,
+      "motion_segments": 126,
+      "distance_mm": 5556.55,
+      "description": "Current parameters"
+    },
+    {
+      "id": "raster_t1_reference",
+      "available": true,
+      "cycle_s": 847.19,
+      "delta_vs_original_s": 407.95,
+      "timing_s": {
+        "cutting_s": 790.404,
+        "plunge_s": 23.704,
+        "rapid_s": 7.086,
+        "assumed_tool_change_s": 16.0,
+        "assumed_misc_s": 10.0,
+        "cutting_distance_mm": 7641.5,
+        "rapid_distance_mm": 590.488,
+        "total_recomputed_s": 847.195
+      },
+      "tools": [
+        1,
+        2,
+        4
+      ],
+      "pocket_patterns": [
+        "raster"
+      ],
+      "operations": 4,
+      "tool_changes": 2,
+      "motion_segments": 181,
+      "distance_mm": 8231.99,
+      "description": "Illustrative alternative: raster t1 reference"
+    },
+    {
+      "id": "raster_t1_slower_assumption",
+      "available": true,
+      "cycle_s": 1076.55,
+      "delta_vs_original_s": 637.31,
+      "timing_s": {
+        "cutting_s": 1017.553,
+        "plunge_s": 25.908,
+        "rapid_s": 7.086,
+        "assumed_tool_change_s": 16.0,
+        "assumed_misc_s": 10.0,
+        "cutting_distance_mm": 7641.5,
+        "rapid_distance_mm": 590.488,
+        "total_recomputed_s": 1076.547
+      },
+      "tools": [
+        1,
+        2,
+        4
+      ],
+      "pocket_patterns": [
+        "raster"
+      ],
+      "operations": 4,
+      "tool_changes": 2,
+      "motion_segments": 181,
+      "distance_mm": 8231.99,
+      "description": "Illustrative alternative: raster t1 slower assumption"
+    },
+    {
+      "id": "raster_t2_reference",
+      "available": true,
+      "cycle_s": 436.88,
+      "delta_vs_original_s": -2.36,
+      "timing_s": {
+        "cutting_s": 381.36,
+        "plunge_s": 21.853,
+        "rapid_s": 7.668,
+        "assumed_tool_change_s": 16.0,
+        "assumed_misc_s": 10.0,
+        "cutting_distance_mm": 4913.5,
+        "rapid_distance_mm": 638.982,
+        "total_recomputed_s": 436.881
+      },
+      "tools": [
+        2,
+        4
+      ],
+      "pocket_patterns": [
+        "raster"
+      ],
+      "operations": 4,
+      "tool_changes": 2,
+      "motion_segments": 117,
+      "distance_mm": 5552.48,
+      "description": "Illustrative alternative: raster t2 reference"
+    },
+    {
+      "id": "raster_t2_slower_assumption",
+      "available": true,
+      "cycle_s": 529.27,
+      "delta_vs_original_s": 90.03,
+      "timing_s": {
+        "cutting_s": 472.16,
+        "plunge_s": 23.44,
+        "rapid_s": 7.668,
+        "assumed_tool_change_s": 16.0,
+        "assumed_misc_s": 10.0,
+        "cutting_distance_mm": 4913.5,
+        "rapid_distance_mm": 638.982,
+        "total_recomputed_s": 529.268
+      },
+      "tools": [
+        2,
+        4
+      ],
+      "pocket_patterns": [
+        "raster"
+      ],
+      "operations": 4,
+      "tool_changes": 2,
+      "motion_segments": 117,
+      "distance_mm": 5552.48,
+      "description": "Illustrative alternative: raster t2 slower assumption"
+    },
+    {
+      "id": "raster_y_t1_reference",
+      "available": true,
+      "cycle_s": 847.22,
+      "delta_vs_original_s": 407.98,
+      "timing_s": {
+        "cutting_s": 790.404,
+        "plunge_s": 23.704,
+        "rapid_s": 7.106,
+        "assumed_tool_change_s": 16.0,
+        "assumed_misc_s": 10.0,
+        "cutting_distance_mm": 7641.5,
+        "rapid_distance_mm": 592.206,
+        "total_recomputed_s": 847.215
+      },
+      "tools": [
+        1,
+        2,
+        4
+      ],
+      "pocket_patterns": [
+        "raster_y"
+      ],
+      "operations": 4,
+      "tool_changes": 2,
+      "motion_segments": 211,
+      "distance_mm": 8233.71,
+      "description": "Illustrative alternative: raster y t1 reference"
+    },
+    {
+      "id": "raster_y_t1_slower_assumption",
+      "available": true,
+      "cycle_s": 1076.57,
+      "delta_vs_original_s": 637.33,
+      "timing_s": {
+        "cutting_s": 1017.553,
+        "plunge_s": 25.908,
+        "rapid_s": 7.106,
+        "assumed_tool_change_s": 16.0,
+        "assumed_misc_s": 10.0,
+        "cutting_distance_mm": 7641.5,
+        "rapid_distance_mm": 592.206,
+        "total_recomputed_s": 1076.567
+      },
+      "tools": [
+        1,
+        2,
+        4
+      ],
+      "pocket_patterns": [
+        "raster_y"
+      ],
+      "operations": 4,
+      "tool_changes": 2,
+      "motion_segments": 211,
+      "distance_mm": 8233.71,
+      "description": "Illustrative alternative: raster y t1 slower assumption"
+    },
+    {
+      "id": "raster_y_t2_reference",
+      "available": true,
+      "cycle_s": 437.06,
+      "delta_vs_original_s": -2.18,
+      "timing_s": {
+        "cutting_s": 381.6,
+        "plunge_s": 21.853,
+        "rapid_s": 7.606,
+        "assumed_tool_change_s": 16.0,
+        "assumed_misc_s": 10.0,
+        "cutting_distance_mm": 4916.5,
+        "rapid_distance_mm": 633.863,
+        "total_recomputed_s": 437.06
+      },
+      "tools": [
+        2,
+        4
+      ],
+      "pocket_patterns": [
+        "raster_y"
+      ],
+      "operations": 4,
+      "tool_changes": 2,
+      "motion_segments": 135,
+      "distance_mm": 5550.36,
+      "description": "Illustrative alternative: raster y t2 reference"
+    },
+    {
+      "id": "raster_y_t2_slower_assumption",
+      "available": true,
+      "cycle_s": 529.53,
+      "delta_vs_original_s": 90.29,
+      "timing_s": {
+        "cutting_s": 472.48,
+        "plunge_s": 23.44,
+        "rapid_s": 7.606,
+        "assumed_tool_change_s": 16.0,
+        "assumed_misc_s": 10.0,
+        "cutting_distance_mm": 4916.5,
+        "rapid_distance_mm": 633.863,
+        "total_recomputed_s": 529.526
+      },
+      "tools": [
+        2,
+        4
+      ],
+      "pocket_patterns": [
+        "raster_y"
+      ],
+      "operations": 4,
+      "tool_changes": 2,
+      "motion_segments": 135,
+      "distance_mm": 5550.36,
+      "description": "Illustrative alternative: raster y t2 slower assumption"
+    },
+    {
+      "id": "offset_t1_reference",
+      "available": true,
+      "cycle_s": 851.51,
+      "delta_vs_original_s": 412.27,
+      "timing_s": {
+        "cutting_s": 795.089,
+        "plunge_s": 23.704,
+        "rapid_s": 6.712,
+        "assumed_tool_change_s": 16.0,
+        "assumed_misc_s": 10.0,
+        "cutting_distance_mm": 7683.662,
+        "rapid_distance_mm": 559.367,
+        "total_recomputed_s": 851.506
+      },
+      "tools": [
+        1,
+        2,
+        4
+      ],
+      "pocket_patterns": [
+        "offset"
+      ],
+      "operations": 4,
+      "tool_changes": 2,
+      "motion_segments": 208,
+      "distance_mm": 8243.03,
+      "description": "Illustrative alternative: offset t1 reference"
+    },
+    {
+      "id": "offset_t1_slower_assumption",
+      "available": true,
+      "cycle_s": 1082.42,
+      "delta_vs_original_s": 643.18,
+      "timing_s": {
+        "cutting_s": 1023.799,
+        "plunge_s": 25.908,
+        "rapid_s": 6.712,
+        "assumed_tool_change_s": 16.0,
+        "assumed_misc_s": 10.0,
+        "cutting_distance_mm": 7683.662,
+        "rapid_distance_mm": 559.367,
+        "total_recomputed_s": 1082.419
+      },
+      "tools": [
+        1,
+        2,
+        4
+      ],
+      "pocket_patterns": [
+        "offset"
+      ],
+      "operations": 4,
+      "tool_changes": 2,
+      "motion_segments": 208,
+      "distance_mm": 8243.03,
+      "description": "Illustrative alternative: offset t1 slower assumption"
+    },
+    {
+      "id": "offset_t2_reference",
+      "available": true,
+      "cycle_s": 439.24,
+      "delta_vs_original_s": 0.0,
+      "timing_s": {
+        "cutting_s": 384.079,
+        "plunge_s": 21.853,
+        "rapid_s": 7.309,
+        "assumed_tool_change_s": 16.0,
+        "assumed_misc_s": 10.0,
+        "cutting_distance_mm": 4947.484,
+        "rapid_distance_mm": 609.069,
+        "total_recomputed_s": 439.241
+      },
+      "tools": [
+        2,
+        4
+      ],
+      "pocket_patterns": [
+        "offset"
+      ],
+      "operations": 4,
+      "tool_changes": 2,
+      "motion_segments": 126,
+      "distance_mm": 5556.55,
+      "description": "Illustrative alternative: offset t2 reference"
+    },
+    {
+      "id": "offset_t2_slower_assumption",
+      "available": true,
+      "cycle_s": 532.53,
+      "delta_vs_original_s": 93.29,
+      "timing_s": {
+        "cutting_s": 475.785,
+        "plunge_s": 23.44,
+        "rapid_s": 7.309,
+        "assumed_tool_change_s": 16.0,
+        "assumed_misc_s": 10.0,
+        "cutting_distance_mm": 4947.484,
+        "rapid_distance_mm": 609.069,
+        "total_recomputed_s": 532.534
+      },
+      "tools": [
+        2,
+        4
+      ],
+      "pocket_patterns": [
+        "offset"
+      ],
+      "operations": 4,
+      "tool_changes": 2,
+      "motion_segments": 126,
+      "distance_mm": 5556.55,
+      "description": "Illustrative alternative: offset t2 slower assumption"
+    },
+    {
+      "id": "oneway_x_t1_reference",
+      "available": true,
+      "cycle_s": 949.12,
+      "delta_vs_original_s": 509.88,
+      "timing_s": {
+        "cutting_s": 777.404,
+        "plunge_s": 102.038,
+        "rapid_s": 43.682,
+        "assumed_tool_change_s": 16.0,
+        "assumed_misc_s": 10.0,
+        "cutting_distance_mm": 8229.5,
+        "rapid_distance_mm": 3640.19,
+        "total_recomputed_s": 949.125
+      },
+      "tools": [
+        1,
+        2,
+        4
+      ],
+      "pocket_patterns": [
+        "oneway_x"
+      ],
+      "operations": 4,
+      "tool_changes": 2,
+      "motion_segments": 271,
+      "distance_mm": 11869.69,
+      "description": "Illustrative alternative: oneway x t1 reference"
+    },
+    {
+      "id": "oneway_x_t1_slower_assumption",
+      "available": true,
+      "cycle_s": 1200.25,
+      "delta_vs_original_s": 761.01,
+      "timing_s": {
+        "cutting_s": 1000.219,
+        "plunge_s": 130.353,
+        "rapid_s": 43.682,
+        "assumed_tool_change_s": 16.0,
+        "assumed_misc_s": 10.0,
+        "cutting_distance_mm": 8229.5,
+        "rapid_distance_mm": 3640.19,
+        "total_recomputed_s": 1200.254
+      },
+      "tools": [
+        1,
+        2,
+        4
+      ],
+      "pocket_patterns": [
+        "oneway_x"
+      ],
+      "operations": 4,
+      "tool_changes": 2,
+      "motion_segments": 271,
+      "distance_mm": 11869.69,
+      "description": "Illustrative alternative: oneway x t1 slower assumption"
+    },
+    {
+      "id": "oneway_x_t2_reference",
+      "available": true,
+      "cycle_s": 476.95,
+      "delta_vs_original_s": 37.71,
+      "timing_s": {
+        "cutting_s": 372.96,
+        "plunge_s": 51.933,
+        "rapid_s": 26.061,
+        "assumed_tool_change_s": 16.0,
+        "assumed_misc_s": 10.0,
+        "cutting_distance_mm": 5184.5,
+        "rapid_distance_mm": 2171.784,
+        "total_recomputed_s": 476.955
+      },
+      "tools": [
+        2,
+        4
+      ],
+      "pocket_patterns": [
+        "oneway_x"
+      ],
+      "operations": 4,
+      "tool_changes": 2,
+      "motion_segments": 165,
+      "distance_mm": 7356.28,
+      "description": "Illustrative alternative: oneway x t2 reference"
+    },
+    {
+      "id": "oneway_x_t2_slower_assumption",
+      "available": true,
+      "cycle_s": 576.57,
+      "delta_vs_original_s": 137.33,
+      "timing_s": {
+        "cutting_s": 460.96,
+        "plunge_s": 63.547,
+        "rapid_s": 26.061,
+        "assumed_tool_change_s": 16.0,
+        "assumed_misc_s": 10.0,
+        "cutting_distance_mm": 5184.5,
+        "rapid_distance_mm": 2171.784,
+        "total_recomputed_s": 576.568
+      },
+      "tools": [
+        2,
+        4
+      ],
+      "pocket_patterns": [
+        "oneway_x"
+      ],
+      "operations": 4,
+      "tool_changes": 2,
+      "motion_segments": 165,
+      "distance_mm": 7356.28,
+      "description": "Illustrative alternative: oneway x t2 slower assumption"
+    }
+  ],
+  "machine_ready": false,
+  "requires_operator_review": true,
+  "assumptions": [
+    "All strategies use the same geometry, stock, setup and declared virtual keepouts; invalid ones are rejected.",
+    "Every time is a reference distance/feed estimate plus 8 s per tool change and 10 s misc; no acceleration, dwell, tool wear, or actual CNC measurements.",
+    "Tool diameters and illustrative feeds alter nominal travel time; surface finish, engagement, chips, holder and part reachability are NOT proven equivalent.",
+    "Concentric, two-direction raster and one-way references are not engagement-controlled adaptive roughing.",
+    "A fast estimate does NOT make a strategy safe or manufacturing-feasible; external CAM, fixturing and machinist approval remain mandatory."
+  ]
+}

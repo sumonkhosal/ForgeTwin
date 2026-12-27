@@ -1,0 +1,41 @@
+{
+  "schema_version": "forgetwin-factory-interference-v046-1",
+  "origin": "SIMULATED",
+  "hardware_output": false,
+  "machine_approved": false,
+  "source_sha256": "bd32aabadfd9aaae99ae694864af8563d8dbddd3dda6aaf3d31c0feb232acee3",
+  "study_sha256": "e57b54badb08d237b700c077e622ae08875092f153be5d52e5d00800617d96ba",
+  "status": "NO_CONTACT_IN_SAMPLES",
+  "checks": 26460,
+  "sampled_times": 147,
+  "sampled_contacts": 0,
+  "sampled_margin_violations": 0,
+  "minimum_clearance_mm": 328.458,
+  "closest_pair": {
+    "source": "axis_1/L1",
+    "target": "fixture_1",
+    "time_s": 12.3333
+  },
+  "events": [],
+  "events_truncated": false,
+  "interactions": [],
+  "coverage": {
+    "robot_tracks": 2,
+    "factory_assets_declared": 10,
+    "factory_assets_checked": 10,
+    "excluded_asset_ids": [],
+    "station_boxes": 2,
+    "robot_envelope": "uniform capsule radius (user-adjustable)",
+    "poses_held_before_and_after_own_track": true,
+    "timeline_sample_interval_s": 0.35,
+    "cad_mesh_narrow_phase": false,
+    "continuous_swept_check": false
+  },
+  "warnings": [
+    "Only a time-sampled geometric proxy. Interpolation can miss collisions between samples.",
+    "All tracks hold their first/last joint pose outside active motion, including parked robots.",
+    "Machine envelopes are conservative rotated-footprint AABBs, not OEM collision geometry.",
+    "Exclusion of mounted/known equipment is explicit and removes that equipment from checking.",
+    "Results are NOT a safety validation, collision-free guarantee, or permission to operate."
+  ]
+}

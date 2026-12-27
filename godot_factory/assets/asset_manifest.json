@@ -1,0 +1,2669 @@
+{
+  "schema_version": "forgetwin-visual-geometry-v3",
+  "version": "3.0.0",
+  "coordinate": "Y-up, metres",
+  "max_faces_budget": 25000,
+  "count": 95,
+  "assets": {
+    "abb_irb6700": {
+      "path": "assets/models/abb_irb6700.glb",
+      "canonical_glb": "assets/cad/glb/abb_irb6700.glb",
+      "sha256": "b3b8e8fc5ecbd6a3aef60d147f1455b5473a01a706807427e69aa21a6877b575",
+      "bytes": 15584,
+      "nodes": 15,
+      "vertices": 420,
+      "faces": 780,
+      "bounds_min_m": [
+        -0.4923,
+        0.0,
+        -0.4627
+      ],
+      "bounds_max_m": [
+        2.7202,
+        2.1452,
+        0.4627
+      ],
+      "extents_m": [
+        3.2125,
+        2.1452,
+        0.9254
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "abb_irb8700": {
+      "path": "assets/models/abb_irb8700.glb",
+      "canonical_glb": "assets/cad/glb/abb_irb8700.glb",
+      "sha256": "d54038f0733bb847e73946a21aa1b9dc0d73e2f2647aa18139389ad1e9246df5",
+      "bytes": 15572,
+      "nodes": 15,
+      "vertices": 420,
+      "faces": 780,
+      "bounds_min_m": [
+        -0.566,
+        0.0,
+        -0.5242
+      ],
+      "bounds_max_m": [
+        3.6763,
+        2.4704,
+        0.5242
+      ],
+      "extents_m": [
+        4.2423,
+        2.4704,
+        1.0484
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "accumulation_table": {
+      "path": "assets/models/accumulation_table.glb",
+      "canonical_glb": "assets/cad/glb/accumulation_table.glb",
+      "sha256": "bd35109d811d012d5ed9d1d2391303b28b3617bab5a59aae082e2e33572ce43f",
+      "bytes": 26464,
+      "nodes": 29,
+      "vertices": 804,
+      "faces": 1492,
+      "bounds_min_m": [
+        -1.275,
+        0.0,
+        -1.5535
+      ],
+      "bounds_max_m": [
+        1.275,
+        1.8325,
+        1.175
+      ],
+      "extents_m": [
+        2.55,
+        1.8325,
+        2.7285
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "air_knife_dryer": {
+      "path": "assets/models/air_knife_dryer.glb",
+      "canonical_glb": "assets/cad/glb/air_knife_dryer.glb",
+      "sha256": "599507df69ab7f59ea2ddbdf553b52cbb4019919507cd94d56bdd38202bf94ce",
+      "bytes": 37016,
+      "nodes": 45,
+      "vertices": 1062,
+      "faces": 1944,
+      "bounds_min_m": [
+        -1.675,
+        0.0,
+        -1.3035
+      ],
+      "bounds_max_m": [
+        1.675,
+        2.9825,
+        0.925
+      ],
+      "extents_m": [
+        3.35,
+        2.9825,
+        2.2285
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "bagger": {
+      "path": "assets/models/bagger.glb",
+      "canonical_glb": "assets/cad/glb/bagger.glb",
+      "sha256": "2082a4b9e86c389ae2eb0feab9ea1d3dd6ba89d437d31ddcb3ddad0d75d1ea79",
+      "bytes": 10588,
+      "nodes": 12,
+      "vertices": 164,
+      "faces": 280,
+      "bounds_min_m": [
+        -1.3,
+        0.16,
+        -0.95
+      ],
+      "bounds_max_m": [
+        1.375,
+        3.95,
+        0.95
+      ],
+      "extents_m": [
+        2.675,
+        3.79,
+        1.9
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "band_saw": {
+      "path": "assets/models/band_saw.glb",
+      "canonical_glb": "assets/cad/glb/band_saw.glb",
+      "sha256": "9af96f66d3e2958e2479f3ab3b8ff11c08def294c75d8945b8deac761c814160",
+      "bytes": 12056,
+      "nodes": 13,
+      "vertices": 260,
+      "faces": 468,
+      "bounds_min_m": [
+        -1.3,
+        0.03,
+        -1.0535
+      ],
+      "bounds_max_m": [
+        1.3,
+        2.3325,
+        0.75
+      ],
+      "extents_m": [
+        2.6,
+        2.3025,
+        1.8035
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "belt_conveyor": {
+      "path": "assets/models/belt_conveyor.glb",
+      "canonical_glb": "assets/cad/glb/belt_conveyor.glb",
+      "sha256": "2767632dd53c62edc21f301fe50c362c3968ceb0a298343c5dadf04b70448d83",
+      "bytes": 40740,
+      "nodes": 46,
+      "vertices": 1304,
+      "faces": 2424,
+      "bounds_min_m": [
+        -2.3,
+        0.0,
+        -0.9135
+      ],
+      "bounds_max_m": [
+        2.3,
+        1.7325,
+        0.68
+      ],
+      "extents_m": [
+        4.6,
+        1.7325,
+        1.5935
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "blanch": {
+      "path": "assets/models/blanch.glb",
+      "canonical_glb": "assets/cad/glb/blanch.glb",
+      "sha256": "b83ed3fb858af3303605dd7e0daf978b2938ecb1cb9809dd2563b6c39af1253a",
+      "bytes": 12220,
+      "nodes": 13,
+      "vertices": 274,
+      "faces": 496,
+      "bounds_min_m": [
+        -2.65,
+        0.16,
+        -1.15
+      ],
+      "bounds_max_m": [
+        2.65,
+        2.7,
+        1.15
+      ],
+      "extents_m": [
+        5.3,
+        2.54,
+        2.3
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "carton_sealer": {
+      "path": "assets/models/carton_sealer.glb",
+      "canonical_glb": "assets/cad/glb/carton_sealer.glb",
+      "sha256": "bcc2b1b1e20b48677ffd4314cdbf522f6512ec7bd1bc451448a2936926d9e69d",
+      "bytes": 29568,
+      "nodes": 34,
+      "vertices": 844,
+      "faces": 1552,
+      "bounds_min_m": [
+        -1.275,
+        0.0,
+        -1.1285
+      ],
+      "bounds_max_m": [
+        1.275,
+        2.3825,
+        0.7855
+      ],
+      "extents_m": [
+        2.55,
+        2.3825,
+        1.914
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "case_erector": {
+      "path": "assets/models/case_erector.glb",
+      "canonical_glb": "assets/cad/glb/case_erector.glb",
+      "sha256": "080df58b7374e8a2f98685e094c17eb16e09b92c4477d4aec9b4773fc827a74a",
+      "bytes": 31464,
+      "nodes": 37,
+      "vertices": 868,
+      "faces": 1588,
+      "bounds_min_m": [
+        -1.225,
+        0.0,
+        -1.2785
+      ],
+      "bounds_max_m": [
+        1.225,
+        2.9825,
+        0.9
+      ],
+      "extents_m": [
+        2.45,
+        2.9825,
+        2.1785
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "casepack": {
+      "path": "assets/models/casepack.glb",
+      "canonical_glb": "assets/cad/glb/casepack.glb",
+      "sha256": "fa57f25fba5c7c4f3def0089a08c6be4abf39527afcb1cd6bee9a3c032414ee2",
+      "bytes": 16920,
+      "nodes": 20,
+      "vertices": 432,
+      "faces": 784,
+      "bounds_min_m": [
+        -1.6,
+        0.16,
+        -1.0
+      ],
+      "bounds_max_m": [
+        1.6,
+        2.875,
+        1.0
+      ],
+      "extents_m": [
+        3.2,
+        2.715,
+        2.0
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "checkweigher": {
+      "path": "assets/models/checkweigher.glb",
+      "canonical_glb": "assets/cad/glb/checkweigher.glb",
+      "sha256": "55377a30a92e0c9a120082fd1d8068ee0df9302d2bc1dfd557c999353ff7f102",
+      "bytes": 29084,
+      "nodes": 33,
+      "vertices": 836,
+      "faces": 1540,
+      "bounds_min_m": [
+        -1.3,
+        0.0,
+        -1.0135
+      ],
+      "bounds_max_m": [
+        1.3,
+        2.4325,
+        0.635
+      ],
+      "extents_m": [
+        2.6,
+        2.4325,
+        1.6485
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "cnc": {
+      "path": "assets/models/cnc.glb",
+      "canonical_glb": "assets/cad/glb/cnc.glb",
+      "sha256": "d9995cef130fabe07c811a7fcda7ecfc974f3dfd5a76fdb52e69cd0daca4a4c9",
+      "bytes": 10248,
+      "nodes": 11,
+      "vertices": 156,
+      "faces": 268,
+      "bounds_min_m": [
+        -1.75,
+        0.06,
+        -1.41
+      ],
+      "bounds_max_m": [
+        1.75,
+        3.2,
+        1.45
+      ],
+      "extents_m": [
+        3.5,
+        3.14,
+        2.86
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "cnc_head_horizontal": {
+      "path": "assets/models/cnc_head_horizontal.glb",
+      "canonical_glb": "assets/cad/glb/cnc_head_horizontal.glb",
+      "sha256": "c83dbf4cfbb370de552503cbba58c852713dd738ce393926e75c7b39dd62d944",
+      "bytes": 4968,
+      "nodes": 3,
+      "vertices": 92,
+      "faces": 172,
+      "bounds_min_m": [
+        -0.25,
+        -0.24,
+        -0.225
+      ],
+      "bounds_max_m": [
+        1.22,
+        0.24,
+        0.225
+      ],
+      "extents_m": [
+        1.47,
+        0.48,
+        0.45
+      ],
+      "mount_type": "overhead_spindle",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "cnc_head_laser": {
+      "path": "assets/models/cnc_head_laser.glb",
+      "canonical_glb": "assets/cad/glb/cnc_head_laser.glb",
+      "sha256": "e16340c4dd6c0af14ad839aeeca1bdd9aca73204a8e2d8c82377fd63bbdc4687",
+      "bytes": 4972,
+      "nodes": 3,
+      "vertices": 92,
+      "faces": 172,
+      "bounds_min_m": [
+        -0.25,
+        -0.94,
+        -0.225
+      ],
+      "bounds_max_m": [
+        0.25,
+        0.24,
+        0.225
+      ],
+      "extents_m": [
+        0.5,
+        1.18,
+        0.45
+      ],
+      "mount_type": "overhead_spindle",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "cnc_head_vertical": {
+      "path": "assets/models/cnc_head_vertical.glb",
+      "canonical_glb": "assets/cad/glb/cnc_head_vertical.glb",
+      "sha256": "733e43a06f562a7c5fd2204d7dde3cbcd6d0c22f82fec7eb0d6ca0bf16f615cc",
+      "bytes": 4960,
+      "nodes": 3,
+      "vertices": 92,
+      "faces": 172,
+      "bounds_min_m": [
+        -0.25,
+        -1.125,
+        -0.225
+      ],
+      "bounds_max_m": [
+        0.25,
+        0.24,
+        0.225
+      ],
+      "extents_m": [
+        0.5,
+        1.365,
+        0.45
+      ],
+      "mount_type": "overhead_spindle",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "cnc_lathe": {
+      "path": "assets/models/cnc_lathe.glb",
+      "canonical_glb": "assets/cad/glb/cnc_lathe.glb",
+      "sha256": "7b25746fc5a48034dc7e4455dc645b82e0d337544a3e9f799a3d2d5ccb351181",
+      "bytes": 15892,
+      "nodes": 19,
+      "vertices": 334,
+      "faces": 592,
+      "bounds_min_m": [
+        -1.7,
+        0.025,
+        -1.5785
+      ],
+      "bounds_max_m": [
+        1.7,
+        3.1325,
+        1.275
+      ],
+      "extents_m": [
+        3.4,
+        3.1075,
+        2.8535
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "cnc_mill": {
+      "path": "assets/models/cnc_mill.glb",
+      "canonical_glb": "assets/cad/glb/cnc_mill.glb",
+      "sha256": "9d5cc400c87768d44369ffbaec4530eb3c8a99bc70449a854b007613b5499f40",
+      "bytes": 19252,
+      "nodes": 26,
+      "vertices": 364,
+      "faces": 624,
+      "bounds_min_m": [
+        -1.6,
+        0.025,
+        -1.7535
+      ],
+      "bounds_max_m": [
+        1.6,
+        3.3325,
+        1.45
+      ],
+      "extents_m": [
+        3.2,
+        3.3075,
+        3.2035
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "cnc_vertical_reference": {
+      "path": "assets/models/cnc_vertical_reference.glb",
+      "canonical_glb": "assets/cad/glb/cnc_vertical_reference.glb",
+      "sha256": "d1fde4bf44aea33252f7cd23a792a84fe3d6a066bf99d620df95c235548572a2",
+      "bytes": 841964,
+      "nodes": 169,
+      "vertices": 54068,
+      "faces": 20587,
+      "bounds_min_m": [
+        -1.264,
+        0.0,
+        -1.1225
+      ],
+      "bounds_max_m": [
+        1.685,
+        2.624,
+        1.353
+      ],
+      "extents_m": [
+        2.949,
+        2.624,
+        2.4755
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "cobot": {
+      "path": "assets/models/cobot.glb",
+      "canonical_glb": "assets/cad/glb/cobot.glb",
+      "sha256": "54dbafae9fc20bfc90bcda4546d9bc8811ca8babcf8517e661d31a8a1c69ffa9",
+      "bytes": 10992,
+      "nodes": 9,
+      "vertices": 310,
+      "faces": 584,
+      "bounds_min_m": [
+        -0.3,
+        0.02,
+        -0.3
+      ],
+      "bounds_max_m": [
+        1.17,
+        1.65,
+        0.3
+      ],
+      "extents_m": [
+        1.47,
+        1.63,
+        0.6
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "cobot_ur10e_pose_folded": {
+      "path": "assets/models/cobot_ur10e_pose_folded.glb",
+      "canonical_glb": "assets/cad/glb/cobot_ur10e_pose_folded.glb",
+      "sha256": "b6e90f35a95669eb7f2a144626541ede560804931bde2bf0769e713cc41ed9ca",
+      "bytes": 491504,
+      "nodes": 125,
+      "vertices": 24683,
+      "faces": 17270,
+      "bounds_min_m": [
+        -0.7347,
+        0.0,
+        -0.215
+      ],
+      "bounds_max_m": [
+        0.215,
+        1.6302,
+        0.2451
+      ],
+      "extents_m": [
+        0.9497,
+        1.6302,
+        0.4601
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "cobot_ur10e_pose_reaching": {
+      "path": "assets/models/cobot_ur10e_pose_reaching.glb",
+      "canonical_glb": "assets/cad/glb/cobot_ur10e_pose_reaching.glb",
+      "sha256": "944eebdb2ae3849615591f8524a2d6c4c31b887a126cd21a11d9e5e973375f75",
+      "bytes": 485336,
+      "nodes": 125,
+      "vertices": 24670,
+      "faces": 17270,
+      "bounds_min_m": [
+        -1.1569,
+        0.0,
+        -0.215
+      ],
+      "bounds_max_m": [
+        0.215,
+        1.6302,
+        0.2451
+      ],
+      "extents_m": [
+        1.3719,
+        1.6302,
+        0.4601
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "cobot_ur10e_reference": {
+      "path": "assets/models/cobot_ur10e_reference.glb",
+      "canonical_glb": "assets/cad/glb/cobot_ur10e_reference.glb",
+      "sha256": "0eef9d82e9baeccc6dbc5f3900ad3fa51519b947bed3366dd072676ad744299d",
+      "bytes": 486528,
+      "nodes": 125,
+      "vertices": 24666,
+      "faces": 17270,
+      "bounds_min_m": [
+        -0.7624,
+        0.0,
+        -0.215
+      ],
+      "bounds_max_m": [
+        0.215,
+        1.9074,
+        0.2451
+      ],
+      "extents_m": [
+        0.9774,
+        1.9074,
+        0.4601
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "coldstore": {
+      "path": "assets/models/coldstore.glb",
+      "canonical_glb": "assets/cad/glb/coldstore.glb",
+      "sha256": "c307532af07fea25b5fbf043607589b859a84d728460739046ded04e7444042e",
+      "bytes": 8516,
+      "nodes": 9,
+      "vertices": 140,
+      "faces": 244,
+      "bounds_min_m": [
+        -3.0,
+        0.05,
+        -1.4
+      ],
+      "bounds_max_m": [
+        3.0,
+        3.61,
+        1.47
+      ],
+      "extents_m": [
+        6.0,
+        3.56,
+        2.87
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "column_drill_reference": {
+      "path": "assets/models/column_drill_reference.glb",
+      "canonical_glb": "assets/cad/glb/column_drill_reference.glb",
+      "sha256": "d7bee6ba13f31a2d567cbc7803ed3eb062e63a49b15335f3613dd9001cc2e407",
+      "bytes": 784800,
+      "nodes": 76,
+      "vertices": 42092,
+      "faces": 24408,
+      "bounds_min_m": [
+        -0.3325,
+        0.0,
+        -0.56
+      ],
+      "bounds_max_m": [
+        0.438,
+        2.022,
+        0.485
+      ],
+      "extents_m": [
+        0.7705,
+        2.022,
+        1.045
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "compressor_skid": {
+      "path": "assets/models/compressor_skid.glb",
+      "canonical_glb": "assets/cad/glb/compressor_skid.glb",
+      "sha256": "6769fe658b1749d2cf9559ba396d2af150914f88572c5a2a6d3d9286ff6295df",
+      "bytes": 14632,
+      "nodes": 17,
+      "vertices": 318,
+      "faces": 568,
+      "bounds_min_m": [
+        -1.675,
+        0.07,
+        -1.2285
+      ],
+      "bounds_max_m": [
+        1.675,
+        2.6325,
+        0.925
+      ],
+      "extents_m": [
+        3.35,
+        2.5625,
+        2.1535
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "conveyor": {
+      "path": "assets/models/conveyor.glb",
+      "canonical_glb": "assets/cad/glb/conveyor.glb",
+      "sha256": "af0f0ac470329315f23df11657d619d4f8da16be2b39352c25294013b14d930a",
+      "bytes": 20456,
+      "nodes": 24,
+      "vertices": 600,
+      "faces": 1104,
+      "bounds_min_m": [
+        -1.9,
+        0.16,
+        -0.7
+      ],
+      "bounds_max_m": [
+        2.06,
+        1.21,
+        0.7
+      ],
+      "extents_m": [
+        3.96,
+        1.05,
+        1.4
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "conveyor_pallet_reference": {
+      "path": "assets/models/conveyor_pallet_reference.glb",
+      "canonical_glb": "assets/cad/glb/conveyor_pallet_reference.glb",
+      "sha256": "e1f0763e6468a3959df9a77b4748afe7404be8e0cb301a0fb49bf39da554a440",
+      "bytes": 763596,
+      "nodes": 140,
+      "vertices": 50736,
+      "faces": 19271,
+      "bounds_min_m": [
+        -1.744,
+        0.0,
+        -0.4019
+      ],
+      "bounds_max_m": [
+        1.7725,
+        1.174,
+        0.802
+      ],
+      "extents_m": [
+        3.5165,
+        1.174,
+        1.2039
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "curved_conveyor": {
+      "path": "assets/models/curved_conveyor.glb",
+      "canonical_glb": "assets/cad/glb/curved_conveyor.glb",
+      "sha256": "1c9a057735cd3c999366d0beee486f744c03b32a41fa24941480f4498e9a92c2",
+      "bytes": 32456,
+      "nodes": 42,
+      "vertices": 882,
+      "faces": 1596,
+      "bounds_min_m": [
+        -1.525,
+        0.0,
+        -1.485
+      ],
+      "bounds_max_m": [
+        1.525,
+        1.035,
+        1.475
+      ],
+      "extents_m": [
+        3.05,
+        1.035,
+        2.96
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "cutter": {
+      "path": "assets/models/cutter.glb",
+      "canonical_glb": "assets/cad/glb/cutter.glb",
+      "sha256": "88b61c678aee846404fe5b84818b67761fa8de09513cdd6639ca7b2b8dc1f981",
+      "bytes": 8144,
+      "nodes": 10,
+      "vertices": 114,
+      "faces": 188,
+      "bounds_min_m": [
+        -1.775,
+        0.16,
+        -0.85
+      ],
+      "bounds_max_m": [
+        1.25,
+        3.3,
+        0.85
+      ],
+      "extents_m": [
+        3.025,
+        3.14,
+        1.7
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "deoil": {
+      "path": "assets/models/deoil.glb",
+      "canonical_glb": "assets/cad/glb/deoil.glb",
+      "sha256": "6302e1d0be83085d6e5ab51819daf2719c0d0d8d46d1d75e75bcbe233df4b2d0",
+      "bytes": 18620,
+      "nodes": 20,
+      "vertices": 534,
+      "faces": 988,
+      "bounds_min_m": [
+        -2.075,
+        0.16,
+        -1.0
+      ],
+      "bounds_max_m": [
+        2.025,
+        2.7,
+        1.1
+      ],
+      "extents_m": [
+        4.1,
+        2.54,
+        2.1
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "destone": {
+      "path": "assets/models/destone.glb",
+      "canonical_glb": "assets/cad/glb/destone.glb",
+      "sha256": "6302e1d0be83085d6e5ab51819daf2719c0d0d8d46d1d75e75bcbe233df4b2d0",
+      "bytes": 18620,
+      "nodes": 20,
+      "vertices": 534,
+      "faces": 988,
+      "bounds_min_m": [
+        -2.075,
+        0.16,
+        -1.0
+      ],
+      "bounds_max_m": [
+        2.025,
+        2.7,
+        1.1
+      ],
+      "extents_m": [
+        4.1,
+        2.54,
+        2.1
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "dock_leveller": {
+      "path": "assets/models/dock_leveller.glb",
+      "canonical_glb": "assets/cad/glb/dock_leveller.glb",
+      "sha256": "e66996adfdd1704385f5ba71cae3aac1558b8a41465ea638c19dac49f3cf8bc5",
+      "bytes": 10024,
+      "nodes": 11,
+      "vertices": 192,
+      "faces": 340,
+      "bounds_min_m": [
+        -1.85,
+        0.25,
+        -1.8035
+      ],
+      "bounds_max_m": [
+        1.85,
+        1.6325,
+        1.83
+      ],
+      "extents_m": [
+        3.7,
+        1.3825,
+        3.6335
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "drill_press": {
+      "path": "assets/models/drill_press.glb",
+      "canonical_glb": "assets/cad/glb/drill_press.glb",
+      "sha256": "022bf0000efa316d3693e3f4edd06c49d8cebde083ff3eb90ea1698ed56dd60f",
+      "bytes": 12368,
+      "nodes": 13,
+      "vertices": 286,
+      "faces": 520,
+      "bounds_min_m": [
+        -0.625,
+        0.04,
+        -1.0535
+      ],
+      "bounds_max_m": [
+        0.625,
+        2.7325,
+        0.75
+      ],
+      "extents_m": [
+        1.25,
+        2.6925,
+        1.8035
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "dryer": {
+      "path": "assets/models/dryer.glb",
+      "canonical_glb": "assets/cad/glb/dryer.glb",
+      "sha256": "2e53836f7e68ffa9c7918f873c5ede215c69c53d7e3e5f9023741c7250675c61",
+      "bytes": 12864,
+      "nodes": 14,
+      "vertices": 316,
+      "faces": 576,
+      "bounds_min_m": [
+        -2.65,
+        0.16,
+        -1.15
+      ],
+      "bounds_max_m": [
+        2.65,
+        2.585,
+        1.15
+      ],
+      "extents_m": [
+        5.3,
+        2.425,
+        2.3
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "fanuc_crx10ia_study": {
+      "path": "assets/models/fanuc_crx10ia_study.glb",
+      "canonical_glb": "assets/cad/glb/fanuc_crx10ia_study.glb",
+      "sha256": "595f2245de5e28e6059a8f02eb13691e45465a4a1f3bd8a2cccb5e47aeeb2706",
+      "bytes": 194308,
+      "nodes": 52,
+      "vertices": 8952,
+      "faces": 10996,
+      "bounds_min_m": [
+        -0.83,
+        0.0,
+        -0.105
+      ],
+      "bounds_max_m": [
+        1.3493,
+        1.0377,
+        0.382
+      ],
+      "extents_m": [
+        2.1793,
+        1.0377,
+        0.487
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "fanuc_m2000": {
+      "path": "assets/models/fanuc_m2000.glb",
+      "canonical_glb": "assets/cad/glb/fanuc_m2000.glb",
+      "sha256": "a62dd7636b96d4bd4d30add96cd99dfc764ab6ab0849919b1b75d423ac7fb33f",
+      "bytes": 15540,
+      "nodes": 15,
+      "vertices": 420,
+      "faces": 780,
+      "bounds_min_m": [
+        -0.5758,
+        0.0,
+        -0.5323
+      ],
+      "bounds_max_m": [
+        4.5737,
+        2.8453,
+        0.5323
+      ],
+      "extents_m": [
+        5.1495,
+        2.8453,
+        1.0646
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "fanuc_m410": {
+      "path": "assets/models/fanuc_m410.glb",
+      "canonical_glb": "assets/cad/glb/fanuc_m410.glb",
+      "sha256": "79e4d5efbb7340983508824847b74d0ae4b8b6e070c7da12983abe70a7fdfe14",
+      "bytes": 16604,
+      "nodes": 16,
+      "vertices": 458,
+      "faces": 852,
+      "bounds_min_m": [
+        -0.506,
+        0.0,
+        -0.4742
+      ],
+      "bounds_max_m": [
+        2.8363,
+        2.3096,
+        0.4742
+      ],
+      "extents_m": [
+        3.3423,
+        2.3096,
+        0.9484
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "fanuc_m900": {
+      "path": "assets/models/fanuc_m900.glb",
+      "canonical_glb": "assets/cad/glb/fanuc_m900.glb",
+      "sha256": "d1cf61d02045c3cee62e3c4fd88ea2b5867c05adb712a16199c4d62105412221",
+      "bytes": 15448,
+      "nodes": 15,
+      "vertices": 420,
+      "faces": 780,
+      "bounds_min_m": [
+        -0.513,
+        0.0,
+        -0.48
+      ],
+      "bounds_max_m": [
+        2.8206,
+        2.1641,
+        0.48
+      ],
+      "extents_m": [
+        3.3336,
+        2.1641,
+        0.96
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "forklift": {
+      "path": "assets/models/forklift.glb",
+      "canonical_glb": "assets/cad/glb/forklift.glb",
+      "sha256": "299ca5521303336e758c050ca66e68718b77570d00e4d6aa27ab3ffc0a0ffd6c",
+      "bytes": 16860,
+      "nodes": 20,
+      "vertices": 432,
+      "faces": 784,
+      "bounds_min_m": [
+        -1.05,
+        0.05,
+        -0.6905
+      ],
+      "bounds_max_m": [
+        2.6,
+        2.825,
+        0.6905
+      ],
+      "extents_m": [
+        3.65,
+        2.775,
+        1.381
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "freezer": {
+      "path": "assets/models/freezer.glb",
+      "canonical_glb": "assets/cad/glb/freezer.glb",
+      "sha256": "c307532af07fea25b5fbf043607589b859a84d728460739046ded04e7444042e",
+      "bytes": 8516,
+      "nodes": 9,
+      "vertices": 140,
+      "faces": 244,
+      "bounds_min_m": [
+        -3.0,
+        0.05,
+        -1.4
+      ],
+      "bounds_max_m": [
+        3.0,
+        3.61,
+        1.47
+      ],
+      "extents_m": [
+        6.0,
+        3.56,
+        2.87
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "fryer": {
+      "path": "assets/models/fryer.glb",
+      "canonical_glb": "assets/cad/glb/fryer.glb",
+      "sha256": "c5ccfc604a5b17b3c2b4c0c4980e345d99bddbb8fdb3e96e18a98755ae46c8d2",
+      "bytes": 11244,
+      "nodes": 13,
+      "vertices": 240,
+      "faces": 428,
+      "bounds_min_m": [
+        -2.65,
+        0.16,
+        -1.15
+      ],
+      "bounds_max_m": [
+        2.65,
+        3.425,
+        1.15
+      ],
+      "extents_m": [
+        5.3,
+        3.265,
+        2.3
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "grade": {
+      "path": "assets/models/grade.glb",
+      "canonical_glb": "assets/cad/glb/grade.glb",
+      "sha256": "1082954bef4c0e155db9508452bb53e490051bb1bf5faca80ca7dc8ed4f6c56f",
+      "bytes": 23588,
+      "nodes": 27,
+      "vertices": 726,
+      "faces": 1344,
+      "bounds_min_m": [
+        -2.4,
+        0.16,
+        -1.1
+      ],
+      "bounds_max_m": [
+        2.325,
+        2.0,
+        1.1
+      ],
+      "extents_m": [
+        4.725,
+        1.84,
+        2.2
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "haas_vf2_study": {
+      "path": "assets/models/haas_vf2_study.glb",
+      "canonical_glb": "assets/cad/glb/haas_vf2_study.glb",
+      "sha256": "594f02ab75b7d9184e70ebde11ad5e00975795568665d45acf2a8d9cce62f58a",
+      "bytes": 119268,
+      "nodes": 67,
+      "vertices": 6054,
+      "faces": 5428,
+      "bounds_min_m": [
+        -1.375,
+        0.0,
+        -1.08
+      ],
+      "bounds_max_m": [
+        1.615,
+        2.66,
+        1.263
+      ],
+      "extents_m": [
+        2.99,
+        2.66,
+        2.343
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "heavy_robot_fenced_reference": {
+      "path": "assets/models/heavy_robot_fenced_reference.glb",
+      "canonical_glb": "assets/cad/glb/heavy_robot_fenced_reference.glb",
+      "sha256": "cfb962433564ea1791eba634909302aceb440a6231adb33d7a02590e91b2002e",
+      "bytes": 75184,
+      "nodes": 101,
+      "vertices": 1526,
+      "faces": 2648,
+      "bounds_min_m": [
+        -2.95,
+        -0.11,
+        -2.95
+      ],
+      "bounds_max_m": [
+        2.95,
+        2.9,
+        2.95
+      ],
+      "extents_m": [
+        5.9,
+        3.01,
+        5.9
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "human": {
+      "path": "assets/models/human.glb",
+      "canonical_glb": "assets/cad/glb/human.glb",
+      "sha256": "70b30903700f2aecc5f778bd65fb4d86bc43c517d33c4fc9d5275e225a937951",
+      "bytes": 10484,
+      "nodes": 8,
+      "vertices": 302,
+      "faces": 572,
+      "bounds_min_m": [
+        -0.31,
+        -0.07,
+        -0.25
+      ],
+      "bounds_max_m": [
+        0.31,
+        1.9,
+        0.235
+      ],
+      "extents_m": [
+        0.62,
+        1.97,
+        0.485
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "inspection_belt": {
+      "path": "assets/models/inspection_belt.glb",
+      "canonical_glb": "assets/cad/glb/inspection_belt.glb",
+      "sha256": "9d314c097356dc548a584bfdca4ca2044873e034c17d650818cfe16b16030c42",
+      "bytes": 37296,
+      "nodes": 45,
+      "vertices": 1062,
+      "faces": 1944,
+      "bounds_min_m": [
+        -1.725,
+        0.0,
+        -1.0535
+      ],
+      "bounds_max_m": [
+        1.725,
+        1.9825,
+        0.675
+      ],
+      "extents_m": [
+        3.45,
+        1.9825,
+        1.7285
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "kawasaki_bx200l": {
+      "path": "assets/models/kawasaki_bx200l.glb",
+      "canonical_glb": "assets/cad/glb/kawasaki_bx200l.glb",
+      "sha256": "d687d5171faefebb85eb10cc65a9cab1c8366aaeef416dee5a322778b85506a2",
+      "bytes": 15580,
+      "nodes": 15,
+      "vertices": 420,
+      "faces": 780,
+      "bounds_min_m": [
+        -0.4855,
+        0.0,
+        -0.4571
+      ],
+      "bounds_max_m": [
+        2.6505,
+        2.1231,
+        0.4571
+      ],
+      "extents_m": [
+        3.136,
+        2.1231,
+        0.9142
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "kiremko_continuous_fryer_study": {
+      "path": "assets/models/kiremko_continuous_fryer_study.glb",
+      "canonical_glb": "assets/cad/glb/kiremko_continuous_fryer_study.glb",
+      "sha256": "773937988364c7661797e5bd222c642308e6ed57c2d888564eb0605c24a86497",
+      "bytes": 172316,
+      "nodes": 80,
+      "vertices": 9432,
+      "faces": 8768,
+      "bounds_min_m": [
+        -3.55,
+        0.0,
+        -1.71
+      ],
+      "bounds_max_m": [
+        3.55,
+        3.68,
+        1.225
+      ],
+      "extents_m": [
+        7.1,
+        3.68,
+        2.935
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "kiremko_drum_washer_study": {
+      "path": "assets/models/kiremko_drum_washer_study.glb",
+      "canonical_glb": "assets/cad/glb/kiremko_drum_washer_study.glb",
+      "sha256": "6ffe41198b244546a738ea170fd9a6ca99b938545d77a112da9d39403e0ceed7",
+      "bytes": 93424,
+      "nodes": 58,
+      "vertices": 4152,
+      "faces": 3576,
+      "bounds_min_m": [
+        -1.815,
+        0.0,
+        -0.915
+      ],
+      "bounds_max_m": [
+        2.13,
+        2.28,
+        0.8
+      ],
+      "extents_m": [
+        3.945,
+        2.28,
+        1.715
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "kuka_kr210": {
+      "path": "assets/models/kuka_kr210.glb",
+      "canonical_glb": "assets/cad/glb/kuka_kr210.glb",
+      "sha256": "784e0339397f92384b71549848835e81129e8bb3527c2b3a06c0dc386f2d1f25",
+      "bytes": 15576,
+      "nodes": 15,
+      "vertices": 420,
+      "faces": 780,
+      "bounds_min_m": [
+        -0.4875,
+        0.0,
+        -0.4587
+      ],
+      "bounds_max_m": [
+        2.7347,
+        2.157,
+        0.4587
+      ],
+      "extents_m": [
+        3.2222,
+        2.157,
+        0.9174
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "kuka_kr500": {
+      "path": "assets/models/kuka_kr500.glb",
+      "canonical_glb": "assets/cad/glb/kuka_kr500.glb",
+      "sha256": "b0904625894977dbe665ed2b1e7bef48a7d265bf0b23ebdfcaa8a8d82dd7bf9a",
+      "bytes": 15580,
+      "nodes": 15,
+      "vertices": 420,
+      "faces": 780,
+      "bounds_min_m": [
+        -0.5323,
+        0.0,
+        -0.4961
+      ],
+      "bounds_max_m": [
+        3.0337,
+        2.2333,
+        0.4961
+      ],
+      "extents_m": [
+        3.566,
+        2.2333,
+        0.9922
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "kuka_titan": {
+      "path": "assets/models/kuka_titan.glb",
+      "canonical_glb": "assets/cad/glb/kuka_titan.glb",
+      "sha256": "c496ada93de33ec7d70cce654f6fe2448eea888825e85344a03ee077a8bc62c2",
+      "bytes": 15412,
+      "nodes": 15,
+      "vertices": 420,
+      "faces": 780,
+      "bounds_min_m": [
+        -0.576,
+        0.0,
+        -0.5325
+      ],
+      "bounds_max_m": [
+        3.5084,
+        2.3864,
+        0.5325
+      ],
+      "extents_m": [
+        4.0844,
+        2.3864,
+        1.065
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "label_applicator": {
+      "path": "assets/models/label_applicator.glb",
+      "canonical_glb": "assets/cad/glb/label_applicator.glb",
+      "sha256": "3531a78d29421803527977b4931d5a726af967fecc320f03abd4a3d3c3e36657",
+      "bytes": 28904,
+      "nodes": 33,
+      "vertices": 810,
+      "faces": 1488,
+      "bounds_min_m": [
+        -1.075,
+        0.0,
+        -1.1035
+      ],
+      "bounds_max_m": [
+        1.075,
+        2.5325,
+        0.767
+      ],
+      "extents_m": [
+        2.15,
+        2.5325,
+        1.8705
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "laser_cell": {
+      "path": "assets/models/laser_cell.glb",
+      "canonical_glb": "assets/cad/glb/laser_cell.glb",
+      "sha256": "56cbc706e35dbdbe57e2cb0651999de4ae9ef3e420ed744e9be3ca79cf26884f",
+      "bytes": 15528,
+      "nodes": 20,
+      "vertices": 316,
+      "faces": 552,
+      "bounds_min_m": [
+        -2.5,
+        0.0,
+        -1.9035
+      ],
+      "bounds_max_m": [
+        2.5,
+        3.3325,
+        1.6
+      ],
+      "extents_m": [
+        5.0,
+        3.3325,
+        3.5035
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "metal_detector": {
+      "path": "assets/models/metal_detector.glb",
+      "canonical_glb": "assets/cad/glb/metal_detector.glb",
+      "sha256": "948b52655268c5229c9ed12bc1be635884f8a2b4abe4b59b82825dc92a015bbe",
+      "bytes": 27788,
+      "nodes": 32,
+      "vertices": 776,
+      "faces": 1424,
+      "bounds_min_m": [
+        -1.025,
+        0.0,
+        -1.0035
+      ],
+      "bounds_max_m": [
+        1.025,
+        2.5325,
+        0.625
+      ],
+      "extents_m": [
+        2.05,
+        2.5325,
+        1.6285
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "optical_sort": {
+      "path": "assets/models/optical_sort.glb",
+      "canonical_glb": "assets/cad/glb/optical_sort.glb",
+      "sha256": "e9c6f616824de9ab829f9012627b077e1c172af5ac3412d1ed8a7582fbdb4db2",
+      "bytes": 21944,
+      "nodes": 26,
+      "vertices": 650,
+      "faces": 1196,
+      "bounds_min_m": [
+        -2.25,
+        0.16,
+        -1.0
+      ],
+      "bounds_max_m": [
+        2.25,
+        2.53,
+        1.0
+      ],
+      "extents_m": [
+        4.5,
+        2.37,
+        2.0
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "overhead_xyz_gantry_reference": {
+      "path": "assets/models/overhead_xyz_gantry_reference.glb",
+      "canonical_glb": "assets/cad/glb/overhead_xyz_gantry_reference.glb",
+      "sha256": "c78826efcc440318ee92b177dfc9f9e0c0f457989b266a2b354c3f65f295b580",
+      "bytes": 21816,
+      "nodes": 29,
+      "vertices": 696,
+      "faces": 348,
+      "bounds_min_m": [
+        -4.35,
+        0.0,
+        -2.62
+      ],
+      "bounds_max_m": [
+        4.35,
+        4.07,
+        2.78
+      ],
+      "extents_m": [
+        8.7,
+        4.07,
+        5.4
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "pallet_dispenser": {
+      "path": "assets/models/pallet_dispenser.glb",
+      "canonical_glb": "assets/cad/glb/pallet_dispenser.glb",
+      "sha256": "8c67c1d099d92bf32e45533bc2313692575e2e594303391ef6ab78a2112c88b7",
+      "bytes": 22660,
+      "nodes": 34,
+      "vertices": 376,
+      "faces": 616,
+      "bounds_min_m": [
+        -1.2,
+        0.0,
+        -1.2535
+      ],
+      "bounds_max_m": [
+        1.2,
+        3.0325,
+        0.95
+      ],
+      "extents_m": [
+        2.4,
+        3.0325,
+        2.2035
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "pallet_transfer": {
+      "path": "assets/models/pallet_transfer.glb",
+      "canonical_glb": "assets/cad/glb/pallet_transfer.glb",
+      "sha256": "4e0098569e2cf6efa1757712629fce947718675ed34f99f860f3e607b7b4e4bd",
+      "bytes": 20320,
+      "nodes": 23,
+      "vertices": 600,
+      "faces": 1108,
+      "bounds_min_m": [
+        -1.55,
+        0.07,
+        -1.5535
+      ],
+      "bounds_max_m": [
+        1.55,
+        1.8325,
+        1.25
+      ],
+      "extents_m": [
+        3.1,
+        1.7625,
+        2.8035
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "palletizer": {
+      "path": "assets/models/palletizer.glb",
+      "canonical_glb": "assets/cad/glb/palletizer.glb",
+      "sha256": "fa7136aa1142a0c307709ea4d0e7f2c306a85152f482aa2a045e075baa1991ef",
+      "bytes": 13704,
+      "nodes": 17,
+      "vertices": 272,
+      "faces": 476,
+      "bounds_min_m": [
+        -1.5,
+        0.16,
+        -1.4
+      ],
+      "bounds_max_m": [
+        1.66,
+        2.18,
+        1.4
+      ],
+      "extents_m": [
+        3.16,
+        2.02,
+        2.8
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "palletizer_cell": {
+      "path": "assets/models/palletizer_cell.glb",
+      "canonical_glb": "assets/cad/glb/palletizer_cell.glb",
+      "sha256": "b5091000e8fde4d9c9bbfdc8a30bcf520fedb1d8f8e5e34d86b81fe43a5f98e4",
+      "bytes": 19772,
+      "nodes": 25,
+      "vertices": 366,
+      "faces": 632,
+      "bounds_min_m": [
+        -2.0,
+        0.0,
+        -2.0535
+      ],
+      "bounds_max_m": [
+        2.0,
+        3.6325,
+        1.75
+      ],
+      "extents_m": [
+        4.0,
+        3.6325,
+        3.8035
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "peeler": {
+      "path": "assets/models/peeler.glb",
+      "canonical_glb": "assets/cad/glb/peeler.glb",
+      "sha256": "e2634f7c6b71d18e5b45fdb3ca3918e353271822eb86840c2da601479a7c3d26",
+      "bytes": 14592,
+      "nodes": 15,
+      "vertices": 392,
+      "faces": 724,
+      "bounds_min_m": [
+        -1.85,
+        0.16,
+        -1.15
+      ],
+      "bounds_max_m": [
+        2.15,
+        3.0,
+        1.15
+      ],
+      "extents_m": [
+        4.0,
+        2.84,
+        2.3
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "potato_washer": {
+      "path": "assets/models/potato_washer.glb",
+      "canonical_glb": "assets/cad/glb/potato_washer.glb",
+      "sha256": "b272c4973d4aa0ad2a858ac95a365b5bc687db845a2318e7c9ea7fb02e0a4d81",
+      "bytes": 25564,
+      "nodes": 26,
+      "vertices": 684,
+      "faces": 1264,
+      "bounds_min_m": [
+        -1.825,
+        0.0,
+        -1.4535
+      ],
+      "bounds_max_m": [
+        1.825,
+        2.8825,
+        1.075
+      ],
+      "extents_m": [
+        3.65,
+        2.8825,
+        2.5285
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "press_brake": {
+      "path": "assets/models/press_brake.glb",
+      "canonical_glb": "assets/cad/glb/press_brake.glb",
+      "sha256": "e582bb0d1032d01fd83b41fd71e754d1d7f06cd9af510385dc25af26d6bae6b4",
+      "bytes": 12124,
+      "nodes": 13,
+      "vertices": 260,
+      "faces": 468,
+      "bounds_min_m": [
+        -2.1,
+        0.07,
+        -1.3535
+      ],
+      "bounds_max_m": [
+        2.1,
+        3.2325,
+        1.05
+      ],
+      "extents_m": [
+        4.2,
+        3.1625,
+        2.4035
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "press_brake_reference": {
+      "path": "assets/models/press_brake_reference.glb",
+      "canonical_glb": "assets/cad/glb/press_brake_reference.glb",
+      "sha256": "772d11f2d5a2ce1cbbf83021bb8141c5c42251883d335bdcf58e9f0b65781469",
+      "bytes": 902940,
+      "nodes": 197,
+      "vertices": 59246,
+      "faces": 21252,
+      "bounds_min_m": [
+        -1.875,
+        0.0,
+        -0.825
+      ],
+      "bounds_max_m": [
+        2.2547,
+        2.72,
+        1.6
+      ],
+      "extents_m": [
+        4.1297,
+        2.72,
+        2.425
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "press_fit": {
+      "path": "assets/models/press_fit.glb",
+      "canonical_glb": "assets/cad/glb/press_fit.glb",
+      "sha256": "85f484926b079a0ebaa76d8b92c161a8b684cf2fa50ed3203edf3fc2d3a62cbe",
+      "bytes": 18520,
+      "nodes": 22,
+      "vertices": 436,
+      "faces": 784,
+      "bounds_min_m": [
+        -0.875,
+        0.0,
+        -1.1285
+      ],
+      "bounds_max_m": [
+        0.88,
+        3.0325,
+        0.75
+      ],
+      "extents_m": [
+        1.755,
+        3.0325,
+        1.8785
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "rack": {
+      "path": "assets/models/rack.glb",
+      "canonical_glb": "assets/cad/glb/rack.glb",
+      "sha256": "d682f2f2008d80bf93ad57d9195b4cb3f4589a25331a016ccdcd95b4bd96e8a5",
+      "bytes": 10512,
+      "nodes": 18,
+      "vertices": 144,
+      "faces": 216,
+      "bounds_min_m": [
+        -1.9,
+        0.03,
+        -0.7
+      ],
+      "bounds_max_m": [
+        1.9,
+        3.53,
+        0.7
+      ],
+      "extents_m": [
+        3.8,
+        3.5,
+        1.4
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "receiving": {
+      "path": "assets/models/receiving.glb",
+      "canonical_glb": "assets/cad/glb/receiving.glb",
+      "sha256": "2159925eeed79ca86ccc3d733315f39b4511e318d5d28d10d8e848e864af5c95",
+      "bytes": 14584,
+      "nodes": 22,
+      "vertices": 210,
+      "faces": 332,
+      "bounds_min_m": [
+        -1.95,
+        0.16,
+        -1.0
+      ],
+      "bounds_max_m": [
+        1.975,
+        2.15,
+        1.0
+      ],
+      "extents_m": [
+        3.925,
+        1.99,
+        2.0
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "rexroth_ts2plus_study": {
+      "path": "assets/models/rexroth_ts2plus_study.glb",
+      "canonical_glb": "assets/cad/glb/rexroth_ts2plus_study.glb",
+      "sha256": "0ed778fbca73381655050a2a7205785c1b668888894fc54da976011bffef5c93",
+      "bytes": 117516,
+      "nodes": 66,
+      "vertices": 6414,
+      "faces": 5832,
+      "bounds_min_m": [
+        -2.2,
+        0.0,
+        -0.37
+      ],
+      "bounds_max_m": [
+        2.2,
+        1.19,
+        0.74
+      ],
+      "extents_m": [
+        4.4,
+        1.19,
+        1.11
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "rinse": {
+      "path": "assets/models/rinse.glb",
+      "canonical_glb": "assets/cad/glb/rinse.glb",
+      "sha256": "6302e1d0be83085d6e5ab51819daf2719c0d0d8d46d1d75e75bcbe233df4b2d0",
+      "bytes": 18620,
+      "nodes": 20,
+      "vertices": 534,
+      "faces": 988,
+      "bounds_min_m": [
+        -2.075,
+        0.16,
+        -1.0
+      ],
+      "bounds_max_m": [
+        2.025,
+        2.7,
+        1.1
+      ],
+      "extents_m": [
+        4.1,
+        2.54,
+        2.1
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "roller_conveyor": {
+      "path": "assets/models/roller_conveyor.glb",
+      "canonical_glb": "assets/cad/glb/roller_conveyor.glb",
+      "sha256": "f1c21a336676314454d8e8da2365c198967337b1058fd6b1f17c40e3450afd2e",
+      "bytes": 63796,
+      "nodes": 71,
+      "vertices": 2154,
+      "faces": 4024,
+      "bounds_min_m": [
+        -2.3,
+        0.0,
+        -0.8785
+      ],
+      "bounds_max_m": [
+        2.3,
+        1.6525,
+        0.645
+      ],
+      "extents_m": [
+        4.6,
+        1.6525,
+        1.5235
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "scissor_lift": {
+      "path": "assets/models/scissor_lift.glb",
+      "canonical_glb": "assets/cad/glb/scissor_lift.glb",
+      "sha256": "601853d6c5d771fefad3f06818c1190e21deb7a0ef2dc916114bd3346adfc62c",
+      "bytes": 14060,
+      "nodes": 14,
+      "vertices": 314,
+      "faces": 572,
+      "bounds_min_m": [
+        -1.325,
+        0.07,
+        -1.0785
+      ],
+      "bounds_max_m": [
+        1.325,
+        2.1325,
+        0.775
+      ],
+      "extents_m": [
+        2.65,
+        2.0625,
+        1.8535
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "screw_station": {
+      "path": "assets/models/screw_station.glb",
+      "canonical_glb": "assets/cad/glb/screw_station.glb",
+      "sha256": "d799bc93fc214753957244f2447afa8835cc093c7b35494c2f9f308330139bf6",
+      "bytes": 18748,
+      "nodes": 23,
+      "vertices": 418,
+      "faces": 744,
+      "bounds_min_m": [
+        -1.0,
+        0.0,
+        -1.0535
+      ],
+      "bounds_max_m": [
+        1.0,
+        2.6325,
+        0.675
+      ],
+      "extents_m": [
+        2.0,
+        2.6325,
+        1.7285
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "shrink_tunnel": {
+      "path": "assets/models/shrink_tunnel.glb",
+      "canonical_glb": "assets/cad/glb/shrink_tunnel.glb",
+      "sha256": "736b27b61a36b9d4300fd4dffb7f8949da0ecd1a840b1ca7ada3c8d3a8c045a0",
+      "bytes": 34096,
+      "nodes": 40,
+      "vertices": 996,
+      "faces": 1832,
+      "bounds_min_m": [
+        -1.625,
+        0.0,
+        -1.1785
+      ],
+      "bounds_max_m": [
+        1.625,
+        2.5325,
+        0.8225
+      ],
+      "extents_m": [
+        3.25,
+        2.5325,
+        2.001
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "spiral_conveyor": {
+      "path": "assets/models/spiral_conveyor.glb",
+      "canonical_glb": "assets/cad/glb/spiral_conveyor.glb",
+      "sha256": "e0b07469ee6ef93d118643566ac5026bedea3c540d6851a990e3b9b0d3423091",
+      "bytes": 37108,
+      "nodes": 50,
+      "vertices": 972,
+      "faces": 1744,
+      "bounds_min_m": [
+        -1.7,
+        0.0,
+        -1.7
+      ],
+      "bounds_max_m": [
+        1.7,
+        4.6,
+        1.7
+      ],
+      "extents_m": [
+        3.4,
+        4.6,
+        3.4
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "stretch_wrapper": {
+      "path": "assets/models/stretch_wrapper.glb",
+      "canonical_glb": "assets/cad/glb/stretch_wrapper.glb",
+      "sha256": "ce2105867f79bb8b3e179dd8aa55175278331a5007d9557525219c23c1fa2e62",
+      "bytes": 14376,
+      "nodes": 17,
+      "vertices": 292,
+      "faces": 516,
+      "bounds_min_m": [
+        -1.35,
+        0.065,
+        -1.6535
+      ],
+      "bounds_max_m": [
+        1.35,
+        3.4325,
+        1.35
+      ],
+      "extents_m": [
+        2.7,
+        3.3675,
+        3.0035
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "surface_grinder": {
+      "path": "assets/models/surface_grinder.glb",
+      "canonical_glb": "assets/cad/glb/surface_grinder.glb",
+      "sha256": "c3b936e601723c726fda72e69acc8d01413e2018c749d3cb4e87b564fdcb9b75",
+      "bytes": 14756,
+      "nodes": 17,
+      "vertices": 292,
+      "faces": 516,
+      "bounds_min_m": [
+        -1.3,
+        0.025,
+        -1.3535
+      ],
+      "bounds_max_m": [
+        1.3,
+        2.6825,
+        1.05
+      ],
+      "extents_m": [
+        2.6,
+        2.6575,
+        2.4035
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "tomra_optical_sorter_study": {
+      "path": "assets/models/tomra_optical_sorter_study.glb",
+      "canonical_glb": "assets/cad/glb/tomra_optical_sorter_study.glb",
+      "sha256": "d0782b6db9a76d8406bab1cadf6db3abed5bf590d79873572688d58de41f7bbd",
+      "bytes": 42244,
+      "nodes": 22,
+      "vertices": 1800,
+      "faces": 1576,
+      "bounds_min_m": [
+        -1.8,
+        0.0,
+        -0.785
+      ],
+      "bounds_max_m": [
+        1.74,
+        2.76,
+        0.81
+      ],
+      "extents_m": [
+        3.54,
+        2.76,
+        1.595
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "trim": {
+      "path": "assets/models/trim.glb",
+      "canonical_glb": "assets/cad/glb/trim.glb",
+      "sha256": "749067a84118b8b5d493752acc6d761ad66cd06fbb39a58db4f8d3b2976a8a27",
+      "bytes": 20228,
+      "nodes": 23,
+      "vertices": 626,
+      "faces": 1160,
+      "bounds_min_m": [
+        -2.25,
+        0.16,
+        -1.0
+      ],
+      "bounds_max_m": [
+        2.25,
+        2.325,
+        1.0
+      ],
+      "extents_m": [
+        4.5,
+        2.165,
+        2.0
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "ultrasonic_welder": {
+      "path": "assets/models/ultrasonic_welder.glb",
+      "canonical_glb": "assets/cad/glb/ultrasonic_welder.glb",
+      "sha256": "4d4c4584a819350e78f9409944c8def774a1acbdc9f68e8fc3559d6edb05cc48",
+      "bytes": 18308,
+      "nodes": 22,
+      "vertices": 410,
+      "faces": 732,
+      "bounds_min_m": [
+        -0.775,
+        0.0,
+        -1.0785
+      ],
+      "bounds_max_m": [
+        0.8,
+        2.6325,
+        0.7
+      ],
+      "extents_m": [
+        1.575,
+        2.6325,
+        1.7785
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "universal_robots_ur10e_study": {
+      "path": "assets/models/universal_robots_ur10e_study.glb",
+      "canonical_glb": "assets/cad/glb/universal_robots_ur10e_study.glb",
+      "sha256": "476e6559b9240a3fc91129ad1998b577d5e8b077a61bcbb9cb1d67a46e4c4877",
+      "bytes": 199668,
+      "nodes": 52,
+      "vertices": 8952,
+      "faces": 10996,
+      "bounds_min_m": [
+        -0.83,
+        0.0,
+        -0.1092
+      ],
+      "bounds_max_m": [
+        1.387,
+        1.069,
+        0.382
+      ],
+      "extents_m": [
+        2.217,
+        1.069,
+        0.4912
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "universal_robots_ur5e_study": {
+      "path": "assets/models/universal_robots_ur5e_study.glb",
+      "canonical_glb": "assets/cad/glb/universal_robots_ur5e_study.glb",
+      "sha256": "c0c8ece2de1df4f7aacfd49e318c50daf56876e4ac92642436343c4890b8a6c6",
+      "bytes": 183340,
+      "nodes": 52,
+      "vertices": 8952,
+      "faces": 10996,
+      "bounds_min_m": [
+        -0.83,
+        0.0,
+        -0.0874
+      ],
+      "bounds_max_m": [
+        1.0547,
+        0.8069,
+        0.382
+      ],
+      "extents_m": [
+        1.8847,
+        0.8069,
+        0.4694
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "vertical_lift": {
+      "path": "assets/models/vertical_lift.glb",
+      "canonical_glb": "assets/cad/glb/vertical_lift.glb",
+      "sha256": "41f8d8bbe44e3fb2c87ccf946fc1f1488e566a9c54022f58a0b9b6b508019136",
+      "bytes": 12600,
+      "nodes": 14,
+      "vertices": 268,
+      "faces": 480,
+      "bounds_min_m": [
+        -1.25,
+        0.06,
+        -1.4035
+      ],
+      "bounds_max_m": [
+        1.25,
+        4.435,
+        1.1
+      ],
+      "extents_m": [
+        2.5,
+        4.375,
+        2.5035
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "vffs_bagger": {
+      "path": "assets/models/vffs_bagger.glb",
+      "canonical_glb": "assets/cad/glb/vffs_bagger.glb",
+      "sha256": "2d504f5cbd2169545c46e7fba297c9055e4f292d0535ae9e29b5d03d971a3598",
+      "bytes": 12120,
+      "nodes": 13,
+      "vertices": 234,
+      "faces": 416,
+      "bounds_min_m": [
+        -1.05,
+        0.07,
+        -1.2785
+      ],
+      "bounds_max_m": [
+        1.22,
+        3.6325,
+        0.975
+      ],
+      "extents_m": [
+        2.27,
+        3.5625,
+        2.2535
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "vibratory_feeder": {
+      "path": "assets/models/vibratory_feeder.glb",
+      "canonical_glb": "assets/cad/glb/vibratory_feeder.glb",
+      "sha256": "f8afce1bd509159b3bcb9b6d1c7623f0c4848133d33a0610b4fd3a5f4e18a4fc",
+      "bytes": 20724,
+      "nodes": 26,
+      "vertices": 468,
+      "faces": 832,
+      "bounds_min_m": [
+        -1.325,
+        0.0,
+        -1.0785
+      ],
+      "bounds_max_m": [
+        1.325,
+        2.2325,
+        0.7
+      ],
+      "extents_m": [
+        2.65,
+        2.2325,
+        1.7785
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "vision_sorter": {
+      "path": "assets/models/vision_sorter.glb",
+      "canonical_glb": "assets/cad/glb/vision_sorter.glb",
+      "sha256": "029956653633fb10c5decb0aee7fe2f03904780ae1c895bf6b1c9b2239bb016e",
+      "bytes": 37220,
+      "nodes": 42,
+      "vertices": 1116,
+      "faces": 2064,
+      "bounds_min_m": [
+        -1.425,
+        0.0,
+        -1.2785
+      ],
+      "bounds_max_m": [
+        1.425,
+        3.1825,
+        1.085
+      ],
+      "extents_m": [
+        2.85,
+        3.1825,
+        2.3635
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "wash": {
+      "path": "assets/models/wash.glb",
+      "canonical_glb": "assets/cad/glb/wash.glb",
+      "sha256": "6302e1d0be83085d6e5ab51819daf2719c0d0d8d46d1d75e75bcbe233df4b2d0",
+      "bytes": 18620,
+      "nodes": 20,
+      "vertices": 534,
+      "faces": 988,
+      "bounds_min_m": [
+        -2.075,
+        0.16,
+        -1.0
+      ],
+      "bounds_max_m": [
+        2.025,
+        2.7,
+        1.1
+      ],
+      "extents_m": [
+        4.1,
+        2.54,
+        2.1
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "welding_booth": {
+      "path": "assets/models/welding_booth.glb",
+      "canonical_glb": "assets/cad/glb/welding_booth.glb",
+      "sha256": "66a487c8ac828a874351ce4e077a9c3480ee641ba9728ca88e0d09904732f191",
+      "bytes": 16120,
+      "nodes": 19,
+      "vertices": 318,
+      "faces": 560,
+      "bounds_min_m": [
+        -1.75,
+        0.0,
+        -1.8035
+      ],
+      "bounds_max_m": [
+        1.75,
+        3.5325,
+        1.5
+      ],
+      "extents_m": [
+        3.5,
+        3.5325,
+        3.3035
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "workbench_inspection": {
+      "path": "assets/models/workbench_inspection.glb",
+      "canonical_glb": "assets/cad/glb/workbench_inspection.glb",
+      "sha256": "660e28b74e75745a01629368f24d3fa2d1bb6af1b4a8a8b07226300d69874e06",
+      "bytes": 10304,
+      "nodes": 12,
+      "vertices": 200,
+      "faces": 352,
+      "bounds_min_m": [
+        -1.1,
+        0.0,
+        -0.63
+      ],
+      "bounds_max_m": [
+        1.1,
+        1.835,
+        0.63
+      ],
+      "extents_m": [
+        2.2,
+        1.835,
+        1.26
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "workbench_manual": {
+      "path": "assets/models/workbench_manual.glb",
+      "canonical_glb": "assets/cad/glb/workbench_manual.glb",
+      "sha256": "6a06957cf75c8f4b79b86e5c469d69bb59527ef9faf5df830fc5625186a403f1",
+      "bytes": 11376,
+      "nodes": 13,
+      "vertices": 234,
+      "faces": 416,
+      "bounds_min_m": [
+        -1.1,
+        0.0,
+        -0.63
+      ],
+      "bounds_max_m": [
+        1.1,
+        1.93,
+        0.63
+      ],
+      "extents_m": [
+        2.2,
+        1.93,
+        1.26
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "worker_seated": {
+      "path": "assets/models/worker_seated.glb",
+      "canonical_glb": "assets/cad/glb/worker_seated.glb",
+      "sha256": "114522e9f9ce9be5284d0d7e4e252146e8cf97725b5a18b3cd6b36f5f0aaae65",
+      "bytes": 22308,
+      "nodes": 14,
+      "vertices": 782,
+      "faces": 1508,
+      "bounds_min_m": [
+        -0.3025,
+        0.02,
+        -0.15
+      ],
+      "bounds_max_m": [
+        0.3025,
+        1.298,
+        0.48
+      ],
+      "extents_m": [
+        0.605,
+        1.278,
+        0.63
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "worker_standing": {
+      "path": "assets/models/worker_standing.glb",
+      "canonical_glb": "assets/cad/glb/worker_standing.glb",
+      "sha256": "90ce79892bd5814c75ef8216dfd150509d2dfa057e622424b570e12d7371f9f9",
+      "bytes": 25612,
+      "nodes": 15,
+      "vertices": 1020,
+      "faces": 1980,
+      "bounds_min_m": [
+        -0.368,
+        0.015,
+        -0.185
+      ],
+      "bounds_max_m": [
+        0.445,
+        1.83,
+        0.13
+      ],
+      "extents_m": [
+        0.813,
+        1.815,
+        0.315
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "worker_walking": {
+      "path": "assets/models/worker_walking.glb",
+      "canonical_glb": "assets/cad/glb/worker_walking.glb",
+      "sha256": "65d404436198bd8423c9b28c0b804e17ee34772f95bd73cf0de5ed71cf57cf1a",
+      "bytes": 24884,
+      "nodes": 14,
+      "vertices": 1012,
+      "faces": 1968,
+      "bounds_min_m": [
+        -0.368,
+        0.015,
+        -0.265
+      ],
+      "bounds_max_m": [
+        0.368,
+        1.83,
+        0.265
+      ],
+      "extents_m": [
+        0.736,
+        1.815,
+        0.53
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    },
+    "yaskawa_gp225": {
+      "path": "assets/models/yaskawa_gp225.glb",
+      "canonical_glb": "assets/cad/glb/yaskawa_gp225.glb",
+      "sha256": "e489e6da88f0b16c518cd6c5e7692a26274d074b0043ebc5ce9c2d8702078a10",
+      "bytes": 15568,
+      "nodes": 15,
+      "vertices": 420,
+      "faces": 780,
+      "bounds_min_m": [
+        -0.4904,
+        0.0,
+        -0.4612
+      ],
+      "bounds_max_m": [
+        2.7489,
+        2.1598,
+        0.4612
+      ],
+      "extents_m": [
+        3.2393,
+        2.1598,
+        0.9224
+      ],
+      "mount_type": "floor",
+      "grounded_y": true,
+      "coordinate": "Y-up, metres",
+      "license": "MIT-original"
+    }
+  }
+}

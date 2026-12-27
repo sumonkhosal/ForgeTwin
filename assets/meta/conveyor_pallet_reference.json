@@ -1,0 +1,908 @@
+{
+  "slug": "conveyor_pallet_reference",
+  "title": "Pallet transfer conveyor with original aluminum-frame CAD details",
+  "units_step": "millimetres",
+  "units_glb": "metres",
+  "bounds_mm": [
+    -1744.0,
+    -802.0,
+    -0.1,
+    1772.6,
+    402.0,
+    1174.0
+  ],
+  "parts": 140,
+  "triangles_glb": 269249,
+  "components": [
+    {
+      "name": "Side_Extrusion_Main_-303",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 23426723.5
+    },
+    {
+      "name": "Side_Extrusion_Top_Channel_-303",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 333819.0
+    },
+    {
+      "name": "Side_Extrusion_Side_Channel_-303",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 631532.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_-303_-1650",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_-303_-1430",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_-303_-1210",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_-303_-990",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_-303_-770",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_-303_-550",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_-303_-330",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_-303_-110",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_-303_110",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_-303_330",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_-303_550",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_-303_770",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_-303_990",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_-303_1210",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_-303_1430",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_-303_1650",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_Extrusion_Main_303",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 23426723.5
+    },
+    {
+      "name": "Side_Extrusion_Top_Channel_303",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 333819.0
+    },
+    {
+      "name": "Side_Extrusion_Side_Channel_303",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 631532.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_303_-1650",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_303_-1430",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_303_-1210",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_303_-990",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_303_-770",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_303_-550",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_303_-330",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_303_-110",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_303_110",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_303_330",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_303_550",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_303_770",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_303_990",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_303_1210",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_303_1430",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Side_T_Slot_Fixture_303_1650",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 6180.3
+    },
+    {
+      "name": "Belt_support_track_-230",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 9459679.9
+    },
+    {
+      "name": "Continuous_Transport_Belt_-230",
+      "group": "dual_belts",
+      "material": "belt",
+      "volume_mm3": 3210478.2
+    },
+    {
+      "name": "Lower_Belt_Return_-230",
+      "group": "dual_belts",
+      "material": "rubber",
+      "volume_mm3": 1592486.2
+    },
+    {
+      "name": "Belt_guide_roller_-230_-1570",
+      "group": "return_roller",
+      "material": "metal",
+      "volume_mm3": 608011.3
+    },
+    {
+      "name": "Belt_guide_roller_-230_1570",
+      "group": "drive_roller",
+      "material": "metal",
+      "volume_mm3": 608011.3
+    },
+    {
+      "name": "Belt_support_track_230",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 9459679.9
+    },
+    {
+      "name": "Continuous_Transport_Belt_230",
+      "group": "dual_belts",
+      "material": "belt",
+      "volume_mm3": 3210478.2
+    },
+    {
+      "name": "Lower_Belt_Return_230",
+      "group": "dual_belts",
+      "material": "rubber",
+      "volume_mm3": 1592486.2
+    },
+    {
+      "name": "Belt_guide_roller_230_-1570",
+      "group": "return_roller",
+      "material": "metal",
+      "volume_mm3": 608011.3
+    },
+    {
+      "name": "Belt_guide_roller_230_1570",
+      "group": "drive_roller",
+      "material": "metal",
+      "volume_mm3": 608011.3
+    },
+    {
+      "name": "Transfer_roller_-1690",
+      "group": "return_roller",
+      "material": "steel",
+      "volume_mm3": 5441565.2
+    },
+    {
+      "name": "Roller_axle_-1690",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 724727.7
+    },
+    {
+      "name": "Transfer_roller_1690",
+      "group": "drive_roller",
+      "material": "steel",
+      "volume_mm3": 5441565.2
+    },
+    {
+      "name": "Roller_axle_1690",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 724727.7
+    },
+    {
+      "name": "Crossmember_-1615",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 3609136.3
+    },
+    {
+      "name": "Crossmember_profile_channel_-1615",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 118480.6
+    },
+    {
+      "name": "Crossmember_-1000",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 3609136.3
+    },
+    {
+      "name": "Crossmember_profile_channel_-1000",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 118480.6
+    },
+    {
+      "name": "Crossmember_-400",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 3609136.3
+    },
+    {
+      "name": "Crossmember_profile_channel_-400",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 118480.6
+    },
+    {
+      "name": "Crossmember_400",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 3609136.3
+    },
+    {
+      "name": "Crossmember_profile_channel_400",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 118480.6
+    },
+    {
+      "name": "Crossmember_1000",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 3609136.3
+    },
+    {
+      "name": "Crossmember_profile_channel_1000",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 118480.6
+    },
+    {
+      "name": "Crossmember_1615",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 3609136.3
+    },
+    {
+      "name": "Crossmember_profile_channel_1615",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 118480.6
+    },
+    {
+      "name": "Profile_leg_-1420_-292",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 4313677.9
+    },
+    {
+      "name": "Leg_T_slot_-1420_-292",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 63865.5
+    },
+    {
+      "name": "Leveling_foot_-1420_-292",
+      "group": "static",
+      "material": "black",
+      "volume_mm3": 423078.3
+    },
+    {
+      "name": "Leveling_screw_-1420_-292",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 113097.3
+    },
+    {
+      "name": "Profile_leg_-1420_292",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 4313677.9
+    },
+    {
+      "name": "Leg_T_slot_-1420_292",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 63865.5
+    },
+    {
+      "name": "Leveling_foot_-1420_292",
+      "group": "static",
+      "material": "black",
+      "volume_mm3": 423078.3
+    },
+    {
+      "name": "Leveling_screw_-1420_292",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 113097.3
+    },
+    {
+      "name": "Frame_cross_brace_-1420",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 1468197.6
+    },
+    {
+      "name": "Profile_leg_-475_-292",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 4313677.9
+    },
+    {
+      "name": "Leg_T_slot_-475_-292",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 63865.5
+    },
+    {
+      "name": "Leveling_foot_-475_-292",
+      "group": "static",
+      "material": "black",
+      "volume_mm3": 423078.3
+    },
+    {
+      "name": "Leveling_screw_-475_-292",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 113097.3
+    },
+    {
+      "name": "Profile_leg_-475_292",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 4313677.9
+    },
+    {
+      "name": "Leg_T_slot_-475_292",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 63865.5
+    },
+    {
+      "name": "Leveling_foot_-475_292",
+      "group": "static",
+      "material": "black",
+      "volume_mm3": 423078.3
+    },
+    {
+      "name": "Leveling_screw_-475_292",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 113097.3
+    },
+    {
+      "name": "Frame_cross_brace_-475",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 1468197.6
+    },
+    {
+      "name": "Profile_leg_475_-292",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 4313677.9
+    },
+    {
+      "name": "Leg_T_slot_475_-292",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 63865.5
+    },
+    {
+      "name": "Leveling_foot_475_-292",
+      "group": "static",
+      "material": "black",
+      "volume_mm3": 423078.3
+    },
+    {
+      "name": "Leveling_screw_475_-292",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 113097.3
+    },
+    {
+      "name": "Profile_leg_475_292",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 4313677.9
+    },
+    {
+      "name": "Leg_T_slot_475_292",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 63865.5
+    },
+    {
+      "name": "Leveling_foot_475_292",
+      "group": "static",
+      "material": "black",
+      "volume_mm3": 423078.3
+    },
+    {
+      "name": "Leveling_screw_475_292",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 113097.3
+    },
+    {
+      "name": "Frame_cross_brace_475",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 1468197.6
+    },
+    {
+      "name": "Profile_leg_1420_-292",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 4313677.9
+    },
+    {
+      "name": "Leg_T_slot_1420_-292",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 63865.5
+    },
+    {
+      "name": "Leveling_foot_1420_-292",
+      "group": "static",
+      "material": "black",
+      "volume_mm3": 423078.3
+    },
+    {
+      "name": "Leveling_screw_1420_-292",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 113097.3
+    },
+    {
+      "name": "Profile_leg_1420_292",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 4313677.9
+    },
+    {
+      "name": "Leg_T_slot_1420_292",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 63865.5
+    },
+    {
+      "name": "Leveling_foot_1420_292",
+      "group": "static",
+      "material": "black",
+      "volume_mm3": 423078.3
+    },
+    {
+      "name": "Leveling_screw_1420_292",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 113097.3
+    },
+    {
+      "name": "Frame_cross_brace_1420",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 1468197.6
+    },
+    {
+      "name": "Drive_Motor_Three_Phase",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 5954103.5
+    },
+    {
+      "name": "Drive_Gearbox_Reduction",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 13350595.1
+    },
+    {
+      "name": "Drive_Output_Coupling",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 716754.4
+    },
+    {
+      "name": "Motor_Cooling_Fin_0",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 29402.2
+    },
+    {
+      "name": "Motor_Cooling_Fin_1",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 29402.2
+    },
+    {
+      "name": "Motor_Cooling_Fin_2",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 29402.2
+    },
+    {
+      "name": "Motor_Cooling_Fin_3",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 29402.2
+    },
+    {
+      "name": "Motor_Cooling_Fin_4",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 29402.2
+    },
+    {
+      "name": "Motor_Cooling_Fin_5",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 29402.2
+    },
+    {
+      "name": "Motor_Cooling_Fin_6",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 29402.2
+    },
+    {
+      "name": "Motor_Cooling_Fin_7",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 29402.2
+    },
+    {
+      "name": "Motor_Cooling_Fin_8",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 29402.2
+    },
+    {
+      "name": "Motor_Cooling_Fin_9",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 29402.2
+    },
+    {
+      "name": "Motor_Cooling_Fin_10",
+      "group": "static",
+      "material": "silver",
+      "volume_mm3": 29402.2
+    },
+    {
+      "name": "Encoder_Housing",
+      "group": "static",
+      "material": "blue",
+      "volume_mm3": 504816.2
+    },
+    {
+      "name": "Control_Cabinet",
+      "group": "static",
+      "material": "light",
+      "volume_mm3": 26306363.1
+    },
+    {
+      "name": "Control_Cabinet_Window",
+      "group": "static",
+      "material": "black",
+      "volume_mm3": 274167.5
+    },
+    {
+      "name": "Cabinet_Indicator_0",
+      "group": "static",
+      "material": "green",
+      "volume_mm3": 9987.1
+    },
+    {
+      "name": "Cabinet_Indicator_1",
+      "group": "static",
+      "material": "yellow",
+      "volume_mm3": 9987.1
+    },
+    {
+      "name": "Cabinet_Indicator_2",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 9987.1
+    },
+    {
+      "name": "Safety_EStop_Pushbutton",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 84546.5
+    },
+    {
+      "name": "Workpiece_Carrier_Pallet",
+      "group": "pallet",
+      "material": "metal",
+      "volume_mm3": 12612208.7
+    },
+    {
+      "name": "Pallet_Rubber_Edge",
+      "group": "pallet",
+      "material": "black",
+      "volume_mm3": 2740466.3
+    },
+    {
+      "name": "Sample_Fixture_Block",
+      "group": "pallet",
+      "material": "orange",
+      "volume_mm3": 4910044.5
+    },
+    {
+      "name": "Pallet_Locator_-390_-182",
+      "group": "pallet",
+      "material": "steel",
+      "volume_mm3": 22518.9
+    },
+    {
+      "name": "Pallet_Locator_-390_182",
+      "group": "pallet",
+      "material": "steel",
+      "volume_mm3": 22518.9
+    },
+    {
+      "name": "Pallet_Locator_-10_-182",
+      "group": "pallet",
+      "material": "steel",
+      "volume_mm3": 22518.9
+    },
+    {
+      "name": "Pallet_Locator_-10_182",
+      "group": "pallet",
+      "material": "steel",
+      "volume_mm3": 22518.9
+    },
+    {
+      "name": "Pneumatic_Stop_Gate_Housing",
+      "group": "stop_gate",
+      "material": "yellow",
+      "volume_mm3": 3520982.0
+    },
+    {
+      "name": "Pneumatic_Stop_Plunger",
+      "group": "stop_gate",
+      "material": "metal",
+      "volume_mm3": 122484.4
+    },
+    {
+      "name": "Sensor_Trail_-1",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 303585.9
+    },
+    {
+      "name": "Sensor_Photoeye_-1",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 37425.8
+    },
+    {
+      "name": "Sensor_Cable_-1",
+      "group": "static",
+      "material": "black",
+      "volume_mm3": 50109.2
+    },
+    {
+      "name": "Sensor_Trail_1",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 303585.9
+    },
+    {
+      "name": "Sensor_Photoeye_1",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 37425.8
+    },
+    {
+      "name": "Sensor_Cable_1",
+      "group": "static",
+      "material": "black",
+      "volume_mm3": 50109.2
+    },
+    {
+      "name": "Side_Guard_A",
+      "group": "static",
+      "material": "light",
+      "volume_mm3": 2902900.8
+    },
+    {
+      "name": "Side_Guard_B",
+      "group": "static",
+      "material": "light",
+      "volume_mm3": 2902900.8
+    },
+    {
+      "name": "Safety_Stop_Limit_Switch_-1500",
+      "group": "static",
+      "material": "yellow",
+      "volume_mm3": 312454.2
+    },
+    {
+      "name": "Safety_Stop_Limit_Switch_1500",
+      "group": "static",
+      "material": "yellow",
+      "volume_mm3": 312454.2
+    }
+  ],
+  "caveats": [
+    "Original independently modeled visual engineering study, not OEM CAD",
+    "Exterior fine details approximate unless explicitly specified",
+    "Not a validated collision, dynamic, safety or machine manufacturing model"
+  ],
+  "reference": [
+    "https://www.boschrexroth.com/en/us/c/transfer-system-ts-2plus/"
+  ],
+  "documented_parameters": {
+    "pallet_size_range_mm": [
+      [
+        160,
+        160
+      ],
+      [
+        1200,
+        1200
+      ]
+    ],
+    "nominal_speed_m_min": [
+      6,
+      9,
+      12,
+      15,
+      18
+    ],
+    "max_pallet_mass_kg": 240
+  },
+  "modeled_parameters": {
+    "length_mm": 3400,
+    "width_mm": 720,
+    "height_mm": 930,
+    "pallet_size_mm": [
+      450,
+      420
+    ],
+    "selected_speed_m_min": 12
+  },
+  "accuracy": {
+    "rated_payload_speed": "manufacturer family values",
+    "individual frame profiles": "illustrative original design",
+    "belt tracking": "schematic, not calibrated"
+  },
+  "moving_groups": [
+    "drive_roller",
+    "return_roller",
+    "dual_belts",
+    "pallet",
+    "stop_gate"
+  ]
+}

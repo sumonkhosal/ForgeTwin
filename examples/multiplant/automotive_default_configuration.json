@@ -1,0 +1,25 @@
+{
+  "schema_version": "forgetwin-automotive-example-v1",
+  "plant_name": "BMW-inspired Automotive Assembly · fictional demonstration",
+  "line_speed_mps": 0.25,
+  "availability_pct": 88.0,
+  "shift_hours": 8.0,
+  "vehicles_in_view": 9,
+  "station_cycle_s": {
+    "BS-10": 92.0,
+    "BS-20": 108.0,
+    "BS-30": 112.0,
+    "BS-40": 98.0,
+    "BS-50": 76.0,
+    "PT-10": 115.0,
+    "PT-20": 144.0,
+    "GA-10": 74.0,
+    "GA-20": 115.0,
+    "GA-30": 124.0,
+    "GA-40": 138.0,
+    "GA-50": 130.0,
+    "FT-10": 105.0
+  },
+  "robot_speed_pct": 80.0,
+  "paint_enabled": true
+}

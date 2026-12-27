@@ -1,0 +1,279 @@
+{
+  "delivery": {
+    "id": "FT-0002954",
+    "vehicle": "FT-0001768",
+    "order": "EU-00001",
+    "channel": "EU",
+    "order_t": 360,
+    "delivered_t": 1824,
+    "lead_min": 1464
+  },
+  "trace": {
+    "FT-0002954": {
+      "sku": "delivered_eu",
+      "parents": [
+        "FT-0001768"
+      ],
+      "t": 1824,
+      "source": "D10"
+    },
+    "FT-0001768": {
+      "sku": "finished",
+      "parents": [
+        "FT-0001685"
+      ],
+      "t": 838,
+      "source": "Q10"
+    },
+    "FT-0001685": {
+      "sku": "untested",
+      "parents": [
+        "FT-0001623",
+        "FT-0000865"
+      ],
+      "t": 795,
+      "source": "C50"
+    },
+    "FT-0001623": {
+      "sku": "married",
+      "parents": [
+        "FT-0001549",
+        "FT-0001568"
+      ],
+      "t": 764,
+      "source": "C40"
+    },
+    "FT-0001549": {
+      "sku": "rolling_chassis",
+      "parents": [
+        "FT-0001000",
+        "FT-0001019",
+        "FT-0000989",
+        "FT-0000970",
+        "FT-0000721"
+      ],
+      "t": 732,
+      "source": "C20"
+    },
+    "FT-0001000": {
+      "sku": "platform",
+      "parents": [
+        "FT-0000939"
+      ],
+      "t": 426,
+      "source": "C10"
+    },
+    "FT-0000939": {
+      "sku": "pans",
+      "parents": [
+        "FT-0000577"
+      ],
+      "t": 372,
+      "source": "P20"
+    },
+    "FT-0000577": {
+      "sku": "pan_steel",
+      "parents": [],
+      "t": 0,
+      "source": "opening stock"
+    },
+    "FT-0001019": {
+      "sku": "engines",
+      "parents": [
+        "FT-0000983"
+      ],
+      "t": 442,
+      "source": "E30"
+    },
+    "FT-0000983": {
+      "sku": "longblock",
+      "parents": [
+        "FT-0000949",
+        "FT-0000073"
+      ],
+      "t": 418,
+      "source": "E20"
+    },
+    "FT-0000949": {
+      "sku": "case",
+      "parents": [
+        "FT-0000001"
+      ],
+      "t": 384,
+      "source": "E10"
+    },
+    "FT-0000001": {
+      "sku": "castings",
+      "parents": [],
+      "t": 0,
+      "source": "opening stock"
+    },
+    "FT-0000073": {
+      "sku": "engine_parts",
+      "parents": [],
+      "t": 0,
+      "source": "opening stock"
+    },
+    "FT-0000989": {
+      "sku": "gearboxes",
+      "parents": [
+        "FT-0000944",
+        "FT-0000954",
+        "FT-0000289"
+      ],
+      "t": 420,
+      "source": "G30"
+    },
+    "FT-0000944": {
+      "sku": "housing",
+      "parents": [
+        "FT-0000145"
+      ],
+      "t": 380,
+      "source": "G10"
+    },
+    "FT-0000145": {
+      "sku": "gear_castings",
+      "parents": [],
+      "t": 0,
+      "source": "opening stock"
+    },
+    "FT-0000954": {
+      "sku": "gearset",
+      "parents": [
+        "FT-0000217"
+      ],
+      "t": 390,
+      "source": "G20"
+    },
+    "FT-0000217": {
+      "sku": "gear_steel",
+      "parents": [],
+      "t": 0,
+      "source": "opening stock"
+    },
+    "FT-0000289": {
+      "sku": "bearings",
+      "parents": [],
+      "t": 0,
+      "source": "opening stock"
+    },
+    "FT-0000970": {
+      "sku": "axles",
+      "parents": [
+        "FT-0000941",
+        "FT-0000433"
+      ],
+      "t": 407,
+      "source": "A20"
+    },
+    "FT-0000941": {
+      "sku": "beam",
+      "parents": [
+        "FT-0000361"
+      ],
+      "t": 378,
+      "source": "A10"
+    },
+    "FT-0000361": {
+      "sku": "axle_steel",
+      "parents": [],
+      "t": 0,
+      "source": "opening stock"
+    },
+    "FT-0000433": {
+      "sku": "brake_kit",
+      "parents": [],
+      "t": 0,
+      "source": "opening stock"
+    },
+    "FT-0000721": {
+      "sku": "wheel_kit",
+      "parents": [],
+      "t": 0,
+      "source": "opening stock"
+    },
+    "FT-0001568": {
+      "sku": "trimmed_shell",
+      "parents": [
+        "FT-0001405",
+        "FT-0000793"
+      ],
+      "t": 740,
+      "source": "C30"
+    },
+    "FT-0001405": {
+      "sku": "painted_shell",
+      "parents": [
+        "FT-0001224"
+      ],
+      "t": 659,
+      "source": "T30"
+    },
+    "FT-0001224": {
+      "sku": "coated",
+      "parents": [
+        "FT-0001176"
+      ],
+      "t": 563,
+      "source": "T20"
+    },
+    "FT-0001176": {
+      "sku": "prepared",
+      "parents": [
+        "FT-0001052",
+        "FT-0000649"
+      ],
+      "t": 535,
+      "source": "T10"
+    },
+    "FT-0001052": {
+      "sku": "bare_shell",
+      "parents": [
+        "FT-0000997"
+      ],
+      "t": 458,
+      "source": "B20"
+    },
+    "FT-0000997": {
+      "sku": "subshell",
+      "parents": [
+        "FT-0000937"
+      ],
+      "t": 426,
+      "source": "B10"
+    },
+    "FT-0000937": {
+      "sku": "panels",
+      "parents": [
+        "FT-0000505"
+      ],
+      "t": 370,
+      "source": "P10"
+    },
+    "FT-0000505": {
+      "sku": "body_steel",
+      "parents": [],
+      "t": 0,
+      "source": "opening stock"
+    },
+    "FT-0000649": {
+      "sku": "paint_chem",
+      "parents": [],
+      "t": 0,
+      "source": "opening stock"
+    },
+    "FT-0000793": {
+      "sku": "trim_kit",
+      "parents": [],
+      "t": 0,
+      "source": "opening stock"
+    },
+    "FT-0000865": {
+      "sku": "final_kit",
+      "parents": [],
+      "t": 0,
+      "source": "opening stock"
+    }
+  }
+}

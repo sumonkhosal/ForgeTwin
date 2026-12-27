@@ -1,0 +1,461 @@
+{
+  "station": {
+    "schema_version": "forgetwin-unified-station-v044-1",
+    "name": "ForgeTwin • Advanced Robot Cell",
+    "nodes": [
+      {
+        "id": "cell",
+        "name": "World / Cell 01",
+        "type": "frame",
+        "parent": null,
+        "pose": {
+          "translation_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "id": "robot_1",
+        "name": "Robot A · UR10e reference",
+        "type": "robot",
+        "parent": "cell",
+        "pose": {
+          "translation_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "model": "ur10e"
+      },
+      {
+        "id": "fixture_1",
+        "name": "Fixture block",
+        "type": "fixture",
+        "parent": "cell",
+        "pose": {
+          "translation_m": [
+            1.55,
+            1.3,
+            0.16
+          ],
+          "rpy_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "size_m": [
+          0.35,
+          0.45,
+          0.32
+        ]
+      },
+      {
+        "id": "table_1",
+        "name": "Worktable",
+        "type": "table",
+        "parent": "cell",
+        "pose": {
+          "translation_m": [
+            1.3,
+            1.0,
+            -0.18
+          ],
+          "rpy_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "size_m": [
+          1.5,
+          0.9,
+          0.25
+        ]
+      },
+      {
+        "id": "work_1",
+        "name": "Workpiece frame",
+        "type": "frame",
+        "parent": "cell",
+        "pose": {
+          "translation_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "id": "rail_1",
+        "name": "X rail demonstrator",
+        "type": "rail",
+        "parent": "cell",
+        "pose": {
+          "translation_m": [
+            0.0,
+            0.0,
+            -0.27
+          ],
+          "rpy_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "size_m": [
+          2.0,
+          0.3,
+          0.15
+        ]
+      },
+      {
+        "id": "tool_1",
+        "name": "Tool / TCP",
+        "type": "tool",
+        "parent": "robot_1",
+        "pose": {
+          "translation_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "id": "robot_2",
+        "name": "Robot B - gantry study",
+        "type": "robot",
+        "parent": "cell",
+        "pose": {
+          "translation_m": [
+            1.8,
+            0.0,
+            0.0
+          ],
+          "rpy_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "model": "ur10e"
+      }
+    ],
+    "programs": [
+      {
+        "id": "main_a",
+        "name": "MainProgram A",
+        "robot_id": "robot_1",
+        "steps": [
+          {
+            "type": "MoveJ",
+            "name": "Approach · joint",
+            "target_joints_rad": [
+              0.52,
+              -1.35,
+              1.57,
+              -0.43,
+              1.48,
+              0.28
+            ],
+            "speed_rad_s": 0.9
+          },
+          {
+            "type": "MoveL",
+            "name": "Process · linear 6D",
+            "target_pose": {
+              "translation_m": [
+                -0.628103510426306,
+                -0.6063199562274267,
+                0.5508215124916425
+              ],
+              "rpy_deg": [
+                76.8084299080469,
+                -17.24550823424106,
+                -50.957123664689
+              ]
+            },
+            "speed_m_s": 0.08
+          },
+          {
+            "type": "Wait",
+            "name": "Process dwell",
+            "seconds": 0.6
+          },
+          {
+            "type": "MoveJ",
+            "name": "Return · joint",
+            "target_joints_rad": [
+              0.35,
+              -1.45,
+              1.65,
+              -0.45,
+              1.45,
+              0.15
+            ],
+            "speed_rad_s": 0.9
+          }
+        ],
+        "start_joints_rad": [
+          0.35,
+          -1.45,
+          1.65,
+          -0.45,
+          1.45,
+          0.15
+        ],
+        "work_frame_id": "work_1",
+        "tool_id": "tool_1",
+        "process": "inspection",
+        "process_parameters": {
+          "stand_off_m": 0.12
+        }
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task_a",
+        "name": "Inspect region",
+        "robot_id": "robot_1",
+        "duration_s": 12.0,
+        "resource": "workpiece",
+        "depends_on": []
+      }
+    ],
+    "model_registry": [],
+    "calibrations": [],
+    "authoritative_machine_data": false,
+    "hardware_enabled": false
+  },
+  "factory_origin_m": [
+    -3.0,
+    0.0,
+    2.0
+  ],
+  "task_programs": {
+    "task_a": "main_a"
+  },
+  "axis_studies": [
+    {
+      "robot_id": "robot_2",
+      "name": "XYZ Gantry study",
+      "start_s": 3.0,
+      "study": {
+        "station": {
+          "schema_version": "forgetwin-robot-studio-preview-1",
+          "model": "ur10e",
+          "start_joints_rad": [
+            0.35,
+            -1.45,
+            1.65,
+            -0.45,
+            1.45,
+            0.15
+          ],
+          "base_frame": {
+            "translation_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rpy_deg": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "work_frame": {
+            "translation_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rpy_deg": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "tool_frame": {
+            "translation_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rpy_deg": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "instructions": [
+            {
+              "type": "MoveJ",
+              "name": "Approach · joint",
+              "target_joints_rad": [
+                0.52,
+                -1.35,
+                1.57,
+                -0.43,
+                1.48,
+                0.28
+              ],
+              "speed_rad_s": 0.9
+            },
+            {
+              "type": "MoveL",
+              "name": "Process · linear 6D",
+              "target_pose": {
+                "translation_m": [
+                  -0.628103510426306,
+                  -0.6063199562274267,
+                  0.5508215124916425
+                ],
+                "rpy_deg": [
+                  76.8084299080469,
+                  -17.24550823424106,
+                  -50.957123664689
+                ]
+              },
+              "speed_m_s": 0.08
+            },
+            {
+              "type": "Wait",
+              "name": "Process dwell",
+              "seconds": 0.6
+            },
+            {
+              "type": "MoveJ",
+              "name": "Return · joint",
+              "target_joints_rad": [
+                0.35,
+                -1.45,
+                1.65,
+                -0.45,
+                1.45,
+                0.15
+              ],
+              "speed_rad_s": 0.9
+            }
+          ],
+          "acceleration_rad_s2": 1.5
+        },
+        "external_axis": {
+          "kind": "gantry_xyz",
+          "lower_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "upper_m": [
+            1.8,
+            1.0,
+            0.45
+          ],
+          "start_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "velocity_m_s": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "acceleration_m_s2": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "carriage_half_extent_m": [
+            0.16,
+            0.16,
+            0.08
+          ],
+          "carriage_offset_m": [
+            0.0,
+            0.0,
+            -0.12
+          ]
+        },
+        "mode": "synchronized",
+        "joint_speed_rad_s": 0.8,
+        "stages": [
+          {
+            "name": "Translate & approach",
+            "target_axes_m": [
+              0.65,
+              0.2,
+              0.08
+            ],
+            "target_joints_rad": [
+              0.52,
+              -1.35,
+              1.57,
+              -0.43,
+              1.48,
+              0.28
+            ]
+          },
+          {
+            "name": "Work zone B",
+            "target_axes_m": [
+              1.2,
+              0.55,
+              0.19
+            ],
+            "target_joints_rad": [
+              0.56,
+              -1.31,
+              1.54,
+              -0.45,
+              1.52,
+              0.32
+            ]
+          },
+          {
+            "name": "Return to home",
+            "target_axes_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "target_joints_rad": [
+              0.35,
+              -1.45,
+              1.65,
+              -0.45,
+              1.45,
+              0.15
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "note": "Independent robot-and-gantry study; no inter-robot collision checks or controller synchronization"
+}

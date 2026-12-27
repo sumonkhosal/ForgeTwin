@@ -1,0 +1,23 @@
+{
+  "schema_version": "forgetwin-heavy-cells-1",
+  "assets": [
+    {
+      "id": "heavy_robot_fenced_reference",
+      "name": "Fenced 120 kg heavy industrial robot study",
+      "category": "Robotics & guarded cells",
+      "footprint_m": [
+        6.5,
+        6.5
+      ],
+      "nominal_height_m": 3.0,
+      "model_path": "res://assets/models/heavy_robot_fenced_reference.glb",
+      "source": "original visual engineering study; NOT OEM robot CAD or certified safety fencing",
+      "accuracy": "ILLUSTRATIVE",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "warning": "No verified heavy robot six-axis model, reach guarding design or safety certification"
+    }
+  ]
+}

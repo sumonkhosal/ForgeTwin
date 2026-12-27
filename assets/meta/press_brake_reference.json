@@ -1,0 +1,1219 @@
+{
+  "slug": "press_brake_reference",
+  "title": "3.1 m hydraulic CNC press brake / Biegemaschine",
+  "units_step": "millimetres",
+  "units_glb": "metres",
+  "bounds_mm": [
+    -1875.1,
+    -1600.0,
+    -0.0,
+    2255.0,
+    825.1,
+    2720.0
+  ],
+  "parts": 197,
+  "triangles_glb": 444800,
+  "components": [
+    {
+      "name": "Machine_foundation_plinth",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 1918263515.6
+    },
+    {
+      "name": "Front_base_skin",
+      "group": "static",
+      "material": "white",
+      "volume_mm3": 139224635.6
+    },
+    {
+      "name": "Long_bolster_lower_support",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 312460227.6
+    },
+    {
+      "name": "Machined_bed_table",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 73009158.6
+    },
+    {
+      "name": "Side_C_column_-1",
+      "group": "static",
+      "material": "white",
+      "volume_mm3": 676423318.7
+    },
+    {
+      "name": "Side_inner_casting_-1",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 113170284.7
+    },
+    {
+      "name": "Outer_access_door_-1",
+      "group": "static",
+      "material": "light",
+      "volume_mm3": 12531742.0
+    },
+    {
+      "name": "Service_window_-1",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 1355267.7
+    },
+    {
+      "name": "Endguard_top_-1",
+      "group": "static",
+      "material": "white",
+      "volume_mm3": 16343953.9
+    },
+    {
+      "name": "Cylinder_hydraulic_-1",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 18280927.7
+    },
+    {
+      "name": "Cylinder_cap_-1",
+      "group": "ram",
+      "material": "steel",
+      "volume_mm3": 3007192.2
+    },
+    {
+      "name": "Piston_rod_-1",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 2388615.7
+    },
+    {
+      "name": "Ram_side_bolt_-1_0",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 41820.9
+    },
+    {
+      "name": "Ram_side_bolt_-1_1",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 41820.9
+    },
+    {
+      "name": "Ram_side_bolt_-1_2",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 41820.9
+    },
+    {
+      "name": "Ram_side_bolt_-1_3",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 41820.9
+    },
+    {
+      "name": "Ram_side_bolt_-1_4",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 41820.9
+    },
+    {
+      "name": "Side_C_column_1",
+      "group": "static",
+      "material": "white",
+      "volume_mm3": 676423318.7
+    },
+    {
+      "name": "Side_inner_casting_1",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 113170284.7
+    },
+    {
+      "name": "Outer_access_door_1",
+      "group": "static",
+      "material": "light",
+      "volume_mm3": 12531046.8
+    },
+    {
+      "name": "Service_window_1",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 1355258.6
+    },
+    {
+      "name": "Endguard_top_1",
+      "group": "static",
+      "material": "white",
+      "volume_mm3": 16343953.9
+    },
+    {
+      "name": "Cylinder_hydraulic_1",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 18280927.7
+    },
+    {
+      "name": "Cylinder_cap_1",
+      "group": "ram",
+      "material": "steel",
+      "volume_mm3": 3007192.2
+    },
+    {
+      "name": "Piston_rod_1",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 2388615.7
+    },
+    {
+      "name": "Ram_side_bolt_1_0",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 41820.9
+    },
+    {
+      "name": "Ram_side_bolt_1_1",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 41820.9
+    },
+    {
+      "name": "Ram_side_bolt_1_2",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 41820.9
+    },
+    {
+      "name": "Ram_side_bolt_1_3",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 41820.9
+    },
+    {
+      "name": "Ram_side_bolt_1_4",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 41820.9
+    },
+    {
+      "name": "Upper_Y1Y2_ram_face",
+      "group": "ram",
+      "material": "orange",
+      "volume_mm3": 555045689.7
+    },
+    {
+      "name": "Ram_upper_steel_carrier",
+      "group": "ram",
+      "material": "light",
+      "volume_mm3": 291733220.7
+    },
+    {
+      "name": "Front_lower_press_face",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 62733092.3
+    },
+    {
+      "name": "Clamping_rail_above_punch",
+      "group": "ram",
+      "material": "steel",
+      "volume_mm3": 31611935.5
+    },
+    {
+      "name": "Clamping_punch_cartridge_00",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 755742.7
+    },
+    {
+      "name": "Upper_bending_punch_00",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 361651.0
+    },
+    {
+      "name": "Bottom_die_Vsegment_00",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 567277.5
+    },
+    {
+      "name": "Die_segment_retainer_00",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 35588.4
+    },
+    {
+      "name": "Clamping_punch_cartridge_01",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 755742.7
+    },
+    {
+      "name": "Upper_bending_punch_01",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 361651.0
+    },
+    {
+      "name": "Bottom_die_Vsegment_01",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 567277.5
+    },
+    {
+      "name": "Clamping_punch_cartridge_02",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 755742.7
+    },
+    {
+      "name": "Upper_bending_punch_02",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 361651.0
+    },
+    {
+      "name": "Bottom_die_Vsegment_02",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 567277.5
+    },
+    {
+      "name": "Die_segment_retainer_02",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 35588.4
+    },
+    {
+      "name": "Clamping_punch_cartridge_03",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 755742.7
+    },
+    {
+      "name": "Upper_bending_punch_03",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 361651.0
+    },
+    {
+      "name": "Bottom_die_Vsegment_03",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 567277.5
+    },
+    {
+      "name": "Clamping_punch_cartridge_04",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 755742.7
+    },
+    {
+      "name": "Upper_bending_punch_04",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 361651.0
+    },
+    {
+      "name": "Bottom_die_Vsegment_04",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 567277.5
+    },
+    {
+      "name": "Die_segment_retainer_04",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 35588.4
+    },
+    {
+      "name": "Clamping_punch_cartridge_05",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 755742.7
+    },
+    {
+      "name": "Upper_bending_punch_05",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 361651.0
+    },
+    {
+      "name": "Bottom_die_Vsegment_05",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 567277.5
+    },
+    {
+      "name": "Clamping_punch_cartridge_06",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 755742.7
+    },
+    {
+      "name": "Upper_bending_punch_06",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 361651.0
+    },
+    {
+      "name": "Bottom_die_Vsegment_06",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 567277.5
+    },
+    {
+      "name": "Die_segment_retainer_06",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 35588.4
+    },
+    {
+      "name": "Clamping_punch_cartridge_07",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 755742.7
+    },
+    {
+      "name": "Upper_bending_punch_07",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 361651.0
+    },
+    {
+      "name": "Bottom_die_Vsegment_07",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 567277.5
+    },
+    {
+      "name": "Clamping_punch_cartridge_08",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 755742.7
+    },
+    {
+      "name": "Upper_bending_punch_08",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 361651.0
+    },
+    {
+      "name": "Bottom_die_Vsegment_08",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 567277.5
+    },
+    {
+      "name": "Die_segment_retainer_08",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 35588.4
+    },
+    {
+      "name": "Clamping_punch_cartridge_09",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 755742.7
+    },
+    {
+      "name": "Upper_bending_punch_09",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 361651.0
+    },
+    {
+      "name": "Bottom_die_Vsegment_09",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 567277.5
+    },
+    {
+      "name": "Clamping_punch_cartridge_10",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 755742.7
+    },
+    {
+      "name": "Upper_bending_punch_10",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 361651.0
+    },
+    {
+      "name": "Bottom_die_Vsegment_10",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 567277.5
+    },
+    {
+      "name": "Die_segment_retainer_10",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 35588.4
+    },
+    {
+      "name": "Clamping_punch_cartridge_11",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 755742.7
+    },
+    {
+      "name": "Upper_bending_punch_11",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 361651.0
+    },
+    {
+      "name": "Bottom_die_Vsegment_11",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 567277.5
+    },
+    {
+      "name": "Clamping_punch_cartridge_12",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 755742.7
+    },
+    {
+      "name": "Upper_bending_punch_12",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 361651.0
+    },
+    {
+      "name": "Bottom_die_Vsegment_12",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 567277.5
+    },
+    {
+      "name": "Die_segment_retainer_12",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 35588.4
+    },
+    {
+      "name": "Clamping_punch_cartridge_13",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 755742.7
+    },
+    {
+      "name": "Upper_bending_punch_13",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 361651.0
+    },
+    {
+      "name": "Bottom_die_Vsegment_13",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 567277.5
+    },
+    {
+      "name": "Clamping_punch_cartridge_14",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 755742.7
+    },
+    {
+      "name": "Upper_bending_punch_14",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 361651.0
+    },
+    {
+      "name": "Bottom_die_Vsegment_14",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 567277.5
+    },
+    {
+      "name": "Die_segment_retainer_14",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 35588.4
+    },
+    {
+      "name": "Clamping_punch_cartridge_15",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 755742.7
+    },
+    {
+      "name": "Upper_bending_punch_15",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 361651.0
+    },
+    {
+      "name": "Bottom_die_Vsegment_15",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 567277.5
+    },
+    {
+      "name": "Clamping_punch_cartridge_16",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 755742.7
+    },
+    {
+      "name": "Upper_bending_punch_16",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 361651.0
+    },
+    {
+      "name": "Bottom_die_Vsegment_16",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 567277.5
+    },
+    {
+      "name": "Die_segment_retainer_16",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 35588.4
+    },
+    {
+      "name": "Clamping_punch_cartridge_17",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 755742.7
+    },
+    {
+      "name": "Upper_bending_punch_17",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 361651.0
+    },
+    {
+      "name": "Bottom_die_Vsegment_17",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 567277.5
+    },
+    {
+      "name": "Clamping_punch_cartridge_18",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 755742.7
+    },
+    {
+      "name": "Upper_bending_punch_18",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 361651.0
+    },
+    {
+      "name": "Bottom_die_Vsegment_18",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 567277.5
+    },
+    {
+      "name": "Die_segment_retainer_18",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 35588.4
+    },
+    {
+      "name": "Clamping_punch_cartridge_19",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 755742.7
+    },
+    {
+      "name": "Upper_bending_punch_19",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 361651.0
+    },
+    {
+      "name": "Bottom_die_Vsegment_19",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 567277.5
+    },
+    {
+      "name": "Clamping_punch_cartridge_20",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 755742.7
+    },
+    {
+      "name": "Upper_bending_punch_20",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 361651.0
+    },
+    {
+      "name": "Bottom_die_Vsegment_20",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 567277.5
+    },
+    {
+      "name": "Die_segment_retainer_20",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 35588.4
+    },
+    {
+      "name": "Clamping_punch_cartridge_21",
+      "group": "ram",
+      "material": "dark",
+      "volume_mm3": 755742.7
+    },
+    {
+      "name": "Upper_bending_punch_21",
+      "group": "ram",
+      "material": "metal",
+      "volume_mm3": 361651.0
+    },
+    {
+      "name": "Bottom_die_Vsegment_21",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 567277.5
+    },
+    {
+      "name": "Backgauge_X_cross_rail_90",
+      "group": "backgauge",
+      "material": "steel",
+      "volume_mm3": 8097989.4
+    },
+    {
+      "name": "Backgauge_X_cross_rail_550",
+      "group": "backgauge",
+      "material": "steel",
+      "volume_mm3": 8097989.4
+    },
+    {
+      "name": "Backgauge_drive_0",
+      "group": "backgauge",
+      "material": "dark",
+      "volume_mm3": 6374179.7
+    },
+    {
+      "name": "Backgauge_touch_finger_0",
+      "group": "backgauge",
+      "material": "metal",
+      "volume_mm3": 1483403.9
+    },
+    {
+      "name": "Backgauge_adj_screw_0",
+      "group": "backgauge",
+      "material": "metal",
+      "volume_mm3": 217681.0
+    },
+    {
+      "name": "Backgauge_drive_1",
+      "group": "backgauge",
+      "material": "dark",
+      "volume_mm3": 6374179.7
+    },
+    {
+      "name": "Backgauge_touch_finger_1",
+      "group": "backgauge",
+      "material": "metal",
+      "volume_mm3": 1483403.9
+    },
+    {
+      "name": "Backgauge_adj_screw_1",
+      "group": "backgauge",
+      "material": "metal",
+      "volume_mm3": 217681.0
+    },
+    {
+      "name": "Backgauge_drive_2",
+      "group": "backgauge",
+      "material": "dark",
+      "volume_mm3": 6374179.7
+    },
+    {
+      "name": "Backgauge_touch_finger_2",
+      "group": "backgauge",
+      "material": "metal",
+      "volume_mm3": 1483403.9
+    },
+    {
+      "name": "Backgauge_adj_screw_2",
+      "group": "backgauge",
+      "material": "metal",
+      "volume_mm3": 217681.0
+    },
+    {
+      "name": "Backgauge_drive_3",
+      "group": "backgauge",
+      "material": "dark",
+      "volume_mm3": 6374179.7
+    },
+    {
+      "name": "Backgauge_touch_finger_3",
+      "group": "backgauge",
+      "material": "metal",
+      "volume_mm3": 1483403.9
+    },
+    {
+      "name": "Backgauge_adj_screw_3",
+      "group": "backgauge",
+      "material": "metal",
+      "volume_mm3": 217681.0
+    },
+    {
+      "name": "Sheet_support_arm_0",
+      "group": "static",
+      "material": "light",
+      "volume_mm3": 6314294.3
+    },
+    {
+      "name": "Sheet_support_bracket_0",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 5279710.3
+    },
+    {
+      "name": "Sheet_support_glide_0",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 716965.1
+    },
+    {
+      "name": "Sheet_support_arm_1",
+      "group": "static",
+      "material": "light",
+      "volume_mm3": 6314294.3
+    },
+    {
+      "name": "Sheet_support_bracket_1",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 5279710.3
+    },
+    {
+      "name": "Sheet_support_glide_1",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 716965.1
+    },
+    {
+      "name": "Sheet_support_arm_2",
+      "group": "static",
+      "material": "light",
+      "volume_mm3": 6314294.3
+    },
+    {
+      "name": "Sheet_support_bracket_2",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 5279710.3
+    },
+    {
+      "name": "Sheet_support_glide_2",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 716965.1
+    },
+    {
+      "name": "Demo_folded_sheet",
+      "group": "workpiece",
+      "material": "brass",
+      "volume_mm3": 11654253.6
+    },
+    {
+      "name": "Side_light_curtain_frame_-1",
+      "group": "static",
+      "material": "yellow",
+      "volume_mm3": 1809257.0
+    },
+    {
+      "name": "Side_curtain_emitter_-1_0",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 2412.7
+    },
+    {
+      "name": "Side_curtain_emitter_-1_1",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 2412.7
+    },
+    {
+      "name": "Side_curtain_emitter_-1_2",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 2412.7
+    },
+    {
+      "name": "Side_curtain_emitter_-1_3",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 2412.7
+    },
+    {
+      "name": "Side_curtain_emitter_-1_4",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 2412.7
+    },
+    {
+      "name": "Side_curtain_emitter_-1_5",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 2412.7
+    },
+    {
+      "name": "Side_curtain_emitter_-1_6",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 2412.7
+    },
+    {
+      "name": "Side_curtain_emitter_-1_7",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 2412.7
+    },
+    {
+      "name": "Side_curtain_emitter_-1_8",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 2412.7
+    },
+    {
+      "name": "Side_light_curtain_frame_1",
+      "group": "static",
+      "material": "yellow",
+      "volume_mm3": 1809257.0
+    },
+    {
+      "name": "Side_curtain_emitter_1_0",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 2412.7
+    },
+    {
+      "name": "Side_curtain_emitter_1_1",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 2412.7
+    },
+    {
+      "name": "Side_curtain_emitter_1_2",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 2412.7
+    },
+    {
+      "name": "Side_curtain_emitter_1_3",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 2412.7
+    },
+    {
+      "name": "Side_curtain_emitter_1_4",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 2412.7
+    },
+    {
+      "name": "Side_curtain_emitter_1_5",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 2412.7
+    },
+    {
+      "name": "Side_curtain_emitter_1_6",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 2412.7
+    },
+    {
+      "name": "Side_curtain_emitter_1_7",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 2412.7
+    },
+    {
+      "name": "Side_curtain_emitter_1_8",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 2412.7
+    },
+    {
+      "name": "Ceiling_service_trunk",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 40612610.8
+    },
+    {
+      "name": "Top_cable_fixture_0",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 106516.7
+    },
+    {
+      "name": "Top_cable_fixture_1",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 106516.7
+    },
+    {
+      "name": "Top_cable_fixture_2",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 106516.7
+    },
+    {
+      "name": "Top_cable_fixture_3",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 106516.7
+    },
+    {
+      "name": "Top_cable_fixture_4",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 106516.7
+    },
+    {
+      "name": "Top_cable_fixture_5",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 106516.7
+    },
+    {
+      "name": "Top_cable_fixture_6",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 106516.7
+    },
+    {
+      "name": "Top_cable_fixture_7",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 106516.7
+    },
+    {
+      "name": "Top_cable_fixture_8",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 106516.7
+    },
+    {
+      "name": "Top_cable_fixture_9",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 106516.7
+    },
+    {
+      "name": "Top_cable_fixture_10",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 106516.7
+    },
+    {
+      "name": "CNC_pendant_support",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 5771357.0
+    },
+    {
+      "name": "HMI_swivel_arm",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 2448147.8
+    },
+    {
+      "name": "CNC_monitor_console",
+      "group": "static",
+      "material": "light",
+      "volume_mm3": 30754530.2
+    },
+    {
+      "name": "CNC_HMI_screen_glass",
+      "group": "static",
+      "material": "black",
+      "volume_mm3": 707700.0
+    },
+    {
+      "name": "CNC_HMI_display",
+      "group": "static",
+      "material": "blue",
+      "volume_mm3": 159840.0
+    },
+    {
+      "name": "HMI_key_0_0",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 4915.8
+    },
+    {
+      "name": "HMI_key_0_1",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 4915.8
+    },
+    {
+      "name": "HMI_key_0_2",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 4915.8
+    },
+    {
+      "name": "HMI_key_0_3",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 4915.8
+    },
+    {
+      "name": "HMI_key_0_4",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 4915.8
+    },
+    {
+      "name": "HMI_key_1_0",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 4915.8
+    },
+    {
+      "name": "HMI_key_1_1",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 4915.8
+    },
+    {
+      "name": "HMI_key_1_2",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 4915.8
+    },
+    {
+      "name": "HMI_key_1_3",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 4915.8
+    },
+    {
+      "name": "HMI_key_1_4",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 4915.8
+    },
+    {
+      "name": "HMI_key_2_0",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 4915.8
+    },
+    {
+      "name": "HMI_key_2_1",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 4915.8
+    },
+    {
+      "name": "HMI_key_2_2",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 4915.8
+    },
+    {
+      "name": "HMI_key_2_3",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 4915.8
+    },
+    {
+      "name": "HMI_key_2_4",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 4915.8
+    },
+    {
+      "name": "HMI_key_3_0",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 4915.8
+    },
+    {
+      "name": "HMI_key_3_1",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 4915.8
+    },
+    {
+      "name": "HMI_key_3_2",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 4915.8
+    },
+    {
+      "name": "HMI_key_3_3",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 4915.8
+    },
+    {
+      "name": "HMI_key_3_4",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 4915.8
+    },
+    {
+      "name": "HMI_EStop",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 87553.0
+    },
+    {
+      "name": "Press_status_beacon_base",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 221670.8
+    },
+    {
+      "name": "Press_status_beacon",
+      "group": "static",
+      "material": "green",
+      "volume_mm3": 387075.6
+    },
+    {
+      "name": "Frame_foot_-1700",
+      "group": "static",
+      "material": "black",
+      "volume_mm3": 6583213.9
+    },
+    {
+      "name": "Frame_foot_1700",
+      "group": "static",
+      "material": "black",
+      "volume_mm3": 6583213.9
+    }
+  ],
+  "caveats": [
+    "Original independently modeled visual engineering study, not OEM CAD",
+    "Exterior fine details approximate unless explicitly specified",
+    "Not a validated collision, dynamic, safety or machine manufacturing model"
+  ],
+  "type": "press_brake",
+  "published_reference": "TRUMPF TruBend 1100 class",
+  "bending_length_mm": 3100,
+  "nominal_press_force_kN": 1000,
+  "published_body_dimensions_mm": [
+    3790,
+    1910,
+    2545
+  ],
+  "reference_urls": [
+    "https://www.trumpf.com/en_US/products/machines-systems/bending-machines/manual-bending-machines/trubend-series-1000/",
+    "https://easyfairsassets.com/sites/79/2024/09/TRUMPF-technical-data-sheet-TruBend-Series-1000.pdf"
+  ],
+  "model_assumptions": "Visual mechanical design, not actual TRUMPF external/internal geometry or hydraulic engineering."
+}

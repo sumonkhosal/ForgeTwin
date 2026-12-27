@@ -1,0 +1,31 @@
+'use strict';
+const $=id=>document.getElementById(id);
+const fmt=(n,d=1)=>Number(n||0).toLocaleString('en-US',{maximumFractionDigits:d});
+const api=async(path)=>{const response=await fetch(path,{cache:'no-store'});if(!response.ok){let m=await response.text();throw new Error(`HTTP ${response.status}: ${m.slice(0,180)}`);}return await response.json()};
+const escapeHTML=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let state={};
+function drawLine(canvas,series){
+ const c=canvas.getContext('2d');const w=canvas.width,h=canvas.height;c.clearRect(0,0,w,h);c.fillStyle='#E9EDF1';c.fillRect(0,0,w,h);if(!series?.length)return;
+ const pad=48;const pts=series.flatMap(s=>s.pts);const xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);const minX=Math.min(...xs),maxX=Math.max(...xs),minY=Math.min(...ys),maxY=Math.max(...ys);const sy=(maxY-minY)||1,sx=(maxX-minX)||1;
+ c.strokeStyle='#BCC5CF';c.lineWidth=1;c.fillStyle='#526171';c.font='13px sans-serif';for(let i=0;i<6;i++){let y=pad+(h-pad*2)*i/5;c.beginPath();c.moveTo(pad,y);c.lineTo(w-pad,y);c.stroke();c.fillText(fmt(maxY-sy*i/5,1),5,y+4)}
+ for(const s of series){c.strokeStyle=s.color;c.lineWidth=2.5;c.beginPath();s.pts.forEach((p,i)=>{const x=pad+(w-2*pad)*(p[0]-minX)/sx,y=h-pad-(h-2*pad)*(p[1]-minY)/sy;i?c.lineTo(x,y):c.moveTo(x,y)});c.stroke()}
+}
+function renderDiscrete(v){state.discrete=v;$('kpiFinished').textContent=fmt(v.finished_kg,1);$('kpiWip').textContent=fmt(v.wip_and_unstarted_kg,1);$('kpiMass').textContent=fmt(v.mass_balance_residual_kg,5);$('kpiMass').className=Math.abs(v.mass_balance_residual_kg)<.001?'good':'warn';
+ const summary={};v.events.forEach(e=>{summary[e.station]=e});const events=Object.values(summary);
+ $('stagebars').innerHTML=events.map(e=>`<div class="stage"><span>${escapeHTML(e.station)}</span><div class="barbg"><span style="width:${Math.min(100,Math.max(0,e.output_kg/Math.max(1,v.batch_kg)*100))}%"></span></div><span>${fmt(e.output_kg,1)} kg/lot</span></div>`).join('');
+ $('events').innerHTML=v.events.slice(-32).reverse().map(e=>`<tr><td>${escapeHTML(e.lot_id)}</td><td>${escapeHTML(e.station)}</td><td>${fmt(e.t_end_s,1)}</td><td>${fmt(e.output_kg,2)}</td></tr>`).join('')
+}
+function renderStaff(v){state.staff=v;$('kpiStaff').textContent=`${v.workers_assigned_on_process}/${v.workers_required_on_process}`;
+ $('staffSummary').textContent=`Available productive time: ${fmt(v.coverage_fraction*100,1)}% of the shift. Estimated process positions required: ${v.workers_required_on_process}; assigned: ${v.workers_assigned_on_process}. Support positions assigned: ${v.support_workers_assigned}.`;
+ $('staffRows').innerHTML=v.stages.map(s=>`<tr><td>${escapeHTML(s.id)}</td><td>${s.assigned_workers}</td><td>${s.required_workers}</td><td class="${s.shortfall?'warn':'good'}">${s.shortfall?`Short ${s.shortfall}`:'Covered'}</td></tr>`).join('')
+}
+function renderThermal(v){state.thermal=v;drawLine($('thermalChart'),[{pts:v.samples.map(s=>[s.t_s,s.actual_c]),color:'#68d9d5'},{pts:v.samples.map(s=>[s.t_s,s.target_c]),color:'#f5be79'}]);$('thermalFinal').textContent=`Final simulated error ${fmt(v.final_error_c,2)} °C`}
+function drawFleet(v){state.fleet=v;const canvas=$('fleetChart'),ctx=canvas.getContext('2d'),w=canvas.width,h=canvas.height;ctx.fillStyle='#E9EDF1';ctx.fillRect(0,0,w,h);let ox=32,oy=32,scale=Math.min((w-64)/60,(h-64)/32);for(let x=0;x<=60;x+=5){ctx.strokeStyle='#BCC5CF';ctx.beginPath();ctx.moveTo(ox+x*scale,oy);ctx.lineTo(ox+x*scale,oy+32*scale);ctx.stroke()}for(let z=0;z<=32;z+=5){ctx.beginPath();ctx.moveTo(ox,oy+z*scale);ctx.lineTo(ox+60*scale,oy+z*scale);ctx.stroke()};const colors=['#6acdd6','#eebf76','#f08282'];v.plans.forEach((p,i)=>{ctx.strokeStyle=colors[i%colors.length];ctx.lineWidth=4;ctx.beginPath();p.path.forEach(([x,z],j)=>{j?ctx.lineTo(ox+x*scale,oy+(32-z)*scale):ctx.moveTo(ox+x*scale,oy+(32-z)*scale)});ctx.stroke();ctx.fillStyle=ctx.strokeStyle;const pt=p.path.at(-1);ctx.fillRect(ox+pt[0]*scale-6,oy+(32-pt[1])*scale-6,12,12)});$('fleetDetails').textContent=v.plans.map(x=>`${x.vehicle_id}: ${x.steps} one-metre planning steps`).join(' · ')+' — only a synthetic grid-reservation proof of concept.'}
+function renderCatalog(v){state.catalog=v;$('assets').innerHTML=Object.entries(v.equipment).map(([id,e])=>`<article class="asset"><h3>${escapeHTML(e.label)}</h3><p>${escapeHTML(e.type)} · ${e.dimensions_m.map(x=>fmt(x,1)).join(' × ')} m</p><p>Parameters: ${Object.keys(e.parameters).map(escapeHTML).join(', ')}</p><code>${escapeHTML(e.geometry)} · Original demo asset</code></article>`).join('')}
+async function run(){const hours=+$('hours').value,batch=+$('batch').value,demand=+$('demand').value;$('run').disabled=true;$('run').textContent='Running…';try{const [discrete,staff,thermal,fleet,catalog]=await Promise.all([
+ api(`/api/v1/engineering/discrete?hours=${hours}&batch_kg=${batch}`),api(`/api/v1/engineering/staffing?demand=${demand}`),api(`/api/v1/engineering/thermal?stage=${$('thermalStage').value}&seconds=360`),api('/api/v1/engineering/fleet'),api('/api/v1/engineering/catalog')]);renderDiscrete(discrete);renderStaff(staff);renderThermal(thermal);drawFleet(fleet);renderCatalog(catalog);
+}catch(error){alert('Engineering study: '+error.message)}finally{$('run').disabled=false;$('run').textContent='Run engineering study'}}
+$('demand').oninput=()=>$('demandVal').textContent=Number($('demand').value).toFixed(2)+'×';$('run').onclick=run;$('thermalStage').onchange=async()=>{try{renderThermal(await api('/api/v1/engineering/thermal?stage='+$('thermalStage').value+'&seconds=360'))}catch(e){alert(e.message)}};
+document.querySelectorAll('#sections button').forEach(button=>button.onclick=()=>{document.querySelectorAll('#sections button').forEach(b=>b.classList.toggle('active',b===button));document.querySelectorAll('.page').forEach(p=>p.classList.toggle('show',p.id===button.dataset.tab))});
+$('download').onclick=()=>{const evidence={schema_version:'forgetwin-engineering-v2',simulation_only:true,generated_at:new Date().toISOString(),...state};const blob=new Blob([JSON.stringify(evidence,null,2)],{type:'application/json'});const link=document.createElement('a');link.href=URL.createObjectURL(blob);link.download='forgetwin-v06-engineering-evidence.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)};
+run();

@@ -1,0 +1,193 @@
+{
+  "universal_robots_ur5e_study": {
+    "reference": "Universal Robots UR5e",
+    "category": "Cobot",
+    "confirmed": {
+      "reach_m": 0.85,
+      "footprint_diameter_m": 0.151,
+      "axes": 6
+    },
+    "estimated": {
+      "exterior_casing": "Original approximation from public photographs"
+    },
+    "sources": [
+      "https://www.universal-robots.com/manuals/EN/HTML/SW10_10/Content/prod-usr-man/complianceUR5e/H_g5_sections/appendix_g5/tech_spec_sheet.htm?Highlight=Technical+Specifications+UR5"
+    ],
+    "id": "universal_robots_ur5e_study",
+    "format_glb": "res://assets/industry_catalog/universal_robots_ur5e_study.glb",
+    "source_step": "cad_source/universal_robots_ur5e_study.step",
+    "status": "original reference-informed visual approximation, NOT OEM CAD, NOT validated equipment",
+    "parts": 52,
+    "sha256": "c0c8ece2de1df4f7aacfd49e318c50daf56876e4ac92642436343c4890b8a6c6",
+    "commercial_policy": "Original generated geometry only; no downloaded vendor CAD, photos or logos distributed",
+    "articulation": "Static CAD mesh. Original named parts do not constitute a validated URDF or OEM joint chain."
+  },
+  "universal_robots_ur10e_study": {
+    "reference": "Universal Robots UR10e",
+    "category": "Cobot",
+    "confirmed": {
+      "reach_m": 1.3,
+      "footprint_diameter_m": 0.19,
+      "axes": 6
+    },
+    "estimated": {
+      "external_link_castings": "Original approximation; joints not manufacturer validated"
+    },
+    "sources": [
+      "https://www.universal-robots.com/manuals/EN/HTML/SW5_19/Content/prod-usr-man/complianceUR10e/H_g5_sections/appendix_g5/tech_spec_sheet.htm"
+    ],
+    "id": "universal_robots_ur10e_study",
+    "format_glb": "res://assets/industry_catalog/universal_robots_ur10e_study.glb",
+    "source_step": "cad_source/universal_robots_ur10e_study.step",
+    "status": "original reference-informed visual approximation, NOT OEM CAD, NOT validated equipment",
+    "parts": 52,
+    "sha256": "476e6559b9240a3fc91129ad1998b577d5e8b077a61bcbb9cb1d67a46e4c4877",
+    "commercial_policy": "Original generated geometry only; no downloaded vendor CAD, photos or logos distributed",
+    "articulation": "Static CAD mesh. Original named parts do not constitute a validated URDF or OEM joint chain."
+  },
+  "fanuc_crx10ia_study": {
+    "reference": "FANUC CRX-10iA",
+    "category": "Cobot",
+    "confirmed": {
+      "reach_m": 1.249,
+      "payload_kg": 10,
+      "axes": 6
+    },
+    "estimated": {
+      "mounting_dimensions": "Visual approximation; not a mechanical integration model"
+    },
+    "sources": [
+      "https://www.fanuc.eu/eu-en/product/robot/crx-10ia"
+    ],
+    "id": "fanuc_crx10ia_study",
+    "format_glb": "res://assets/industry_catalog/fanuc_crx10ia_study.glb",
+    "source_step": "cad_source/fanuc_crx10ia_study.step",
+    "status": "original reference-informed visual approximation, NOT OEM CAD, NOT validated equipment",
+    "parts": 52,
+    "sha256": "595f2245de5e28e6059a8f02eb13691e45465a4a1f3bd8a2cccb5e47aeeb2706",
+    "commercial_policy": "Original generated geometry only; no downloaded vendor CAD, photos or logos distributed",
+    "articulation": "Static CAD mesh. Original named parts do not constitute a validated URDF or OEM joint chain."
+  },
+  "haas_vf2_study": {
+    "reference": "Haas VF-2",
+    "category": "CNC machine",
+    "confirmed": {
+      "x_axis_travel_m": 0.762,
+      "y_axis_travel_m": 0.406,
+      "z_axis_travel_m": 0.508,
+      "table_length_m": 0.914,
+      "table_width_m": 0.356
+    },
+    "estimated": {
+      "overall_enclosure_w_m": 2.62,
+      "overall_enclosure_d_m": 2.16,
+      "overall_enclosure_h_m": 2.66,
+      "toolchanger_internal_layout": "Illustrative"
+    },
+    "sources": [
+      "https://legacy-aem.haascnc.com/content/haascnc/en/machines/vertical-mills/vf-series/models/small/vf-2.html"
+    ],
+    "id": "haas_vf2_study",
+    "format_glb": "res://assets/industry_catalog/haas_vf2_study.glb",
+    "source_step": "cad_source/haas_vf2_study.step",
+    "status": "original reference-informed visual approximation, NOT OEM CAD, NOT validated equipment",
+    "parts": 67,
+    "sha256": "594f02ab75b7d9184e70ebde11ad5e00975795568665d45acf2a8d9cce62f58a",
+    "commercial_policy": "Original generated geometry only; no downloaded vendor CAD, photos or logos distributed",
+    "articulation": "Static CAD mesh. Original named parts do not constitute a validated URDF or OEM joint chain."
+  },
+  "rexroth_ts2plus_study": {
+    "reference": "Bosch Rexroth TS 2plus",
+    "category": "Transfer conveyor",
+    "confirmed": {
+      "pallet_size_min_m": 0.16,
+      "pallet_size_max_m": 1.2,
+      "pallet_mass_max_kg": 240,
+      "nominal_speed_options_m_per_min": [
+        6,
+        9,
+        12,
+        15,
+        18
+      ]
+    },
+    "estimated": {
+      "configured_length_m": 4.4,
+      "configured_width_m": 0.68,
+      "support_layout": "Illustrative"
+    },
+    "sources": [
+      "https://www.boschrexroth.com/en/us//c/transfer-system-ts-2plus/"
+    ],
+    "id": "rexroth_ts2plus_study",
+    "format_glb": "res://assets/industry_catalog/rexroth_ts2plus_study.glb",
+    "source_step": "cad_source/rexroth_ts2plus_study.step",
+    "status": "original reference-informed visual approximation, NOT OEM CAD, NOT validated equipment",
+    "parts": 66,
+    "sha256": "0ed778fbca73381655050a2a7205785c1b668888894fc54da976011bffef5c93",
+    "commercial_policy": "Original generated geometry only; no downloaded vendor CAD, photos or logos distributed",
+    "articulation": "Static CAD mesh. Original named parts do not constitute a validated URDF or OEM joint chain."
+  },
+  "kiremko_drum_washer_study": {
+    "reference": "Kiremko drum-washing equipment",
+    "category": "Food-processing washer",
+    "confirmed": {},
+    "estimated": {
+      "all_dimensions": "Illustrative independently modeled layout",
+      "material": "Stainless visual representation, grade not certified"
+    },
+    "sources": [
+      "https://kiremko.com/product-lines/potato-chip/"
+    ],
+    "id": "kiremko_drum_washer_study",
+    "format_glb": "res://assets/industry_catalog/kiremko_drum_washer_study.glb",
+    "source_step": "cad_source/kiremko_drum_washer_study.step",
+    "status": "original reference-informed visual approximation, NOT OEM CAD, NOT validated equipment",
+    "parts": 58,
+    "sha256": "6ffe41198b244546a738ea170fd9a6ca99b938545d77a112da9d39403e0ceed7",
+    "commercial_policy": "Original generated geometry only; no downloaded vendor CAD, photos or logos distributed",
+    "articulation": "Static CAD mesh. Original named parts do not constitute a validated URDF or OEM joint chain."
+  },
+  "kiremko_continuous_fryer_study": {
+    "reference": "Kiremko continuous fries equipment",
+    "category": "Food-processing fryer",
+    "confirmed": {},
+    "estimated": {
+      "all_dimensions": "Illustrative independently modeled layout",
+      "process": "Not a validated heat-transfer or HACCP model"
+    },
+    "sources": [
+      "https://kiremko.com/product-lines/french-fries/"
+    ],
+    "id": "kiremko_continuous_fryer_study",
+    "format_glb": "res://assets/industry_catalog/kiremko_continuous_fryer_study.glb",
+    "source_step": "cad_source/kiremko_continuous_fryer_study.step",
+    "status": "original reference-informed visual approximation, NOT OEM CAD, NOT validated equipment",
+    "parts": 80,
+    "sha256": "773937988364c7661797e5bd222c642308e6ed57c2d888564eb0605c24a86497",
+    "commercial_policy": "Original generated geometry only; no downloaded vendor CAD, photos or logos distributed",
+    "articulation": "Static CAD mesh. Original named parts do not constitute a validated URDF or OEM joint chain."
+  },
+  "tomra_optical_sorter_study": {
+    "reference": "TOMRA 3A family",
+    "category": "Optical sorter",
+    "confirmed": {
+      "manufacturer_claim_max_tonnes_per_h": 100
+    },
+    "estimated": {
+      "all_dimensions": "Illustrative independently modeled geometry",
+      "sensor_pose": "Simulated visual locations"
+    },
+    "sources": [
+      "https://www.tomra.com/food/machines/tomra-3a"
+    ],
+    "id": "tomra_optical_sorter_study",
+    "format_glb": "res://assets/industry_catalog/tomra_optical_sorter_study.glb",
+    "source_step": "cad_source/tomra_optical_sorter_study.step",
+    "status": "original reference-informed visual approximation, NOT OEM CAD, NOT validated equipment",
+    "parts": 22,
+    "sha256": "d0782b6db9a76d8406bab1cadf6db3abed5bf590d79873572688d58de41f7bbd",
+    "commercial_policy": "Original generated geometry only; no downloaded vendor CAD, photos or logos distributed",
+    "articulation": "Static CAD mesh. Original named parts do not constitute a validated URDF or OEM joint chain."
+  }
+}

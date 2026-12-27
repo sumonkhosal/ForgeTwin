@@ -1,0 +1,473 @@
+{
+  "schema_version": "forgetwin-cam-1",
+  "origin": "SYNTHETIC",
+  "validated_for_machine": false,
+  "machine": {
+    "name": "VF-2-class REFERENCE (not an OEM control profile)",
+    "x_travel_mm": 762.0,
+    "y_travel_mm": 406.0,
+    "z_travel_mm": 508.0,
+    "spindle_max_rpm": 8100.0,
+    "units": "mm",
+    "controller": "RS274 educational subset",
+    "verified_controller": false
+  },
+  "tools": [
+    {
+      "id": 1,
+      "name": "Flat end mill \u00d86",
+      "kind": "endmill",
+      "diameter_mm": 6.0,
+      "max_rpm": 8000,
+      "example_feed_mm_min": 540.0
+    },
+    {
+      "id": 2,
+      "name": "Flat end mill \u00d810",
+      "kind": "endmill",
+      "diameter_mm": 10.0,
+      "max_rpm": 8000,
+      "example_feed_mm_min": 750.0
+    },
+    {
+      "id": 3,
+      "name": "Ball nose \u00d88",
+      "kind": "ball",
+      "diameter_mm": 8.0,
+      "max_rpm": 7500,
+      "example_feed_mm_min": 480.0
+    },
+    {
+      "id": 4,
+      "name": "Twist drill \u00d85",
+      "kind": "drill",
+      "diameter_mm": 5.0,
+      "max_rpm": 4000,
+      "example_feed_mm_min": 180.0
+    },
+    {
+      "id": 5,
+      "name": "Twist drill \u00d88",
+      "kind": "drill",
+      "diameter_mm": 8.0,
+      "max_rpm": 3000,
+      "example_feed_mm_min": 140.0
+    },
+    {
+      "id": 6,
+      "name": "Chamfer mill \u00d812",
+      "kind": "chamfer",
+      "diameter_mm": 12.0,
+      "max_rpm": 5500,
+      "example_feed_mm_min": 320.0
+    }
+  ],
+  "stock_mm": [
+    180.0,
+    120.0,
+    20.0
+  ],
+  "safe_z_mm": 12.0,
+  "operations": [
+    {
+      "operation": 1,
+      "kind": "drill",
+      "tool_id": 4,
+      "estimated_motion_s": 32.133
+    },
+    {
+      "operation": 2,
+      "kind": "contour",
+      "tool_id": 2,
+      "estimated_motion_s": 61.119
+    }
+  ],
+  "gcode": "(FORGETWIN 0.13 SIMULATION ONLY - NOT MACHINE VERIFIED)\n(No controller, clamps, fixturing, stock removal or tool offsets validated)\nG21 G17 G90 G94 G54\nG0 Z12.000\nM5\nT4 M6\nS4000 M3\n(OP 1: DRILL - simulation geometry only)\nG0 X25.000 Y22.000\nG1 Z-9.000 F180.000\nG0 Z12.000\nG0 X28.000 Y86.000\nG1 Z-9.000 F180.000\nG0 Z12.000\nG0 X130.000 Y80.000\nG1 Z-9.000 F180.000\nG0 Z12.000\nG0 X140.000 Y20.000\nG1 Z-9.000 F180.000\nG0 Z12.000\nM5\nT2 M6\nS5000 M3\n(OP 2: CONTOUR - simulation geometry only)\nG0 X35.000 Y25.000\nG1 Z-2.500 F750.000\nG1 X141.000 F750.000\nG1 Y97.000 F750.000\nG1 X35.000 F750.000\nG1 Y25.000 F750.000\nG0 Z12.000\nG1 Z-5.000 F750.000\nG1 X141.000 F750.000\nG1 Y97.000 F750.000\nG1 X35.000 F750.000\nG1 Y25.000 F750.000\nG0 Z12.000\nM5\nM30\n",
+  "toolpath": [
+    {
+      "from_mm": [
+        0.0,
+        0.0,
+        12.0
+      ],
+      "to_mm": [
+        25.0,
+        22.0,
+        12.0
+      ],
+      "mode": "G0",
+      "tool": 4,
+      "feed_mm_min": 5000.0
+    },
+    {
+      "from_mm": [
+        25.0,
+        22.0,
+        12.0
+      ],
+      "to_mm": [
+        25.0,
+        22.0,
+        -9.0
+      ],
+      "mode": "G1",
+      "tool": 4,
+      "feed_mm_min": 180.0
+    },
+    {
+      "from_mm": [
+        25.0,
+        22.0,
+        -9.0
+      ],
+      "to_mm": [
+        25.0,
+        22.0,
+        12.0
+      ],
+      "mode": "G0",
+      "tool": 4,
+      "feed_mm_min": 5000.0
+    },
+    {
+      "from_mm": [
+        25.0,
+        22.0,
+        12.0
+      ],
+      "to_mm": [
+        28.0,
+        86.0,
+        12.0
+      ],
+      "mode": "G0",
+      "tool": 4,
+      "feed_mm_min": 5000.0
+    },
+    {
+      "from_mm": [
+        28.0,
+        86.0,
+        12.0
+      ],
+      "to_mm": [
+        28.0,
+        86.0,
+        -9.0
+      ],
+      "mode": "G1",
+      "tool": 4,
+      "feed_mm_min": 180.0
+    },
+    {
+      "from_mm": [
+        28.0,
+        86.0,
+        -9.0
+      ],
+      "to_mm": [
+        28.0,
+        86.0,
+        12.0
+      ],
+      "mode": "G0",
+      "tool": 4,
+      "feed_mm_min": 5000.0
+    },
+    {
+      "from_mm": [
+        28.0,
+        86.0,
+        12.0
+      ],
+      "to_mm": [
+        130.0,
+        80.0,
+        12.0
+      ],
+      "mode": "G0",
+      "tool": 4,
+      "feed_mm_min": 5000.0
+    },
+    {
+      "from_mm": [
+        130.0,
+        80.0,
+        12.0
+      ],
+      "to_mm": [
+        130.0,
+        80.0,
+        -9.0
+      ],
+      "mode": "G1",
+      "tool": 4,
+      "feed_mm_min": 180.0
+    },
+    {
+      "from_mm": [
+        130.0,
+        80.0,
+        -9.0
+      ],
+      "to_mm": [
+        130.0,
+        80.0,
+        12.0
+      ],
+      "mode": "G0",
+      "tool": 4,
+      "feed_mm_min": 5000.0
+    },
+    {
+      "from_mm": [
+        130.0,
+        80.0,
+        12.0
+      ],
+      "to_mm": [
+        140.0,
+        20.0,
+        12.0
+      ],
+      "mode": "G0",
+      "tool": 4,
+      "feed_mm_min": 5000.0
+    },
+    {
+      "from_mm": [
+        140.0,
+        20.0,
+        12.0
+      ],
+      "to_mm": [
+        140.0,
+        20.0,
+        -9.0
+      ],
+      "mode": "G1",
+      "tool": 4,
+      "feed_mm_min": 180.0
+    },
+    {
+      "from_mm": [
+        140.0,
+        20.0,
+        -9.0
+      ],
+      "to_mm": [
+        140.0,
+        20.0,
+        12.0
+      ],
+      "mode": "G0",
+      "tool": 4,
+      "feed_mm_min": 5000.0
+    },
+    {
+      "from_mm": [
+        140.0,
+        20.0,
+        12.0
+      ],
+      "to_mm": [
+        35.0,
+        25.0,
+        12.0
+      ],
+      "mode": "G0",
+      "tool": 2,
+      "feed_mm_min": 5000.0
+    },
+    {
+      "from_mm": [
+        35.0,
+        25.0,
+        12.0
+      ],
+      "to_mm": [
+        35.0,
+        25.0,
+        -2.5
+      ],
+      "mode": "G1",
+      "tool": 2,
+      "feed_mm_min": 750.0
+    },
+    {
+      "from_mm": [
+        35.0,
+        25.0,
+        -2.5
+      ],
+      "to_mm": [
+        141.0,
+        25.0,
+        -2.5
+      ],
+      "mode": "G1",
+      "tool": 2,
+      "feed_mm_min": 750.0
+    },
+    {
+      "from_mm": [
+        141.0,
+        25.0,
+        -2.5
+      ],
+      "to_mm": [
+        141.0,
+        97.0,
+        -2.5
+      ],
+      "mode": "G1",
+      "tool": 2,
+      "feed_mm_min": 750.0
+    },
+    {
+      "from_mm": [
+        141.0,
+        97.0,
+        -2.5
+      ],
+      "to_mm": [
+        35.0,
+        97.0,
+        -2.5
+      ],
+      "mode": "G1",
+      "tool": 2,
+      "feed_mm_min": 750.0
+    },
+    {
+      "from_mm": [
+        35.0,
+        97.0,
+        -2.5
+      ],
+      "to_mm": [
+        35.0,
+        25.0,
+        -2.5
+      ],
+      "mode": "G1",
+      "tool": 2,
+      "feed_mm_min": 750.0
+    },
+    {
+      "from_mm": [
+        35.0,
+        25.0,
+        -2.5
+      ],
+      "to_mm": [
+        35.0,
+        25.0,
+        12.0
+      ],
+      "mode": "G0",
+      "tool": 2,
+      "feed_mm_min": 5000.0
+    },
+    {
+      "from_mm": [
+        35.0,
+        25.0,
+        12.0
+      ],
+      "to_mm": [
+        35.0,
+        25.0,
+        -5.0
+      ],
+      "mode": "G1",
+      "tool": 2,
+      "feed_mm_min": 750.0
+    },
+    {
+      "from_mm": [
+        35.0,
+        25.0,
+        -5.0
+      ],
+      "to_mm": [
+        141.0,
+        25.0,
+        -5.0
+      ],
+      "mode": "G1",
+      "tool": 2,
+      "feed_mm_min": 750.0
+    },
+    {
+      "from_mm": [
+        141.0,
+        25.0,
+        -5.0
+      ],
+      "to_mm": [
+        141.0,
+        97.0,
+        -5.0
+      ],
+      "mode": "G1",
+      "tool": 2,
+      "feed_mm_min": 750.0
+    },
+    {
+      "from_mm": [
+        141.0,
+        97.0,
+        -5.0
+      ],
+      "to_mm": [
+        35.0,
+        97.0,
+        -5.0
+      ],
+      "mode": "G1",
+      "tool": 2,
+      "feed_mm_min": 750.0
+    },
+    {
+      "from_mm": [
+        35.0,
+        97.0,
+        -5.0
+      ],
+      "to_mm": [
+        35.0,
+        25.0,
+        -5.0
+      ],
+      "mode": "G1",
+      "tool": 2,
+      "feed_mm_min": 750.0
+    },
+    {
+      "from_mm": [
+        35.0,
+        25.0,
+        -5.0
+      ],
+      "to_mm": [
+        35.0,
+        25.0,
+        12.0
+      ],
+      "mode": "G0",
+      "tool": 2,
+      "feed_mm_min": 5000.0
+    }
+  ],
+  "tool_changes": 1,
+  "motion_distance_mm": 1308.49,
+  "estimated_cycle_s": 111.25,
+  "estimated_motion_s": 93.25,
+  "illustrative_drill_order_saving_s": 1.501,
+  "warnings": [
+    "SIMULATION ONLY \u2014 generated G-code has NOT been run through a controller-specific interpreter or verified on equipment.",
+    "No clamp/fixture, cutter engagement, stock removal, chip evacuation, spindle acceleration or machine-specific collision validation.",
+    "Feeds/speeds are adjustable illustrative assumptions, not validated material/tool recommendations."
+  ]
+}

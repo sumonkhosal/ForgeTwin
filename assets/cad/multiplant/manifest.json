@@ -1,0 +1,421 @@
+{
+  "schema": "ft-classic-assets-1",
+  "units": "m; Y-up",
+  "assets": {
+    "classic_complete": {
+      "bounds_m": [
+        [
+          -2.055,
+          0.015,
+          -0.8425
+        ],
+        [
+          2.055,
+          1.65,
+          0.8425
+        ]
+      ],
+      "source": "ForgeTwin original procedural scene geometry",
+      "note": "Reference rounded classic two-door vehicle; approximately 4.1 m long, not VW CAD or mechanically valid.",
+      "file": "classic_complete.glb",
+      "faces": 3092
+    },
+    "classic_body": {
+      "bounds_m": [
+        [
+          -2.055,
+          0.09,
+          -0.815
+        ],
+        [
+          2.055,
+          1.65,
+          0.815
+        ]
+      ],
+      "source": "ForgeTwin original procedural scene geometry",
+      "note": "Bare-body visual proxy, solid outer skin; not a hollow stamping or weldable shell.",
+      "file": "classic_body.glb",
+      "faces": 2332
+    },
+    "classic_painted": {
+      "bounds_m": [
+        [
+          -2.055,
+          0.09,
+          -0.815
+        ],
+        [
+          2.055,
+          1.65,
+          0.815
+        ]
+      ],
+      "source": "ForgeTwin original procedural scene geometry",
+      "note": "Painted trim body visual proxy, no rolling chassis.",
+      "file": "classic_painted.glb",
+      "faces": 2332
+    },
+    "rolling_chassis": {
+      "bounds_m": [
+        [
+          -1.785,
+          0.015,
+          -0.8425
+        ],
+        [
+          1.7,
+          0.94,
+          0.8425
+        ]
+      ],
+      "source": "ForgeTwin original procedural scene geometry",
+      "note": "Nominal rolling platform; rear-engine layout, no design tolerances.",
+      "file": "rolling_chassis.glb",
+      "faces": 784
+    },
+    "floorpan": {
+      "bounds_m": [
+        [
+          -1.7,
+          0.275,
+          -0.735
+        ],
+        [
+          1.7,
+          0.59,
+          0.735
+        ]
+      ],
+      "source": "ForgeTwin original procedural scene geometry",
+      "note": "Backbone platform and floorpan proxy.",
+      "file": "floorpan.glb",
+      "faces": 120
+    },
+    "boxer_engine": {
+      "bounds_m": [
+        [
+          -0.315,
+          0.075,
+          -0.425
+        ],
+        [
+          0.2975,
+          0.73,
+          0.425
+        ]
+      ],
+      "source": "ForgeTwin original procedural scene geometry",
+      "note": "Air-cooled flat-four visual reference with fin stacks. Not an engine model for fabrication.",
+      "file": "boxer_engine.glb",
+      "faces": 500
+    },
+    "transaxle": {
+      "bounds_m": [
+        [
+          -0.54,
+          0.04,
+          -0.405
+        ],
+        [
+          0.455,
+          0.54,
+          0.405
+        ]
+      ],
+      "source": "ForgeTwin original procedural scene geometry",
+      "note": "Transaxle housing and flange proxy.",
+      "file": "transaxle.glb",
+      "faces": 592
+    },
+    "axle_set": {
+      "bounds_m": [
+        [
+          -0.135,
+          0.0,
+          -0.735
+        ],
+        [
+          0.3,
+          0.4,
+          0.735
+        ]
+      ],
+      "source": "ForgeTwin original procedural scene geometry",
+      "note": "Front beam assembly proxy; no specification of rear suspension.",
+      "file": "axle_set.glb",
+      "faces": 216
+    },
+    "panel_kit": {
+      "bounds_m": [
+        [
+          -0.75,
+          0.005,
+          -0.525
+        ],
+        [
+          0.75,
+          0.69,
+          0.525
+        ]
+      ],
+      "source": "ForgeTwin original procedural scene geometry",
+      "note": "Pallet with stacked curved panel proxies.",
+      "file": "panel_kit.glb",
+      "faces": 492
+    },
+    "material_kit": {
+      "bounds_m": [
+        [
+          -0.575,
+          0.005,
+          -0.425
+        ],
+        [
+          0.575,
+          0.715,
+          0.425
+        ]
+      ],
+      "source": "ForgeTwin original procedural scene geometry",
+      "note": "Returnable component tote on pallet.",
+      "file": "material_kit.glb",
+      "faces": 48
+    },
+    "cnc": {
+      "bounds_m": [
+        [
+          -1.3,
+          0.0,
+          -1.2
+        ],
+        [
+          1.3,
+          3.115,
+          1.22
+        ]
+      ],
+      "source": "ForgeTwin original procedural scene geometry",
+      "note": "Illustrative vertical CNC enclosure, control and stack light.",
+      "file": "cnc.glb",
+      "faces": 132
+    },
+    "lathe": {
+      "bounds_m": [
+        [
+          -1.45,
+          0.0,
+          -0.85
+        ],
+        [
+          1.45,
+          2.115,
+          0.93
+        ]
+      ],
+      "source": "ForgeTwin original procedural scene geometry",
+      "note": "Illustrative enclosed gear/shaft machining resource.",
+      "file": "lathe.glb",
+      "faces": 60
+    },
+    "weld": {
+      "bounds_m": [
+        [
+          -1.625,
+          0.005,
+          -1.3
+        ],
+        [
+          1.625,
+          1.2,
+          1.3
+        ]
+      ],
+      "source": "ForgeTwin original procedural scene geometry",
+      "note": "Weld fixture table with locating uprights; no process-force model.",
+      "file": "weld.glb",
+      "faces": 144
+    },
+    "press": {
+      "bounds_m": [
+        [
+          -1.725,
+          0.0,
+          -1.375
+        ],
+        [
+          1.76,
+          4.16,
+          1.375
+        ]
+      ],
+      "source": "ForgeTwin original procedural scene geometry",
+      "note": "Four-column forming press proxy, fixed geometry.",
+      "file": "press.glb",
+      "faces": 108
+    },
+    "bench": {
+      "bounds_m": [
+        [
+          -1.15,
+          0.03,
+          -0.65
+        ],
+        [
+          1.15,
+          1.695,
+          0.65
+        ]
+      ],
+      "source": "ForgeTwin original procedural scene geometry",
+      "note": "Manual assembly bench, bins and back panel.",
+      "file": "bench.glb",
+      "faces": 96
+    },
+    "test": {
+      "bounds_m": [
+        [
+          -1.9,
+          0.03,
+          -1.67
+        ],
+        [
+          1.9,
+          2.3,
+          1.1
+        ]
+      ],
+      "source": "ForgeTwin original procedural scene geometry",
+      "note": "General test stand, illustrative rollers and cabinet.",
+      "file": "test.glb",
+      "faces": 240
+    },
+    "tank": {
+      "bounds_m": [
+        [
+          -1.5,
+          0.015,
+          -1.125
+        ],
+        [
+          1.5,
+          1.62,
+          1.125
+        ]
+      ],
+      "source": "ForgeTwin original procedural scene geometry",
+      "note": "Pretreatment tank visual; no chemical calculations.",
+      "file": "tank.glb",
+      "faces": 48
+    },
+    "paint_booth": {
+      "bounds_m": [
+        [
+          -2.35,
+          0.03,
+          -1.775
+        ],
+        [
+          2.35,
+          3.935,
+          1.75
+        ]
+      ],
+      "source": "ForgeTwin original procedural scene geometry",
+      "note": "Cutaway paint booth with service enclosure.",
+      "file": "paint_booth.glb",
+      "faces": 96
+    },
+    "oven": {
+      "bounds_m": [
+        [
+          -2.1,
+          0.03,
+          -1.75
+        ],
+        [
+          2.1,
+          4.05,
+          1.75
+        ]
+      ],
+      "source": "ForgeTwin original procedural scene geometry",
+      "note": "One thermal residence slot represented as cutaway tunnel; no heat-transfer CFD.",
+      "file": "oven.glb",
+      "faces": 72
+    },
+    "lift": {
+      "bounds_m": [
+        [
+          -2.35,
+          0.025,
+          -1.4
+        ],
+        [
+          2.35,
+          3.39,
+          1.4
+        ]
+      ],
+      "source": "ForgeTwin original procedural scene geometry",
+      "note": "Overhead body marriage frame and chassis platform.",
+      "file": "lift.glb",
+      "faces": 84
+    },
+    "rack": {
+      "bounds_m": [
+        [
+          -1.15,
+          0.02,
+          -0.53
+        ],
+        [
+          1.15,
+          2.72,
+          0.53
+        ]
+      ],
+      "source": "ForgeTwin original procedural scene geometry",
+      "note": "Three-tier component storage rack, visual unit only.",
+      "file": "rack.glb",
+      "faces": 84
+    },
+    "truck": {
+      "bounds_m": [
+        [
+          -2.74,
+          0.01,
+          -1.085
+        ],
+        [
+          2.7,
+          2.525,
+          1.085
+        ]
+      ],
+      "source": "ForgeTwin original procedural scene geometry",
+      "note": "Generic truck / internal display of loaded dispatch, not transport loading CAD.",
+      "file": "truck.glb",
+      "faces": 720
+    },
+    "carrier": {
+      "bounds_m": [
+        [
+          -1.95,
+          0.02,
+          -0.85
+        ],
+        [
+          1.95,
+          0.45,
+          0.85
+        ]
+      ],
+      "source": "ForgeTwin original procedural scene geometry",
+      "note": "Floor transfer carrier platform; motion visualization only.",
+      "file": "carrier.glb",
+      "faces": 228
+    }
+  },
+  "license": "Original ForgeTwin procedural assets, distributed under project MIT license. No OEM design or dimensional claims."
+}

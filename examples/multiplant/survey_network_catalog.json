@@ -1,0 +1,614 @@
+{
+  "schema": "forgetwin-civil-inspection-network-1",
+  "name": "FT Survey | Civilian inspection product network",
+  "source_basis": {
+    "manual": "Industrial UAV Manufacturing & End-to-End Supply Chain Manual",
+    "pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "scope": "High-level feeder lines, aggregate supplier lead-time bands, integration and acceptance flow. Fictional capacities, unit costs, logistics routes, service durations and quality probabilities."
+  },
+  "plants": [
+    {
+      "id": "airframe",
+      "location": "Site A",
+      "name": "Airframe supply",
+      "workers_per_shift": 8
+    },
+    {
+      "id": "electronics",
+      "location": "Site B",
+      "name": "Electronics supply",
+      "workers_per_shift": 8
+    },
+    {
+      "id": "modules",
+      "location": "Site C",
+      "name": "Module supply",
+      "workers_per_shift": 8
+    },
+    {
+      "id": "optics",
+      "location": "Site D",
+      "name": "Imaging supply",
+      "workers_per_shift": 6
+    },
+    {
+      "id": "assembly",
+      "location": "OEM campus",
+      "name": "Final integration",
+      "workers_per_shift": 12
+    },
+    {
+      "id": "quality",
+      "location": "OEM campus",
+      "name": "Quality & dispatch",
+      "workers_per_shift": 8
+    },
+    {
+      "id": "dealer_eu",
+      "location": "Regional hub",
+      "name": "Regional distribution",
+      "workers_per_shift": 4
+    },
+    {
+      "id": "dealer_ex",
+      "location": "Export hub",
+      "name": "Export distribution",
+      "workers_per_shift": 4
+    }
+  ],
+  "stages": [
+    {
+      "id": "F10",
+      "plant": "airframe",
+      "name": "Incoming material review",
+      "kind": "bench",
+      "inputs": [
+        "airframe_kits"
+      ],
+      "output": "frame_reviewed",
+      "minutes": 35,
+      "machines": 2,
+      "workers": 1,
+      "kw": 3
+    },
+    {
+      "id": "F20",
+      "plant": "airframe",
+      "name": "Airframe service dwell",
+      "kind": "oven",
+      "inputs": [
+        "frame_reviewed"
+      ],
+      "output": "frame_dwell",
+      "minutes": 180,
+      "machines": 4,
+      "workers": 0,
+      "kw": 12
+    },
+    {
+      "id": "E30",
+      "plant": "airframe",
+      "name": "Airframe acceptance",
+      "kind": "test",
+      "inputs": [
+        "frame_dwell"
+      ],
+      "output": "frames",
+      "minutes": 25,
+      "machines": 2,
+      "workers": 1,
+      "kw": 4
+    },
+    {
+      "id": "E10",
+      "plant": "electronics",
+      "name": "Electronics receiving",
+      "kind": "bench",
+      "inputs": [
+        "electronics_kits"
+      ],
+      "output": "electronics_received",
+      "minutes": 35,
+      "machines": 2,
+      "workers": 1,
+      "kw": 3
+    },
+    {
+      "id": "E20",
+      "plant": "electronics",
+      "name": "Electronics QA",
+      "kind": "test",
+      "inputs": [
+        "electronics_received"
+      ],
+      "output": "electronics_ready",
+      "minutes": 25,
+      "machines": 2,
+      "workers": 1,
+      "kw": 4
+    },
+    {
+      "id": "M10",
+      "plant": "modules",
+      "name": "Subsystem receiving",
+      "kind": "bench",
+      "inputs": [
+        "module_kits"
+      ],
+      "output": "modules_received",
+      "minutes": 30,
+      "machines": 2,
+      "workers": 1,
+      "kw": 3
+    },
+    {
+      "id": "M20",
+      "plant": "modules",
+      "name": "Subsystem acceptance",
+      "kind": "test",
+      "inputs": [
+        "modules_received"
+      ],
+      "output": "modules_ready",
+      "minutes": 30,
+      "machines": 2,
+      "workers": 1,
+      "kw": 4
+    },
+    {
+      "id": "O10",
+      "plant": "optics",
+      "name": "Imaging module receiving",
+      "kind": "bench",
+      "inputs": [
+        "imaging_kits"
+      ],
+      "output": "imaging_received",
+      "minutes": 30,
+      "machines": 2,
+      "workers": 1,
+      "kw": 3
+    },
+    {
+      "id": "O20",
+      "plant": "optics",
+      "name": "Cleanroom QA hold",
+      "kind": "test",
+      "inputs": [
+        "imaging_received"
+      ],
+      "output": "imaging_ready",
+      "minutes": 40,
+      "machines": 2,
+      "workers": 1,
+      "kw": 4
+    },
+    {
+      "id": "C40",
+      "plant": "assembly",
+      "name": "Integration release",
+      "kind": "bench",
+      "inputs": [
+        "frame_at_oem",
+        "electronics_at_oem",
+        "modules_at_oem",
+        "imaging_at_oem",
+        "power_kits",
+        "packaging_kits"
+      ],
+      "output": "integrated",
+      "minutes": 90,
+      "machines": 3,
+      "workers": 2,
+      "kw": 5
+    },
+    {
+      "id": "C50",
+      "plant": "assembly",
+      "name": "Environmental dwell",
+      "kind": "oven",
+      "inputs": [
+        "integrated"
+      ],
+      "output": "environment_reviewed",
+      "minutes": 270,
+      "machines": 5,
+      "workers": 0,
+      "kw": 9
+    },
+    {
+      "id": "Q10",
+      "plant": "quality",
+      "name": "Final acceptance review",
+      "kind": "test",
+      "inputs": [
+        "at_quality"
+      ],
+      "output": "finished",
+      "minutes": 45,
+      "machines": 3,
+      "workers": 1,
+      "kw": 5
+    },
+    {
+      "id": "Q20",
+      "plant": "quality",
+      "name": "Quality disposition / rework",
+      "kind": "bench",
+      "inputs": [
+        "rework"
+      ],
+      "output": "repaired",
+      "minutes": 60,
+      "machines": 2,
+      "workers": 1,
+      "kw": 4
+    },
+    {
+      "id": "Q30",
+      "plant": "quality",
+      "name": "Independent retest",
+      "kind": "test",
+      "inputs": [
+        "repaired"
+      ],
+      "output": "finished",
+      "minutes": 30,
+      "machines": 1,
+      "workers": 1,
+      "kw": 4
+    },
+    {
+      "id": "D10",
+      "plant": "dealer_eu",
+      "name": "Receiving & release",
+      "kind": "bench",
+      "inputs": [
+        "eu_inbound"
+      ],
+      "output": "delivered_eu",
+      "minutes": 30,
+      "machines": 2,
+      "workers": 1,
+      "kw": 2
+    },
+    {
+      "id": "D20",
+      "plant": "dealer_ex",
+      "name": "Receiving & release",
+      "kind": "bench",
+      "inputs": [
+        "ex_inbound"
+      ],
+      "output": "delivered_ex",
+      "minutes": 30,
+      "machines": 2,
+      "workers": 1,
+      "kw": 2
+    }
+  ],
+  "routes": [
+    {
+      "id": "EG",
+      "source": "frames",
+      "destination": "frame_at_oem",
+      "from_plant": "airframe",
+      "to_plant": "assembly",
+      "mode": "truck",
+      "lead_min": 360,
+      "interval_min": 720,
+      "capacity": 24,
+      "fleet": 2,
+      "cost_eur": 120
+    },
+    {
+      "id": "EE",
+      "source": "electronics_ready",
+      "destination": "electronics_at_oem",
+      "from_plant": "electronics",
+      "to_plant": "assembly",
+      "mode": "truck",
+      "lead_min": 480,
+      "interval_min": 720,
+      "capacity": 24,
+      "fleet": 2,
+      "cost_eur": 150
+    },
+    {
+      "id": "MM",
+      "source": "modules_ready",
+      "destination": "modules_at_oem",
+      "from_plant": "modules",
+      "to_plant": "assembly",
+      "mode": "truck",
+      "lead_min": 360,
+      "interval_min": 720,
+      "capacity": 24,
+      "fleet": 2,
+      "cost_eur": 120
+    },
+    {
+      "id": "OO",
+      "source": "imaging_ready",
+      "destination": "imaging_at_oem",
+      "from_plant": "optics",
+      "to_plant": "assembly",
+      "mode": "truck",
+      "lead_min": 480,
+      "interval_min": 720,
+      "capacity": 24,
+      "fleet": 2,
+      "cost_eur": 150
+    },
+    {
+      "id": "AQ",
+      "source": "environment_reviewed",
+      "destination": "at_quality",
+      "from_plant": "assembly",
+      "to_plant": "quality",
+      "mode": "trolley",
+      "lead_min": 20,
+      "interval_min": 60,
+      "capacity": 6,
+      "fleet": 2,
+      "cost_eur": 8
+    },
+    {
+      "id": "EU",
+      "source": "finished",
+      "destination": "eu_inbound",
+      "from_plant": "quality",
+      "to_plant": "dealer_eu",
+      "mode": "truck",
+      "lead_min": 4320,
+      "interval_min": 1440,
+      "capacity": 24,
+      "fleet": 8,
+      "cost_eur": 300
+    },
+    {
+      "id": "PE",
+      "source": "finished",
+      "destination": "ex_inbound",
+      "from_plant": "quality",
+      "to_plant": "dealer_ex",
+      "mode": "air cargo (abstract)",
+      "lead_min": 7200,
+      "interval_min": 1440,
+      "capacity": 24,
+      "fleet": 12,
+      "cost_eur": 700
+    }
+  ],
+  "buffers": {
+    "airframe_kits": {
+      "plant": "airframe",
+      "capacity": 220,
+      "unit": "abstract kit"
+    },
+    "electronics_kits": {
+      "plant": "electronics",
+      "capacity": 220,
+      "unit": "abstract kit"
+    },
+    "module_kits": {
+      "plant": "modules",
+      "capacity": 220,
+      "unit": "abstract kit"
+    },
+    "imaging_kits": {
+      "plant": "optics",
+      "capacity": 220,
+      "unit": "abstract kit"
+    },
+    "power_kits": {
+      "plant": "assembly",
+      "capacity": 220,
+      "unit": "abstract kit"
+    },
+    "packaging_kits": {
+      "plant": "assembly",
+      "capacity": 220,
+      "unit": "abstract kit"
+    },
+    "frame_reviewed": {
+      "plant": "airframe",
+      "capacity": 60,
+      "unit": "abstract kit"
+    },
+    "frame_dwell": {
+      "plant": "airframe",
+      "capacity": 60,
+      "unit": "abstract kit"
+    },
+    "frames": {
+      "plant": "airframe",
+      "capacity": 60,
+      "unit": "abstract kit"
+    },
+    "electronics_received": {
+      "plant": "electronics",
+      "capacity": 60,
+      "unit": "abstract kit"
+    },
+    "electronics_ready": {
+      "plant": "electronics",
+      "capacity": 60,
+      "unit": "abstract kit"
+    },
+    "modules_received": {
+      "plant": "modules",
+      "capacity": 60,
+      "unit": "abstract kit"
+    },
+    "modules_ready": {
+      "plant": "modules",
+      "capacity": 60,
+      "unit": "abstract kit"
+    },
+    "imaging_received": {
+      "plant": "optics",
+      "capacity": 60,
+      "unit": "abstract kit"
+    },
+    "imaging_ready": {
+      "plant": "optics",
+      "capacity": 60,
+      "unit": "abstract kit"
+    },
+    "integrated": {
+      "plant": "assembly",
+      "capacity": 60,
+      "unit": "abstract kit"
+    },
+    "environment_reviewed": {
+      "plant": "assembly",
+      "capacity": 60,
+      "unit": "abstract kit"
+    },
+    "finished": {
+      "plant": "quality",
+      "capacity": 60,
+      "unit": "unit"
+    },
+    "repaired": {
+      "plant": "quality",
+      "capacity": 60,
+      "unit": "abstract kit"
+    },
+    "delivered_eu": {
+      "plant": "dealer_eu",
+      "capacity": 60,
+      "unit": "unit"
+    },
+    "delivered_ex": {
+      "plant": "dealer_ex",
+      "capacity": 60,
+      "unit": "unit"
+    },
+    "frame_at_oem": {
+      "plant": "assembly",
+      "capacity": 60,
+      "unit": "abstract kit"
+    },
+    "electronics_at_oem": {
+      "plant": "assembly",
+      "capacity": 60,
+      "unit": "abstract kit"
+    },
+    "modules_at_oem": {
+      "plant": "assembly",
+      "capacity": 60,
+      "unit": "abstract kit"
+    },
+    "imaging_at_oem": {
+      "plant": "assembly",
+      "capacity": 60,
+      "unit": "abstract kit"
+    },
+    "at_quality": {
+      "plant": "quality",
+      "capacity": 60,
+      "unit": "abstract kit"
+    },
+    "eu_inbound": {
+      "plant": "dealer_eu",
+      "capacity": 60,
+      "unit": "unit"
+    },
+    "ex_inbound": {
+      "plant": "dealer_ex",
+      "capacity": 60,
+      "unit": "unit"
+    },
+    "rework": {
+      "plant": "quality",
+      "capacity": 60,
+      "unit": "abstract kit"
+    }
+  },
+  "suppliers": [
+    {
+      "buffer": "airframe_kits",
+      "supplier": "Composite goods supplier",
+      "plant": "airframe",
+      "lead_h": 336,
+      "cost_eur": 260
+    },
+    {
+      "buffer": "electronics_kits",
+      "supplier": "Electronics supplier",
+      "plant": "electronics",
+      "lead_h": 672,
+      "cost_eur": 420
+    },
+    {
+      "buffer": "module_kits",
+      "supplier": "Qualified subsystem supplier",
+      "plant": "modules",
+      "lead_h": 336,
+      "cost_eur": 360
+    },
+    {
+      "buffer": "imaging_kits",
+      "supplier": "Commercial imaging supplier",
+      "plant": "optics",
+      "lead_h": 672,
+      "cost_eur": 250
+    },
+    {
+      "buffer": "power_kits",
+      "supplier": "Qualified power module supplier",
+      "plant": "assembly",
+      "lead_h": 336,
+      "cost_eur": 180
+    },
+    {
+      "buffer": "packaging_kits",
+      "supplier": "Packaging supplier",
+      "plant": "assembly",
+      "lead_h": 168,
+      "cost_eur": 35
+    }
+  ],
+  "config": {
+    "schema": "forgetwin-civil-inspection-network-1",
+    "days": 56,
+    "demand_per_day": 6,
+    "export_pct": 25,
+    "seed": 42,
+    "shift_hours": 16,
+    "initial_kits": 180,
+    "reorder_point": 150,
+    "reorder_target": 210,
+    "buffer_multiplier": 1.0,
+    "labor_multiplier": 1.0,
+    "cycle_multiplier": {},
+    "route_multiplier": {},
+    "outages": [],
+    "quality_fail_pct": 4.0,
+    "retest_fail_pct": 10.0,
+    "airframe_reject_pct": 1.0,
+    "electricity_eur_kwh": 0.19,
+    "labor_eur_hour": 35.0,
+    "planning_mode": "demand",
+    "finished_target": 12
+  },
+  "units": {
+    "time": "minute",
+    "materials": "integer kits / assemblies",
+    "cost": "EUR",
+    "geometry": "m"
+  },
+  "limits": [
+    "Fictional civilian inspection product; aggregate subsystem kits, no aircraft design or certification data.",
+    "One kit per required input; not an exploded engineering BOM or mass balance.",
+    "Assumed resources, cycle times, quality probabilities and transport lead times. No physical control.",
+    "Demand mode authorises integration against released orders plus target stock; preceding processes are push-to-buffer. Reorder-point procurement, not full time-phased MRP."
+  ]
+}

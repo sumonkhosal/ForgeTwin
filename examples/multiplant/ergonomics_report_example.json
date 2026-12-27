@@ -1,0 +1,74 @@
+{
+  "report_schema": "forgetwin-ergonomic-screening-v1",
+  "source": "SIMULATED",
+  "assessments": [
+    {
+      "worker": {
+        "worker_id": "sample-standing-01",
+        "height_m": 1.74,
+        "posture": "standing",
+        "station_id": "workbench_manual"
+      },
+      "task": {
+        "task_id": "hand-assembly",
+        "surface_height_m": 1.05,
+        "horizontal_reach_m": 0.32,
+        "load_kg": 0.5,
+        "repetitions_per_minute": 4,
+        "shift_duration_h": 4
+      },
+      "computed": {
+        "elbow_height_estimate_m": 1.079,
+        "near_reach_model_m": 0.4,
+        "max_reach_model_m": 0.626,
+        "task_to_elbow_height_delta_m": -0.029
+      },
+      "classification": "no model flags",
+      "flags": [],
+      "source": "SYNTHETIC / ILLUSTRATIVE",
+      "validated": false,
+      "warning": "Planning aid only; not ISO 14738, REBA, RULA or manual handling certification."
+    },
+    {
+      "worker": {
+        "worker_id": "sample-seated-02",
+        "height_m": 1.63,
+        "posture": "seated",
+        "station_id": "inspection_bench"
+      },
+      "task": {
+        "task_id": "inspection",
+        "surface_height_m": 0.74,
+        "horizontal_reach_m": 0.51,
+        "load_kg": 0.5,
+        "repetitions_per_minute": 18,
+        "shift_duration_h": 5
+      },
+      "computed": {
+        "elbow_height_estimate_m": 0.727,
+        "near_reach_model_m": 0.375,
+        "max_reach_model_m": 0.587,
+        "task_to_elbow_height_delta_m": 0.013
+      },
+      "classification": "review recommended",
+      "flags": [
+        {
+          "code": "REACH_BEYOND_NEUTRAL",
+          "priority": "review",
+          "suggestion": "Locate frequently used items within neutral reach"
+        },
+        {
+          "code": "HIGH_REPETITION",
+          "priority": "review",
+          "suggestion": "Evaluate repetition, recovery and force with a qualified assessor"
+        }
+      ],
+      "source": "SYNTHETIC / ILLUSTRATIVE",
+      "validated": false,
+      "warning": "Planning aid only; not ISO 14738, REBA, RULA or manual handling certification."
+    }
+  ],
+  "flagged_workstations": 1,
+  "people_count": 2,
+  "disclaimer": "Not a validated ergonomic risk assessment; get qualified workplace evaluation before design approvals."
+}

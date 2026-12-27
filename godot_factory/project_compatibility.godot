@@ -1,0 +1,19 @@
+config_version=5
+
+[application]
+config/name="ForgeTwin Visual Studio 0.7 - Foodworks"
+run/main_scene="res://scenes/Main.tscn"
+config/description="Offline editable synthetic industrial factory demonstrator. Not validated factory physics or safety control."
+
+[display]
+window/size/viewport_width=1600
+window/size/viewport_height=950
+window/stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+
+[physics]
+3d/default_gravity=9.8

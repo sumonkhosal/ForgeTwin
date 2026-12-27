@@ -1,0 +1,6 @@
+'use strict';
+(()=>{const sections=[['/workbench','WORKBENCH'],['/','DASHBOARD'],['/world3d','3D FACTORY + MOTION'],['/robot-studio','ROBOT STUDIO'],['/robotpaths','ROBOT PATHS'],['/manufacturing','CNC / GANTRY'],['/production-studio','PRODUCTION STUDIO'],['/analytics-studio','ANALYTICS STUDIO'],['/fries','FOODWORKS'],['/automotive','AUTO FACTORY'],['/engineering','ENGINEERING']];
+document.body.classList.add('ft-legacy');const bar=document.createElement('div');bar.className='ft-unified-bar';bar.setAttribute('role','navigation');bar.setAttribute('aria-label','ForgeTwin unified workspace navigation');const brand=document.createElement('a');brand.className='ft-brand';brand.href='/workbench';brand.innerHTML='<b>FT</b> FORGETWIN 0.28';bar.append(brand);
+for(const [href,label] of sections){const a=document.createElement('a');a.href=href;a.textContent=label;if(location.pathname===href||(href==='/'&&location.pathname==='/index.html')){a.className='current';a.setAttribute('aria-current','page');}bar.append(a);}
+const status=document.createElement('span');status.className='ft-dummy';status.textContent='LOCAL · SIMULATED · NO PLC WRITES';bar.append(status);document.body.insertBefore(bar,document.body.firstChild);
+})();

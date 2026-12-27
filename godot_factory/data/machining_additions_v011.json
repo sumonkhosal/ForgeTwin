@@ -1,0 +1,49 @@
+{
+  "schema_version": "forgetwin-machining-additions-1",
+  "assets": [
+    {
+      "id": "press_brake_reference",
+      "name": "CNC hydraulic press brake / Biegemaschine",
+      "category": "Machining",
+      "footprint_m": [
+        4.0,
+        2.1
+      ],
+      "nominal_height_m": 2.55,
+      "model_path": "res://assets/models/press_brake_reference.glb",
+      "cad_path": "reference_cad/step/press_brake_reference.step",
+      "source": "original parameterized study informed by manufacturer dimensional/product specifications; not OEM CAD",
+      "accuracy": "REFERENCE-INFORMED: named mechanical details; proportions/geometry may differ from published OEM assemblies",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 197,
+      "glb_bytes": 5883864,
+      "step_bytes": 11782840,
+      "sha256": "80697aa64c3d12a83347122394bf63892c74eaaeaddd40698349f1ea917ce929"
+    },
+    {
+      "id": "column_drill_reference",
+      "name": "Industrial column drill / S\u00e4ulenbohrmaschine",
+      "category": "Machining",
+      "footprint_m": [
+        0.85,
+        1.1
+      ],
+      "nominal_height_m": 2.05,
+      "model_path": "res://assets/models/column_drill_reference.glb",
+      "cad_path": "reference_cad/step/column_drill_reference.step",
+      "source": "original parameterized study informed by manufacturer dimensional/product specifications; not OEM CAD",
+      "accuracy": "REFERENCE-INFORMED: named mechanical details; proportions/geometry may differ from published OEM assemblies",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 76,
+      "glb_bytes": 1835936,
+      "step_bytes": 2509214,
+      "sha256": "ccf65b0d94711fd2e4d3922e15a7577d476fed8ea73d2cf9d4c9fe8a38d66076"
+    }
+  ]
+}

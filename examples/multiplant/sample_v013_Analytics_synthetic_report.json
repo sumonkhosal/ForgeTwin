@@ -1,0 +1,430 @@
+{
+  "schema_version": "forgetwin-analytics-1",
+  "origin": "SIMULATED",
+  "row_count": 240,
+  "numeric_columns": [
+    "timestamp_s",
+    "belt_speed_mps",
+    "motor_current_a",
+    "temperature_c",
+    "cycle_time_s",
+    "throughput_parts_h",
+    "oee_pct"
+  ],
+  "workflow_nodes": [
+    {
+      "id": "source",
+      "name": "Synthetic telemetry / CSV",
+      "status": "complete"
+    },
+    {
+      "id": "clean",
+      "name": "Schema and finite-value validation",
+      "status": "complete"
+    },
+    {
+      "id": "features",
+      "name": "Numeric feature selection",
+      "status": "complete"
+    },
+    {
+      "id": "split",
+      "name": "Chronological 75/25 holdout",
+      "status": "complete"
+    },
+    {
+      "id": "ml",
+      "name": "Ridge regression (local)",
+      "status": "complete"
+    },
+    {
+      "id": "spc",
+      "name": "Statistical process control",
+      "status": "complete"
+    },
+    {
+      "id": "benchmark",
+      "name": "User-defined target comparison",
+      "status": "complete"
+    }
+  ],
+  "model": {
+    "type": "ridge_linear",
+    "target": "cycle_time_s",
+    "features": [
+      "belt_speed_mps",
+      "motor_current_a",
+      "temperature_c"
+    ],
+    "trained_rows": 180,
+    "test_rows": 60,
+    "test_mae": 0.616,
+    "test_r2": 0.8639,
+    "standardized_coefficients": {
+      "intercept": 46.55085,
+      "belt_speed_mps": -1.018786,
+      "motor_current_a": 0.629678,
+      "temperature_c": 1.28018
+    }
+  },
+  "spc": {
+    "baseline_mean": 46.5509,
+    "baseline_std": 2.3021,
+    "three_sigma_alerts": []
+  },
+  "predictions": [
+    {
+      "index": 180,
+      "actual": 43.91,
+      "prediction": 43.074
+    },
+    {
+      "index": 181,
+      "actual": 43.996,
+      "prediction": 43.176
+    },
+    {
+      "index": 182,
+      "actual": 42.542,
+      "prediction": 42.491
+    },
+    {
+      "index": 183,
+      "actual": 42.888,
+      "prediction": 43.849
+    },
+    {
+      "index": 184,
+      "actual": 43.987,
+      "prediction": 43.322
+    },
+    {
+      "index": 185,
+      "actual": 43.081,
+      "prediction": 43.149
+    },
+    {
+      "index": 186,
+      "actual": 43.149,
+      "prediction": 43.699
+    },
+    {
+      "index": 187,
+      "actual": 41.949,
+      "prediction": 42.295
+    },
+    {
+      "index": 188,
+      "actual": 43.6,
+      "prediction": 43.984
+    },
+    {
+      "index": 189,
+      "actual": 43.093,
+      "prediction": 43.623
+    },
+    {
+      "index": 190,
+      "actual": 46.864,
+      "prediction": 46.583
+    },
+    {
+      "index": 191,
+      "actual": 43.475,
+      "prediction": 44.262
+    },
+    {
+      "index": 192,
+      "actual": 43.861,
+      "prediction": 44.877
+    },
+    {
+      "index": 193,
+      "actual": 42.959,
+      "prediction": 43.453
+    },
+    {
+      "index": 194,
+      "actual": 44.333,
+      "prediction": 43.606
+    },
+    {
+      "index": 195,
+      "actual": 45.351,
+      "prediction": 45.186
+    },
+    {
+      "index": 196,
+      "actual": 44.189,
+      "prediction": 45.035
+    },
+    {
+      "index": 197,
+      "actual": 45.481,
+      "prediction": 44.437
+    },
+    {
+      "index": 198,
+      "actual": 44.497,
+      "prediction": 44.104
+    },
+    {
+      "index": 199,
+      "actual": 45.789,
+      "prediction": 45.043
+    },
+    {
+      "index": 200,
+      "actual": 44.68,
+      "prediction": 44.903
+    },
+    {
+      "index": 201,
+      "actual": 45.662,
+      "prediction": 45.337
+    },
+    {
+      "index": 202,
+      "actual": 45.491,
+      "prediction": 45.527
+    },
+    {
+      "index": 203,
+      "actual": 44.711,
+      "prediction": 45.576
+    },
+    {
+      "index": 204,
+      "actual": 45.989,
+      "prediction": 44.958
+    },
+    {
+      "index": 205,
+      "actual": 45.962,
+      "prediction": 45.846
+    },
+    {
+      "index": 206,
+      "actual": 45.855,
+      "prediction": 45.85
+    },
+    {
+      "index": 207,
+      "actual": 45.408,
+      "prediction": 45.432
+    },
+    {
+      "index": 208,
+      "actual": 46.904,
+      "prediction": 46.025
+    },
+    {
+      "index": 209,
+      "actual": 45.151,
+      "prediction": 45.212
+    },
+    {
+      "index": 210,
+      "actual": 46.676,
+      "prediction": 45.532
+    },
+    {
+      "index": 211,
+      "actual": 47.267,
+      "prediction": 46.216
+    },
+    {
+      "index": 212,
+      "actual": 45.814,
+      "prediction": 46.559
+    },
+    {
+      "index": 213,
+      "actual": 47.716,
+      "prediction": 46.509
+    },
+    {
+      "index": 214,
+      "actual": 47.162,
+      "prediction": 46.116
+    },
+    {
+      "index": 215,
+      "actual": 46.376,
+      "prediction": 46.931
+    },
+    {
+      "index": 216,
+      "actual": 47.809,
+      "prediction": 46.688
+    },
+    {
+      "index": 217,
+      "actual": 46.514,
+      "prediction": 45.942
+    },
+    {
+      "index": 218,
+      "actual": 47.944,
+      "prediction": 46.983
+    },
+    {
+      "index": 219,
+      "actual": 45.738,
+      "prediction": 46.659
+    },
+    {
+      "index": 220,
+      "actual": 46.48,
+      "prediction": 46.798
+    },
+    {
+      "index": 221,
+      "actual": 48.452,
+      "prediction": 47.277
+    },
+    {
+      "index": 222,
+      "actual": 47.803,
+      "prediction": 47.273
+    },
+    {
+      "index": 223,
+      "actual": 48.238,
+      "prediction": 47.705
+    },
+    {
+      "index": 224,
+      "actual": 47.567,
+      "prediction": 47.108
+    },
+    {
+      "index": 225,
+      "actual": 46.76,
+      "prediction": 46.986
+    },
+    {
+      "index": 226,
+      "actual": 47.125,
+      "prediction": 47.092
+    },
+    {
+      "index": 227,
+      "actual": 48.799,
+      "prediction": 47.807
+    },
+    {
+      "index": 228,
+      "actual": 48.532,
+      "prediction": 47.691
+    },
+    {
+      "index": 229,
+      "actual": 46.901,
+      "prediction": 47.385
+    },
+    {
+      "index": 230,
+      "actual": 47.403,
+      "prediction": 47.268
+    },
+    {
+      "index": 231,
+      "actual": 48.361,
+      "prediction": 49.04
+    },
+    {
+      "index": 232,
+      "actual": 47.708,
+      "prediction": 47.186
+    },
+    {
+      "index": 233,
+      "actual": 47.641,
+      "prediction": 47.284
+    },
+    {
+      "index": 234,
+      "actual": 49.43,
+      "prediction": 48.282
+    },
+    {
+      "index": 235,
+      "actual": 48.016,
+      "prediction": 48.673
+    },
+    {
+      "index": 236,
+      "actual": 46.823,
+      "prediction": 47.761
+    },
+    {
+      "index": 237,
+      "actual": 48.664,
+      "prediction": 47.668
+    },
+    {
+      "index": 238,
+      "actual": 49.966,
+      "prediction": 48.802
+    },
+    {
+      "index": 239,
+      "actual": 48.917,
+      "prediction": 49.093
+    }
+  ],
+  "benchmarks": [
+    {
+      "metric": "oee_pct",
+      "observed": 84.177,
+      "site_target": 75.0,
+      "difference": 9.177,
+      "reference_type": "USER_SUPPLIED_TARGET_NOT_INDUSTRY_AVERAGE"
+    },
+    {
+      "metric": "cycle_time_s",
+      "observed": 46.427,
+      "site_target": 42.0,
+      "difference": 4.427,
+      "reference_type": "USER_SUPPLIED_TARGET_NOT_INDUSTRY_AVERAGE"
+    }
+  ],
+  "benchmark_definitions": [
+    {
+      "metric": "oee_pct",
+      "definition": "Availability \u00d7 Performance \u00d7 Quality \u00d7 100",
+      "reference": "NIST AMS 300-11 / ISO 22400 conceptual definition",
+      "number": null,
+      "source_type": "definition_only"
+    },
+    {
+      "metric": "cycle_time_s",
+      "definition": "Elapsed observed cycle duration",
+      "reference": "Site-specific work measurement required",
+      "number": null,
+      "source_type": "definition_only"
+    },
+    {
+      "metric": "throughput_parts_h",
+      "definition": "Completed good parts / observed hours",
+      "reference": "Site-specific product & process required",
+      "number": null,
+      "source_type": "definition_only"
+    },
+    {
+      "metric": "oee_pct",
+      "definition": "Study average, 884 machines / 23 companies; cross-industry Swedish sample",
+      "reference": "Hedman, Subramaniyan & Almstr\u00f6m (2016), Procedia CIRP, DOI 10.1016/j.procir.2016.11.023",
+      "number": 65.0,
+      "source_type": "PUBLISHED_STUDY_NOT_UNIVERSAL_BENCHMARK",
+      "url": "https://research.chalmers.se/en/publication/246913",
+      "population": "Mixed manufacturing, 23 companies, Sweden; not automatically comparable"
+    }
+  ],
+  "notes": [
+    "All demo values are fictional. No claimed automatic externally sourced industry benchmark.",
+    "Chronological holdout is necessary but not sufficient for validated prediction; separate real assets, shifts and time periods for deployment.",
+    "No real PLC, OPC UA, MQTT or KNIME software connection is implemented."
+  ]
+}

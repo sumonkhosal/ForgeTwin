@@ -1,0 +1,96 @@
+/* ForgeTwin 3.0 Industrial CAD/MES Design System. No web fonts or external assets. */
+:root{
+ --ft-canvas:#E9EDF1;--ft-panel:#F5F6F8;--ft-elevated:#FFFFFF;--ft-line:#BCC5CF;
+ --ft-text:#202B36;--ft-muted:#526171;--ft-accent:#2563B8;
+ --ft-ok:#087B52;--ft-warn:#A65B08;--ft-danger:#B42328;--ft-cyan:#007D92;--ft-orange:#B94E0C;
+ --ft-accent-text:#1D4F96;--ft-accent-hover:#1D4F96;--ft-selected:#DCE8FA;--ft-hover:#E2E8F0;
+ --ft-ok-bg:#D1FAE5;--ft-warn-bg:#FEF3C7;--ft-danger-bg:#FEE2E2;--ft-violet:#6D28D9;
+ --ft-on-accent:#FFFFFF;--ft-scene:#E2E8F0;--ft-font:'Segoe UI',Inter,system-ui,-apple-system,sans-serif;--ft-mono:Consolas,'IBM Plex Mono','SFMono-Regular',monospace;
+ --ft-left:260px;--ft-right:300px;--ft-radius:3px;--ft-dock:160px;
+ color-scheme:light;accent-color:var(--ft-accent);font-family:var(--ft-font);font-size:12px;
+}
+html,body{background:var(--ft-canvas)!important;color:var(--ft-text)!important;font-family:var(--ft-font)!important;font-variant-numeric:tabular-nums;}
+button,input,textarea,select{font-family:var(--ft-font)!important;font-variant-numeric:tabular-nums;}
+button,select,input:not([type=range]):not([type=checkbox]):not([type=radio]),textarea{border-radius:4px!important;box-shadow:none!important;}
+input:not([type=range]):not([type=checkbox]):not([type=radio]),textarea,select{background-color:var(--ft-elevated)!important;color:var(--ft-text)!important;border:1px solid var(--ft-line)!important;}
+input[type=number],pre,code,kbd,.ft-mono,.num,.numeric,.telemetry,.clock,.metric strong,.metric b,.kpis strong,.kpi strong,.readout strong{font-family:var(--ft-mono)!important;font-variant-numeric:tabular-nums;}
+input[type=number],td.num,th.num,td.numeric,th.numeric{text-align:right;}
+::placeholder{color:var(--ft-muted);opacity:1;}
+:focus-visible{outline:2px solid var(--ft-accent)!important;outline-offset:1px;}
+button:disabled{opacity:.48;cursor:not-allowed;}
+button.primary,.btn.primary,.ft-btn-primary,.ft-file-tab{background:var(--ft-accent-hover)!important;color:var(--ft-on-accent)!important;border-color:var(--ft-accent)!important;}
+button.primary:hover,.ft-btn-primary:hover,.ft-file-tab:hover{background:#194785!important;}
+:is(.panel,.pane,.card,.metric,.scene-card,.inspect-card,.statuscard,.ft-panel,.ft-side-panel,.rs-inspector-card){box-shadow:none!important;border-radius:4px!important;}
+:is(.panel,.pane,.card,.ft-panel,.ft-side-panel) :is(.panel,.card,.metric,.rs-inspector-card){border-radius:2px!important;box-shadow:none!important;}
+:is(.pill,.badge,.tag,.chip,.state-chip,.workspace-badge){border-radius:3px!important;box-shadow:none!important;}
+:is(.pane-head,.panelhead,.card-header,.ft-panel-head,.ft-popover-title,.rail-heading,.label-sm,.cap,.eyebrow,.kicker){font-size:11px!important;letter-spacing:0!important;text-transform:none!important;}
+:is(.pane-head,.panelhead,.ft-panel-head){font-weight:600;}
+:is(th,td){font-variant-numeric:tabular-nums;}
+:is(th,td).ft-numeric{font-family:var(--ft-mono)!important;text-align:right!important;}
+:is(.sidebar,.left,.rail,.explorer,.inspector,.ft-start-aside){border-color:var(--ft-line)!important;box-shadow:none!important;}
+:is(.viewport,.canvas-wrap,.scene-wrap,.ft-stage,.ft-frame){background-color:var(--ft-canvas);}
+:is(.muted,.subtitle,.helper,.hint,.ft-td-sub,.ft-sub-desc){color:var(--ft-muted);}
+::-webkit-scrollbar{width:9px;height:9px}::-webkit-scrollbar-track{background:var(--ft-panel)}::-webkit-scrollbar-thumb{background:#A5B0BD;border:2px solid var(--ft-panel);border-radius:5px}
+/* Desktop shell: one consistently compact header. Active modules keep their own controls. */
+.ft-qat-row{height:28px}.ft-tab-row{height:26px}.ft-subbar{min-height:28px;height:28px}.ft-nav-tab,.ft-subtab{font-size:12px;font-weight:500;}
+.ft-sub-desc{display:none!important}.ft-gateway-bar{padding:7px 10px}.ft-start-main{padding:10px;gap:9px}.ft-panel-head>span{font-size:11px}.ft-table td,.ft-table th{padding:6px 9px;}.ft-td-sub{font-size:11px;}.ft-gateway-title h1{font-size:15px;}
+.ft-nav-tab.is-active,.ft-subtab.is-active{background:var(--ft-selected);border-color:var(--ft-accent);color:var(--ft-text);}
+.ft50-system{font-family:var(--ft-font)!important;}.ft50-rail{background:var(--ft-panel)!important;box-shadow:none!important;}.ft50-drawer{background:var(--ft-panel)!important;box-shadow:none!important;}.ft50-rail-label{color:var(--ft-muted)!important;}
+/* Core workspace dimensions at desktop widths; retain module-specific responsive rules. */
+@media(min-width:1350px){
+ body[data-ft-page=multiplant] main{grid-template-columns:var(--ft-left) minmax(0,1fr) var(--ft-right);}
+ body[data-ft-page=robot-workcell] .workarea,body[data-ft-page=robot-validation] .workspace,body[data-ft-page=automotive] .workspace,body[data-ft-page=world3d] .app,body[data-ft-page=fries] .app{grid-template-columns:var(--ft-left) minmax(0,1fr) var(--ft-right);}
+ body[data-ft-page=manufacturing] #cam .nx-layout{grid-template-columns:var(--ft-left) minmax(0,1fr) var(--ft-right);}
+}
+/* Multi-plant: predictable docks, numeric telemetry and event evidence. */
+body.ft-multiplant header{padding:5px 10px;min-height:36px;}
+body.ft-multiplant .identity h1{font-size:14px;font-weight:600;}body.ft-multiplant .identity small{display:none;}body.ft-multiplant .identity h1 span{font-size:12px;}
+body.ft-multiplant .sub nav button{padding:7px 10px;font-size:12px;}
+body.ft-multiplant .center{background:var(--ft-canvas);padding:0 8px 8px;}
+body.ft-multiplant .metrics{gap:1px;background:var(--ft-line);padding:0;border:1px solid var(--ft-line);grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:6px;}
+body.ft-multiplant .metric{border:0;border-radius:0!important;background:var(--ft-panel);padding:6px 9px;}
+body.ft-multiplant .metric strong{font-size:22px;margin-top:3px;}
+body.ft-multiplant .metric .desc{display:none;}
+body.ft-multiplant .metric small{font-size:11px;color:var(--ft-muted);}
+body.ft-multiplant .pane-head{padding:7px 9px;}
+body.ft-multiplant .tree{padding:4px;}
+body.ft-multiplant .tree button{padding:5px 8px;}
+body.ft-multiplant .tree .group{margin:9px 5px 4px;}
+body.ft-multiplant .section-head{padding:5px 0;margin:3px 0 5px;}
+body.ft-multiplant .section-head h2{font-size:14px;}
+body.ft-multiplant .section-head p{margin:2px 0 0;font-size:11px;}
+body.ft-multiplant .inspector-body{padding:8px;}
+body.ft-multiplant .inspector label{font-size:11px;margin-bottom:5px;}
+body.ft-multiplant .inspector details{border-top:1px solid var(--ft-line);margin-top:6px;}
+body.ft-multiplant .inspector details summary{padding:7px 2px;color:var(--ft-text);}
+body.ft-multiplant .scroll-table th,body.ft-multiplant .scroll-table td{padding:4px 6px;}
+body.ft-multiplant .scroll-table tr:nth-child(even){background:var(--ft-elevated);}
+body.ft-multiplant .diagram-wrap{background:var(--ft-canvas);}
+body.ft-multiplant .viewport{background:var(--ft-canvas);}
+body.ft-multiplant .transport{padding:4px 8px;}
+body.ft-multiplant .foot{padding:4px 8px;}
+body.ft-multiplant .event-dock{background:var(--ft-panel);border-top:1px solid var(--ft-line);}
+body.ft-multiplant .event-dock summary{padding:5px 8px;cursor:pointer;color:var(--ft-muted);}
+body.ft-multiplant .event-dock .scroll-table{height:var(--ft-dock);max-height:var(--ft-dock);margin:0;}
+body.ft-multiplant .status-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ft-muted);margin-right:5px;}
+body.ft-multiplant .status-dot.running{background:var(--ft-ok);}
+body.ft-multiplant .delta-neg{color:var(--ft-warn);}body.ft-multiplant .delta-pos{color:var(--ft-ok);}
+body.ft-multiplant .comparison-values{display:flex;gap:16px;align-items:baseline;flex-wrap:wrap;}
+@media(max-width:1000px){body.ft-multiplant .metrics{grid-template-columns:repeat(2,minmax(0,1fr));}}
+/* Clarify active clock. Never imply a shared engine across unrelated workspaces. */
+.ft-sim-context{font-size:10px;color:var(--ft-muted);white-space:nowrap;}
+body.ft-multiplant .network-legend{display:flex;gap:14px;flex-wrap:wrap;padding:3px 0 6px;font-size:11px;color:var(--ft-muted)}
+body.ft-multiplant .warning-dot{background:var(--ft-warn)}
+body.ft-multiplant #inspect3D{margin:3px 0 8px;width:100%;text-align:left;}
+#cam .nx-legend .nx-cuts{background:var(--ft-orange)!important;color:var(--ft-orange)!important;border-color:var(--ft-orange)!important;}
+#cam .nx-legend .nx-rapids{background:var(--ft-cyan)!important;color:var(--ft-cyan)!important;border-color:var(--ft-cyan)!important;}
+#cam .nx-legend .nx-selected{background:#AD7400!important;border-color:#AD7400!important;}
+#cam :is(.active,.selected){border-color:var(--ft-accent)!important;}
+.ft-tbl-link,.ft-drawer-links a,.ft-recent-item a{color:var(--ft-accent-text)!important}
+:is(.metric,.kpi,.kpis) :is(strong,b){font-variant-numeric:tabular-nums;font-family:var(--ft-mono)!important}
+
+/* Light edition v0.67: opaque surfaces and accessible solid-action labels. */
+button.primary,.btn.primary,.ft-btn-primary,.ft-file-tab,.ft-brand-mark{color:var(--ft-on-accent)!important;}
+a{color:var(--ft-accent-text);}
+.ft-nav-tab.is-active,.ft-subtab.is-active{color:var(--ft-accent-text);}
+#cam{--nx-ink:var(--ft-text);--nx-sub:var(--ft-muted);--nx-line:var(--ft-line);--nx-panel:var(--ft-panel);--nx-panel2:var(--ft-elevated);--nx-orange:var(--ft-orange);}

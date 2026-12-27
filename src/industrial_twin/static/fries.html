@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#E9EDF1"><title>ForgeTwin Foodworks — French Fries Plant</title><link rel="stylesheet" href="/fries.css"><link rel="stylesheet" href="/navigation_v050.css"><link rel="stylesheet" href="/industrial_theme_v066.css">
+</head>
+<body>
+<div class="app">
+ <aside class="left">
+  <div class="brand"><div class="logo">F<span>◈</span></div><div><b>FORGETWIN</b><small>FOODWORKS <em>0.5</em></small></div></div>
+  <div class="label-sm">ACTIVE PROJECT</div>
+  <div class="project"><div class="project-symbol">🍟</div><div><b>Pommes Factory</b><small>Frozen fries · demo site</small></div></div>
+  <div class="label-sm">WORKSPACES</div>
+  <nav id="nav">
+   <button data-view="world" class="active"><span>⬡</span><div><b>3D Factory World</b><small>Complete production hall</small></div></button>
+   <button data-view="process"><span>≋</span><div><b>Process & Yield</b><small>Sorting, washing, cutting</small></div></button>
+   <button data-view="people"><span>♙</span><div><b>Workforce Planner</b><small>Workers & staffing</small></div></button>
+   <button data-view="thermal"><span>◉</span><div><b>Thermal & Sensors</b><small>Temperature, RFID, CCTV</small></div></button>
+   <button data-view="logistics"><span>⇢</span><div><b>Fleet & Warehouse</b><small>Autonomous dispatch demo</small></div></button>
+   <button data-view="analysis"><span>▥</span><div><b>Scenario Comparison</b><small>What-if engineering</small></div></button>
+  </nav>
+  <div class="label-sm">PRODUCTION EQUIPMENT <span id="assetCount">18</span></div>
+  <div id="assetList" class="assets"></div>
+  <div class="sidebarbottom"><a href="/engineering">↗ Engineering Laboratory v0.6</a><a href="/automotive">↗ Automotive Car Assembly Plant</a><a href="/world3d">↗ Generic 3D World Engine</a><a href="/">↗ Four-mode operator dashboard</a><div class="safety">● SYNTHETIC · NO HARDWARE CONNECTED</div><small>Illustrative equipment, yields, temperature and worker avatars. No facial recognition or real safety control.</small></div>
+ </aside>
+ <main class="center">
+  <header class="top"><div><span class="crumb">PROJECTS <span>/</span> FOOD PROCESSING <span>/</span></span> <strong id="breadcrumb">FACTORY WORLD</strong></div><div class="headright"><span class="revision" id="revision">REV —</span><span class="live"><i></i> SIMULATED</span><button id="save" class="btn primary">Save configuration</button></div></header>
+  <section class="hero"><div><div class="kicker">ENGINEERING DIGITAL TWIN · FROZEN FOOD</div><h1 id="heading">Frozen French Fries Factory</h1><p id="description">Potato receiving → grading → thermal processing → freezing → packaging. Navigate the full virtual hall and inspect every station.</p></div><div class="heroactions"><button class="btn outline" id="export">↓ Export report</button><button class="btn outline" id="exportObj">⬡ Export 3D OBJ</button><button class="btn outline" id="reset">↺ Reset plant</button></div></section>
+  <div class="kpis"><div><small>FINISHED OUTPUT</small><strong id="out">—</strong><span>kg/h · synthetic</span></div><div><small>RAW POTATO INTAKE</small><strong id="raw">—</strong><span>kg/h</span></div><div><small>PLANNED WORKERS</small><strong id="workers">—</strong><span>per shift + relief</span></div><div><small>YIELD</small><strong id="yield">—</strong><span>raw → finished</span></div><div><small>SHIFT OUTPUT</small><strong id="shift">—</strong><span>tonnes / shift</span></div></div>
+  <div class="viewport" id="viewport">
+   <canvas id="plant3d" tabindex="0" aria-label="Interactive true-perspective 3D simulated frozen French-fries factory"></canvas>
+   <div class="vp-top"><span class="vp-pill" id="renderMode">● WebGL 3D · Hall F01</span><span class="vp-pill">60 × 32 m · synthetic CAD-like models</span></div>
+   <div class="vp-tools"><button id="orbit" class="on" title="Orbit mode">⟳</button><button id="focus" title="Focus selected station">⌖</button><button id="overhead" title="Top-down view">▦</button><button id="home" title="Reset camera">⌂</button></div>
+   <div id="labels" class="scene-labels"></div>
+   <div class="vphint" id="hint">Drag to orbit · Right-drag to pan · Wheel to zoom · Click equipment to inspect</div>
+   <div class="axis">Y ↑ &nbsp; X → &nbsp; Z ◢</div>
+   <div id="noGL" class="no-gl" hidden></div>
+  </div>
+  <div class="simbar"><div><div class="tinytitle">VIRTUAL PROCESS TIME</div><b id="clock">01:00:00</b></div><div class="actions"><button id="play" class="btn primary">Ⅱ Pause</button><button id="step" class="btn outline">Step +60s</button><label class="speedlabel">SPEED <select id="rate"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="5">5×</option></select></label></div><div class="smallstats"><span><i class="green dot"></i><b>18</b> process stations</span><span><i class="blue dot"></i><b id="agvNum">2</b> forklifts</span><span><i class="amber dot"></i><b id="packcount">—</b> bags/shift</span></div></div>
+  <div class="under"><section class="panel"><div class="panelhead"><h2 id="paneltitle">Complete production workflow</h2><p id="panelsub">A simulated food manufacturing production line with editable parameters</p></div><div id="details"></div></section><section class="panel events"><div class="panelhead"><h2>Virtual event stream</h2><p>Generated locally · not real equipment telemetry</p></div><div id="events" class="eventslist" role="log"></div></section></div>
+ </main>
+ <aside class="right"><div class="rhead"><div class="tinytitle">ENGINEERING INSPECTOR</div><h2 id="inspectName">Potato intake</h2><div id="inspectCode">receiving · SIMULATED</div></div><div id="inspector" class="inspect-scroll"></div><div class="rightfoot"><button id="evaluate" class="btn primary">Apply draft to analysis</button><button id="discard" class="btn outline">Discard edits</button><p>Edits are not persisted until “Save configuration” is used. No physical machinery is controlled.</p></div></aside>
+</div>
+<script src="/graphics_health_v110.js" defer></script><script src="/fries.js" defer></script>
+<a href="/manufacturing" style="position:fixed;bottom:12px;right:12px;padding:9px 15px;background:var(--ft-panel);color:var(--ft-accent-text);border:1px solid var(--ft-line);border-radius:4px;text-decoration:none;z-index:9000;font:12px system-ui;">▦ CAM · Gantry · Analytics</a><script src="/navigation_v050.js" defer></script><script src="/industrial_interaction_v066.js"></script></body></html>

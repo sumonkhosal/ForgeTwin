@@ -1,0 +1,301 @@
+{
+  "source": "SYNTHETIC_DEMONSTRATION",
+  "request": {
+    "stock_mm": [
+      180,
+      120,
+      20
+    ],
+    "safe_z_mm": 12,
+    "features": [
+      {
+        "type": "pocket",
+        "rect_mm": [
+          38,
+          25,
+          90,
+          62
+        ],
+        "depth_mm": 6
+      }
+    ]
+  },
+  "comparison": {
+    "schema_version": "forgetwin-cam-process-027",
+    "mode": "UNVERIFIED_COMPARATIVE_PROCESS_STUDY",
+    "timing_assumptions": {
+      "timing_mode": "ideal_distance",
+      "tool_change_s": 8.0,
+      "misc_s": 10.0,
+      "spindle_start_s": 0.0,
+      "accel_mm_s2": 2000.0
+    },
+    "baseline_modeled_s": 279.415,
+    "fastest_illustrative_id": "original",
+    "candidates": [
+      {
+        "id": "original",
+        "label": "Current reviewed setup",
+        "available": true,
+        "modeled_cycle_s": 279.415,
+        "ideal_distance_s": 279.415,
+        "stop_go_s": 280.153,
+        "delta_vs_baseline_s": 0.0,
+        "tool_changes": 0,
+        "unique_tools": [
+          2
+        ],
+        "operations": 1,
+        "motion_segments": 84,
+        "stage_sequence": [
+          "Internal pocket milling"
+        ],
+        "rest_evidence": []
+      },
+      {
+        "id": "single_small",
+        "label": "Single \u00d86 end mill",
+        "available": true,
+        "modeled_cycle_s": 652.516,
+        "ideal_distance_s": 652.516,
+        "stop_go_s": 653.36,
+        "delta_vs_baseline_s": 373.101,
+        "tool_changes": 0,
+        "unique_tools": [
+          1
+        ],
+        "operations": 1,
+        "motion_segments": 138,
+        "stage_sequence": [
+          "Internal pocket milling"
+        ],
+        "rest_evidence": []
+      },
+      {
+        "id": "single_big",
+        "label": "Single \u00d810 end mill",
+        "available": true,
+        "modeled_cycle_s": 279.415,
+        "ideal_distance_s": 279.415,
+        "stop_go_s": 280.153,
+        "delta_vs_baseline_s": 0.0,
+        "tool_changes": 0,
+        "unique_tools": [
+          2
+        ],
+        "operations": 1,
+        "motion_segments": 84,
+        "stage_sequence": [
+          "Internal pocket milling"
+        ],
+        "rest_evidence": []
+      },
+      {
+        "id": "two_tool_detail",
+        "label": "\u00d810 broad pass \u2192 \u00d86 detail re-pass",
+        "available": true,
+        "modeled_cycle_s": 1090.259,
+        "ideal_distance_s": 1090.259,
+        "stop_go_s": 1092.353,
+        "delta_vs_baseline_s": 810.844,
+        "tool_changes": 1,
+        "unique_tools": [
+          1,
+          2
+        ],
+        "operations": 2,
+        "motion_segments": 336,
+        "stage_sequence": [
+          "Internal pocket milling",
+          "Secondary detail re-pass (not verified rest machining)"
+        ],
+        "rest_evidence": []
+      },
+      {
+        "id": "two_tool_detail_slow",
+        "label": "\u00d810 broad pass \u2192 \u00d86 reduced-feed re-pass",
+        "available": true,
+        "modeled_cycle_s": 1432.545,
+        "ideal_distance_s": 1432.545,
+        "stop_go_s": 1434.307,
+        "delta_vs_baseline_s": 1153.13,
+        "tool_changes": 1,
+        "unique_tools": [
+          1,
+          2
+        ],
+        "operations": 2,
+        "motion_segments": 336,
+        "stage_sequence": [
+          "Internal pocket milling",
+          "Secondary detail re-pass (not verified rest machining)"
+        ],
+        "rest_evidence": []
+      },
+      {
+        "id": "corner_rest",
+        "label": "\u00d810 broad pass \u2192 \u00d86 modeled corner cleanup",
+        "available": true,
+        "modeled_cycle_s": 325.117,
+        "ideal_distance_s": 325.117,
+        "stop_go_s": 326.962,
+        "delta_vs_baseline_s": 45.702,
+        "tool_changes": 1,
+        "unique_tools": [
+          1,
+          2
+        ],
+        "operations": 2,
+        "motion_segments": 132,
+        "stage_sequence": [
+          "Internal pocket milling",
+          "Restricted stock-scored corner cleanup (unverified)"
+        ],
+        "rest_evidence": [
+          {
+            "feature": 1,
+            "schema_version": "forgetwin-restricted-corner-rest-027",
+            "scope": "RECTANGULAR_POCKET_FLAT_ENDMILLS_2_5D",
+            "model": "Planar disk-buffer cutter sweeps at each stepdown; XY geometry intersection only",
+            "rough_tool_id": 2,
+            "detail_tool_id": 1,
+            "pocket_rect_mm": [
+              38.0,
+              25.0,
+              90.0,
+              62.0
+            ],
+            "depth_mm": 6.0,
+            "modeled_leftover_before_mm3": 182.6334,
+            "modeled_leftover_after_mm3": 104.2328,
+            "modeled_residual_reduction_mm3": 78.4006,
+            "modeled_unreachable_with_detail_tool_mm3": 46.5284,
+            "cleanup_strokes": 12,
+            "depth_slices": [
+              {
+                "depth_mm": 2.0,
+                "slice_thickness_mm": 2.0,
+                "before_mm2": 30.4389,
+                "after_mm2": 17.3721,
+                "unreachable_with_small_tool_mm2": 7.7547,
+                "cleanup_paths": 4
+              },
+              {
+                "depth_mm": 4.0,
+                "slice_thickness_mm": 2.0,
+                "before_mm2": 30.4389,
+                "after_mm2": 17.3721,
+                "unreachable_with_small_tool_mm2": 7.7547,
+                "cleanup_paths": 4
+              },
+              {
+                "depth_mm": 6.0,
+                "slice_thickness_mm": 2.0,
+                "before_mm2": 30.4389,
+                "after_mm2": 17.3721,
+                "unreachable_with_small_tool_mm2": 7.7547,
+                "cleanup_paths": 4
+              }
+            ],
+            "physical_stock_verified": false,
+            "machine_ready": false,
+            "rest_scope": "Corner-focused residual reduction; NOT full stock-aware rest milling or equivalence to a complete finish pass",
+            "warnings": [
+              "This is a bounded geometric corner-cleanup estimate; side-wall finish, depth-to-volume and real cutter engagement are unverified.",
+              "The smaller flat endmill cannot make mathematically sharp internal corners; modeled residual remains.",
+              "The model assumes each rough depth has the simulated planar cutter footprint; it is not a measured stock map.",
+              "Vertical entry, holder, clamps, chips, cutter engagement and machine kinematics require independent validation."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "corner_rest_slow",
+        "label": "\u00d810 broad pass \u2192 \u00d86 slower corner cleanup",
+        "available": true,
+        "modeled_cycle_s": 335.876,
+        "ideal_distance_s": 335.876,
+        "stop_go_s": 337.689,
+        "delta_vs_baseline_s": 56.461,
+        "tool_changes": 1,
+        "unique_tools": [
+          1,
+          2
+        ],
+        "operations": 2,
+        "motion_segments": 132,
+        "stage_sequence": [
+          "Internal pocket milling",
+          "Restricted stock-scored corner cleanup (unverified)"
+        ],
+        "rest_evidence": [
+          {
+            "feature": 1,
+            "schema_version": "forgetwin-restricted-corner-rest-027",
+            "scope": "RECTANGULAR_POCKET_FLAT_ENDMILLS_2_5D",
+            "model": "Planar disk-buffer cutter sweeps at each stepdown; XY geometry intersection only",
+            "rough_tool_id": 2,
+            "detail_tool_id": 1,
+            "pocket_rect_mm": [
+              38.0,
+              25.0,
+              90.0,
+              62.0
+            ],
+            "depth_mm": 6.0,
+            "modeled_leftover_before_mm3": 182.6334,
+            "modeled_leftover_after_mm3": 104.2328,
+            "modeled_residual_reduction_mm3": 78.4006,
+            "modeled_unreachable_with_detail_tool_mm3": 46.5284,
+            "cleanup_strokes": 12,
+            "depth_slices": [
+              {
+                "depth_mm": 2.0,
+                "slice_thickness_mm": 2.0,
+                "before_mm2": 30.4389,
+                "after_mm2": 17.3721,
+                "unreachable_with_small_tool_mm2": 7.7547,
+                "cleanup_paths": 4
+              },
+              {
+                "depth_mm": 4.0,
+                "slice_thickness_mm": 2.0,
+                "before_mm2": 30.4389,
+                "after_mm2": 17.3721,
+                "unreachable_with_small_tool_mm2": 7.7547,
+                "cleanup_paths": 4
+              },
+              {
+                "depth_mm": 6.0,
+                "slice_thickness_mm": 2.0,
+                "before_mm2": 30.4389,
+                "after_mm2": 17.3721,
+                "unreachable_with_small_tool_mm2": 7.7547,
+                "cleanup_paths": 4
+              }
+            ],
+            "physical_stock_verified": false,
+            "machine_ready": false,
+            "rest_scope": "Corner-focused residual reduction; NOT full stock-aware rest milling or equivalence to a complete finish pass",
+            "warnings": [
+              "This is a bounded geometric corner-cleanup estimate; side-wall finish, depth-to-volume and real cutter engagement are unverified.",
+              "The smaller flat endmill cannot make mathematically sharp internal corners; modeled residual remains.",
+              "The model assumes each rough depth has the simulated planar cutter footprint; it is not a measured stock map.",
+              "Vertical entry, holder, clamps, chips, cutter engagement and machine kinematics require independent validation."
+            ]
+          }
+        ]
+      }
+    ],
+    "machine_ready": false,
+    "requires_operator_review": true,
+    "warnings": [
+      "Full-area two-tool detail remains a complete second pocket sweep, NOT verified finishing.",
+      "Corner-rest alternatives use 2D swept-area subtraction only for rectangular pockets, \u00d810 -> \u00d86; they do NOT implement general rest milling.",
+      "Cutters, feeds, stepover and machining order lack actual material/engagement/stock-equivalence validation.",
+      "Stop-go timing assumes every move starts and ends at rest with one linear acceleration; it is not real machine kinematics.",
+      "No controller, cutting force, tool wear, thermal load, holder geometry or actual tool-change durations are proven.",
+      "No candidate may be run on a physical CNC; external CAM and machinist approval are required."
+    ]
+  }
+}

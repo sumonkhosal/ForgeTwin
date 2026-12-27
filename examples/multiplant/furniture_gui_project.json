@@ -1,0 +1,670 @@
+{
+  "schema": "forgetwin-universal-project-1",
+  "name": "Modular furniture network",
+  "days": 3,
+  "seed": 42,
+  "electricity_eur_kwh": 0.2,
+  "labor_eur_hour": 30,
+  "plants": [
+    {
+      "id": "wood",
+      "name": "Panel shop",
+      "workers": 6,
+      "shift_hours": 16,
+      "width": 60,
+      "depth": 40
+    },
+    {
+      "id": "metal",
+      "name": "Hardware shop",
+      "workers": 4,
+      "shift_hours": 16,
+      "width": 60,
+      "depth": 40
+    },
+    {
+      "id": "assembly",
+      "name": "Assembly and dispatch",
+      "workers": 8,
+      "shift_hours": 16,
+      "width": 60,
+      "depth": 40
+    }
+  ],
+  "materials": [
+    {
+      "id": "board",
+      "name": "Board"
+    },
+    {
+      "id": "steel",
+      "name": "Steel"
+    },
+    {
+      "id": "paint",
+      "name": "Paint"
+    },
+    {
+      "id": "panel-cut",
+      "name": "Panel Cut"
+    },
+    {
+      "id": "panel-finish",
+      "name": "Panel Finish"
+    },
+    {
+      "id": "frame-cut",
+      "name": "Frame Cut"
+    },
+    {
+      "id": "frame-weld",
+      "name": "Frame Weld"
+    },
+    {
+      "id": "frame-finish",
+      "name": "Frame Finish"
+    },
+    {
+      "id": "desk",
+      "name": "Desk"
+    },
+    {
+      "id": "shelf",
+      "name": "Shelf"
+    },
+    {
+      "id": "desk-packed",
+      "name": "Desk Packed"
+    },
+    {
+      "id": "shelf-packed",
+      "name": "Shelf Packed"
+    }
+  ],
+  "buffers": [
+    {
+      "id": "board",
+      "plant": "wood",
+      "material": "board",
+      "capacity": 120,
+      "initial": 0
+    },
+    {
+      "id": "cut",
+      "plant": "wood",
+      "material": "panel-cut",
+      "capacity": 120,
+      "initial": 0
+    },
+    {
+      "id": "panel",
+      "plant": "wood",
+      "material": "panel-finish",
+      "capacity": 120,
+      "initial": 0
+    },
+    {
+      "id": "steel",
+      "plant": "metal",
+      "material": "steel",
+      "capacity": 120,
+      "initial": 0
+    },
+    {
+      "id": "paint",
+      "plant": "metal",
+      "material": "paint",
+      "capacity": 120,
+      "initial": 0
+    },
+    {
+      "id": "framecut",
+      "plant": "metal",
+      "material": "frame-cut",
+      "capacity": 120,
+      "initial": 0
+    },
+    {
+      "id": "frameweld",
+      "plant": "metal",
+      "material": "frame-weld",
+      "capacity": 120,
+      "initial": 0
+    },
+    {
+      "id": "frame",
+      "plant": "metal",
+      "material": "frame-finish",
+      "capacity": 120,
+      "initial": 0
+    },
+    {
+      "id": "panel-in",
+      "plant": "assembly",
+      "material": "panel-finish",
+      "capacity": 120,
+      "initial": 0
+    },
+    {
+      "id": "frame-in",
+      "plant": "assembly",
+      "material": "frame-finish",
+      "capacity": 120,
+      "initial": 0
+    },
+    {
+      "id": "desk",
+      "plant": "assembly",
+      "material": "desk",
+      "capacity": 120,
+      "initial": 0
+    },
+    {
+      "id": "shelf",
+      "plant": "assembly",
+      "material": "shelf",
+      "capacity": 120,
+      "initial": 0
+    },
+    {
+      "id": "desk-packed",
+      "plant": "assembly",
+      "material": "desk-packed",
+      "capacity": 120,
+      "initial": 0
+    },
+    {
+      "id": "shelf-packed",
+      "plant": "assembly",
+      "material": "shelf-packed",
+      "capacity": 120,
+      "initial": 0
+    }
+  ],
+  "stations": [
+    {
+      "id": "cut-board",
+      "name": "cut-board",
+      "plant": "wood",
+      "kind": "cnc",
+      "inputs": {
+        "board": 1
+      },
+      "output": "cut",
+      "minutes": 12,
+      "positions": 2,
+      "workers": 1,
+      "kw": 3,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 4.4,
+      "z": 5.7,
+      "width": 3.2,
+      "depth": 2.6,
+      "height": 2.65
+    },
+    {
+      "id": "edge-finish",
+      "name": "edge-finish",
+      "plant": "wood",
+      "kind": "conveyor",
+      "inputs": {
+        "cut": 1
+      },
+      "output": "panel",
+      "minutes": 10,
+      "positions": 2,
+      "workers": 1,
+      "kw": 3,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 18.3,
+      "z": 6.45,
+      "width": 5.4,
+      "depth": 1.1,
+      "height": 2
+    },
+    {
+      "id": "cut-steel",
+      "name": "cut-steel",
+      "plant": "metal",
+      "kind": "cnc",
+      "inputs": {
+        "steel": 1
+      },
+      "output": "framecut",
+      "minutes": 8,
+      "positions": 2,
+      "workers": 1,
+      "kw": 3,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 4.4,
+      "z": 5.7,
+      "width": 3.2,
+      "depth": 2.6,
+      "height": 2.65
+    },
+    {
+      "id": "form-frame",
+      "name": "form-frame",
+      "plant": "metal",
+      "kind": "press_brake",
+      "inputs": {
+        "framecut": 1
+      },
+      "output": "frameweld",
+      "minutes": 18,
+      "positions": 2,
+      "workers": 1,
+      "kw": 3,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 19,
+      "z": 5.825,
+      "width": 4,
+      "depth": 2.35,
+      "height": 2.6
+    },
+    {
+      "id": "coat-frame",
+      "name": "coat-frame",
+      "plant": "metal",
+      "kind": "robot_heavy",
+      "inputs": {
+        "paint": 1,
+        "frameweld": 1
+      },
+      "output": "frame",
+      "minutes": 20,
+      "positions": 2,
+      "workers": 1,
+      "kw": 3,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 37,
+      "z": 22,
+      "width": 8,
+      "depth": 8,
+      "height": 2
+    },
+    {
+      "id": "assemble-desk",
+      "name": "assemble-desk",
+      "plant": "assembly",
+      "kind": "cobot",
+      "inputs": {
+        "panel-in": 2,
+        "frame-in": 1
+      },
+      "output": "desk",
+      "minutes": 22,
+      "positions": 2,
+      "workers": 1,
+      "kw": 3,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 8.675,
+      "z": 5.675,
+      "width": 0.65,
+      "depth": 0.65,
+      "height": 2
+    },
+    {
+      "id": "assemble-shelf",
+      "name": "assemble-shelf",
+      "plant": "assembly",
+      "kind": "cobot",
+      "inputs": {
+        "panel-in": 3,
+        "frame-in": 1
+      },
+      "output": "shelf",
+      "minutes": 28,
+      "positions": 2,
+      "workers": 1,
+      "kw": 3,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 20.675,
+      "z": 5.675,
+      "width": 0.65,
+      "depth": 0.65,
+      "height": 2
+    },
+    {
+      "id": "pack-desk",
+      "name": "pack-desk",
+      "plant": "assembly",
+      "kind": "packager",
+      "inputs": {
+        "desk": 1
+      },
+      "output": "desk-packed",
+      "minutes": 8,
+      "positions": 1,
+      "workers": 1,
+      "kw": 3,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 7.9,
+      "z": 25.1,
+      "width": 2.2,
+      "depth": 1.8,
+      "height": 2
+    },
+    {
+      "id": "pack-shelf",
+      "name": "pack-shelf",
+      "plant": "assembly",
+      "kind": "packager",
+      "inputs": {
+        "shelf": 1
+      },
+      "output": "shelf-packed",
+      "minutes": 10,
+      "positions": 1,
+      "workers": 1,
+      "kw": 3,
+      "continuous": false,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 19.9,
+      "z": 25.1,
+      "width": 2.2,
+      "depth": 1.8,
+      "height": 2
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "board",
+      "name": "board",
+      "buffer": "board",
+      "lead_min": 60,
+      "review_min": 60,
+      "reorder_point": 15,
+      "target": 120,
+      "cost_eur": 5
+    },
+    {
+      "id": "steel",
+      "name": "steel",
+      "buffer": "steel",
+      "lead_min": 60,
+      "review_min": 60,
+      "reorder_point": 15,
+      "target": 80,
+      "cost_eur": 5
+    },
+    {
+      "id": "paint",
+      "name": "paint",
+      "buffer": "paint",
+      "lead_min": 60,
+      "review_min": 60,
+      "reorder_point": 15,
+      "target": 80,
+      "cost_eur": 5
+    }
+  ],
+  "routes": [
+    {
+      "id": "panels",
+      "name": "panels",
+      "source": "panel",
+      "destination": "panel-in",
+      "lead_min": 45,
+      "interval_min": 60,
+      "capacity": 20,
+      "fleet": 2,
+      "cost_eur": 10
+    },
+    {
+      "id": "frames",
+      "name": "frames",
+      "source": "frame",
+      "destination": "frame-in",
+      "lead_min": 45,
+      "interval_min": 60,
+      "capacity": 20,
+      "fleet": 2,
+      "cost_eur": 10
+    }
+  ],
+  "demand": [
+    {
+      "id": "desk-client",
+      "buffer": "desk-packed",
+      "daily": 8
+    },
+    {
+      "id": "shelf-client",
+      "buffer": "shelf-packed",
+      "daily": 4
+    }
+  ],
+  "geometry": {
+    "wood": {
+      "assets": [
+        {
+          "id": "asset-cut-board",
+          "type": "cnc",
+          "name": "cut-board",
+          "x": -24,
+          "z": -13,
+          "yaw": 0,
+          "params": {
+            "width": 3.2,
+            "depth": 2.6,
+            "height": 2.65,
+            "cycle_s": 22,
+            "door_open": 0.12
+          }
+        },
+        {
+          "id": "asset-edge-finish",
+          "type": "conveyor",
+          "name": "edge-finish",
+          "x": -9,
+          "z": -13,
+          "yaw": 0,
+          "params": {
+            "length": 5.4,
+            "width": 1.1,
+            "speed_mps": 0.55,
+            "direction": 1,
+            "roller_pitch": 0.25
+          }
+        }
+      ],
+      "bindings": {
+        "cut-board": "asset-cut-board",
+        "edge-finish": "asset-edge-finish"
+      }
+    },
+    "metal": {
+      "assets": [
+        {
+          "id": "asset-cut-steel",
+          "type": "cnc",
+          "name": "cut-steel",
+          "x": -24,
+          "z": -13,
+          "yaw": 0,
+          "params": {
+            "width": 3.2,
+            "depth": 2.6,
+            "height": 2.65,
+            "cycle_s": 22,
+            "door_open": 0.12
+          }
+        },
+        {
+          "id": "asset-form-frame",
+          "type": "press_brake",
+          "name": "form-frame",
+          "x": -9,
+          "z": -13,
+          "yaw": 0,
+          "params": {
+            "width": 4,
+            "depth": 2.35,
+            "height": 2.6,
+            "stroke_mm": 275
+          }
+        },
+        {
+          "id": "asset-coat-frame",
+          "type": "robot_heavy",
+          "name": "coat-frame",
+          "x": 11,
+          "z": 6,
+          "yaw": 0,
+          "params": {
+            "reach_m": 3.5,
+            "payload_kg": 785,
+            "cage_size_m": 8,
+            "gate_state": 0
+          }
+        }
+      ],
+      "bindings": {
+        "cut-steel": "asset-cut-steel",
+        "form-frame": "asset-form-frame",
+        "coat-frame": "asset-coat-frame"
+      }
+    },
+    "assembly": {
+      "assets": [
+        {
+          "id": "asset-assemble-desk",
+          "type": "cobot",
+          "name": "assemble-desk",
+          "x": -21,
+          "z": -14,
+          "yaw": 0,
+          "params": {
+            "reach_m": 1.75,
+            "speed_pct": 55,
+            "payload_kg": 5,
+            "base_height": 0.55
+          }
+        },
+        {
+          "id": "asset-assemble-shelf",
+          "type": "cobot",
+          "name": "assemble-shelf",
+          "x": -9,
+          "z": -14,
+          "yaw": 0,
+          "params": {
+            "reach_m": 1.75,
+            "speed_pct": 55,
+            "payload_kg": 5,
+            "base_height": 0.55
+          }
+        },
+        {
+          "id": "asset-pack-desk",
+          "type": "packager",
+          "name": "pack-desk",
+          "x": -21,
+          "z": 6,
+          "yaw": 0,
+          "params": {
+            "cycle_s": 9,
+            "carton_width": 0.7,
+            "seal_delay_s": 2
+          }
+        },
+        {
+          "id": "asset-pack-shelf",
+          "type": "packager",
+          "name": "pack-shelf",
+          "x": -9,
+          "z": 6,
+          "yaw": 0,
+          "params": {
+            "cycle_s": 9,
+            "carton_width": 0.7,
+            "seal_delay_s": 2
+          }
+        },
+        {
+          "id": "custom_mesh",
+          "name": "fixture",
+          "type": "custom_mesh",
+          "x": 15,
+          "z": 10,
+          "yaw": 0,
+          "params": {
+            "width": 2,
+            "height": 1,
+            "depth": 1
+          },
+          "mesh": {
+            "vertices": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "triangles": [
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                0,
+                1,
+                3
+              ],
+              [
+                0,
+                2,
+                3
+              ],
+              [
+                1,
+                2,
+                3
+              ]
+            ]
+          }
+        }
+      ],
+      "bindings": {
+        "assemble-desk": "asset-assemble-desk",
+        "assemble-shelf": "asset-assemble-shelf",
+        "pack-desk": "asset-pack-desk",
+        "pack-shelf": "asset-pack-shelf"
+      }
+    }
+  }
+}

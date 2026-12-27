@@ -1,0 +1,48 @@
+{
+  "stock_mm": [
+    180,
+    120,
+    20
+  ],
+  "safe_z_mm": 12,
+  "features": [
+    {
+      "type": "face",
+      "x_mm": 20,
+      "y_mm": 18,
+      "width_mm": 138,
+      "height_mm": 94,
+      "depth_mm": 0.5
+    },
+    {
+      "type": "pocket",
+      "x_mm": 40,
+      "y_mm": 33,
+      "width_mm": 58,
+      "height_mm": 45,
+      "depth_mm": 5
+    },
+    {
+      "type": "hole",
+      "x_mm": 121,
+      "y_mm": 87,
+      "diameter_mm": 5,
+      "depth_mm": 8
+    },
+    {
+      "type": "hole",
+      "x_mm": 143,
+      "y_mm": 33,
+      "diameter_mm": 5,
+      "depth_mm": 8
+    },
+    {
+      "type": "contour",
+      "x_mm": 27,
+      "y_mm": 23,
+      "width_mm": 129,
+      "height_mm": 78,
+      "depth_mm": 5
+    }
+  ]
+}

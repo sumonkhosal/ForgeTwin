@@ -1,0 +1,231 @@
+{
+  "tree": {
+    "part": "finished",
+    "qty": 1,
+    "stage": "Q10",
+    "children": [
+      {
+        "part": "untested",
+        "qty": 1,
+        "stage": "C50",
+        "children": [
+          {
+            "part": "married",
+            "qty": 1,
+            "stage": "C40",
+            "children": [
+              {
+                "part": "rolling_chassis",
+                "qty": 1,
+                "stage": "C20",
+                "children": [
+                  {
+                    "part": "platform",
+                    "qty": 1,
+                    "stage": "C10",
+                    "children": [
+                      {
+                        "part": "pans",
+                        "qty": 1,
+                        "stage": "P20",
+                        "children": [
+                          {
+                            "part": "pan_steel",
+                            "qty": 1,
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "part": "engines",
+                    "qty": 1,
+                    "stage": "E30",
+                    "children": [
+                      {
+                        "part": "longblock",
+                        "qty": 1,
+                        "stage": "E20",
+                        "children": [
+                          {
+                            "part": "case",
+                            "qty": 1,
+                            "stage": "E10",
+                            "children": [
+                              {
+                                "part": "castings",
+                                "qty": 1,
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "part": "engine_parts",
+                            "qty": 1,
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "part": "gearboxes",
+                    "qty": 1,
+                    "stage": "G30",
+                    "children": [
+                      {
+                        "part": "housing",
+                        "qty": 1,
+                        "stage": "G10",
+                        "children": [
+                          {
+                            "part": "gear_castings",
+                            "qty": 1,
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "part": "gearset",
+                        "qty": 1,
+                        "stage": "G20",
+                        "children": [
+                          {
+                            "part": "gear_steel",
+                            "qty": 1,
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "part": "bearings",
+                        "qty": 1,
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "part": "axles",
+                    "qty": 1,
+                    "stage": "A20",
+                    "children": [
+                      {
+                        "part": "beam",
+                        "qty": 1,
+                        "stage": "A10",
+                        "children": [
+                          {
+                            "part": "axle_steel",
+                            "qty": 1,
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "part": "brake_kit",
+                        "qty": 1,
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "part": "wheel_kit",
+                    "qty": 1,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "part": "trimmed_shell",
+                "qty": 1,
+                "stage": "C30",
+                "children": [
+                  {
+                    "part": "painted_shell",
+                    "qty": 1,
+                    "stage": "T30",
+                    "children": [
+                      {
+                        "part": "coated",
+                        "qty": 1,
+                        "stage": "T20",
+                        "children": [
+                          {
+                            "part": "prepared",
+                            "qty": 1,
+                            "stage": "T10",
+                            "children": [
+                              {
+                                "part": "bare_shell",
+                                "qty": 1,
+                                "stage": "B20",
+                                "children": [
+                                  {
+                                    "part": "subshell",
+                                    "qty": 1,
+                                    "stage": "B10",
+                                    "children": [
+                                      {
+                                        "part": "panels",
+                                        "qty": 1,
+                                        "stage": "P10",
+                                        "children": [
+                                          {
+                                            "part": "body_steel",
+                                            "qty": 1,
+                                            "children": []
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "part": "paint_chem",
+                                "qty": 1,
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "part": "trim_kit",
+                    "qty": 1,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "part": "final_kit",
+            "qty": 1,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "purchased_kits_per_car": {
+    "pan_steel": 1,
+    "castings": 1,
+    "engine_parts": 1,
+    "gear_castings": 1,
+    "gear_steel": 1,
+    "bearings": 1,
+    "axle_steel": 1,
+    "brake_kit": 1,
+    "wheel_kit": 1,
+    "body_steel": 1,
+    "paint_chem": 1,
+    "trim_kit": 1,
+    "final_kit": 1
+  },
+  "nominal_purchased_cost_eur": 2458,
+  "scope": "Nominal kit-level BOM without yield, scrap or replacements"
+}

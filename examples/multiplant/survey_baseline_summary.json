@@ -1,0 +1,35 @@
+{
+  "ordered": 336,
+  "delivered": 309,
+  "backlog": 27,
+  "unallocated": 6,
+  "allocated_in_flight": 21,
+  "made": 337,
+  "scrap": 3,
+  "rework": 17,
+  "mean_delivered_lead_h": 108.88673139158576,
+  "energy_kwh": 42667.16666666678,
+  "busy_labor_h": 3199.8333333333335,
+  "cost": {
+    "transport_eur": 80760,
+    "purchased_eur": 648275,
+    "opening_stock_eur": 270900,
+    "labor_eur": 111994.16666666667,
+    "energy_eur": 8106.761666666688,
+    "total_modeled_eur": 1120035.9283333335
+  },
+  "identity_balance_errors": {},
+  "token_balance": {
+    "created": 8128,
+    "consumed": 6939,
+    "live": 1189
+  },
+  "orders_by_channel": {
+    "EU": 252,
+    "PE": 84
+  },
+  "delivered_by_channel": {
+    "EU": 234,
+    "PE": 75
+  }
+}

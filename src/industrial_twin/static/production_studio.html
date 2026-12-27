@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ForgeTwin Production Studio · Robot & CAD/CAM</title><link rel="stylesheet" href="/production_studio.css"><link rel="stylesheet" href="/navigation_v050.css"><link rel="stylesheet" href="/industrial_theme_v066.css">
+</head>
+<body>
+<header class="header"><span class="brand">FT</span><strong>FORGETWIN</strong><span class="bar-desc">PRODUCTION STUDIO / V0.15 · LOCAL ENGINEERING</span><span class="environment">● SIMULATION / NO MACHINE CONTROL</span></header>
+<nav class="navbar" aria-label="Factory modules"><a href="/workbench">HOME</a><a href="/world3d">3D FACTORY</a><a href="/production-studio" class="active">ROBOT + CAD SETUP</a><a href="/robotpaths">ADVANCED PATHS</a><a href="/manufacturing">CNC + GANTRY</a><a href="/analytics-studio">ML ANALYTICS</a><a href="/fries">FOODWORKS</a><a href="/">DASHBOARD</a></nav>
+<div class="pageheading"><div><div class="breadcrumbs">PROJECT / HALL 01 / ENGINEERING / WORKCELL SETUP</div><h1>Production Engineering Studio</h1><p>Visible robot base and TCP points · conservative obstacle checks · CAD-assisted milling setup</p></div><div class="modeflag">REFERENCE MODELS · REVIEW REQUIRED</div></div>
+<div class="tabs" role="tablist"><button class="active" id="tab-robot" data-tab="robot" role="tab">01 · ROBOT SETUP & COLLISION</button><button id="tab-cam" data-tab="cam" role="tab">02 · CAD → CAM ASSISTANT</button><button id="tab-factory" data-tab="factory" role="tab">03 · FACTORY MACHINES</button></div>
+<main id="panel-robot" class="panel" role="tabpanel">
+  <aside class="params">
+    <h2>Robot and station</h2>
+    <label for="model">Model / payload class</label><select id="model"><option value="ur5e">UR5e · DH position-only</option><option value="ur10e" selected>UR10e · DH position-only</option><option value="ur16e">UR16e · DH position-only</option><option value="kr120_ref">Heavy 120 kg · fenced cell*</option><option value="m900_ref">Heavy 280 kg · fenced cell*</option></select>
+    <div id="modelInfo" class="data-note">Robot data loading…</div>
+    <h3>1. Set ROBOT BASE (B)</h3><p class="small">Fixed to the floor. World X/Y are horizontal, Z is vertical. Units: metres. These are not joint angles.</p>
+    <div class="cols3"><label>X<input type="number" id="bx" step="0.05" value="0"></label><label>Y<input type="number" id="by" step="0.05" value="0"></label><label>Z<input type="number" id="bz" step="0.05" value="0"></label></div>
+    <label>Base rotation (degrees)<input id="yaw" type="number" value="0" min="-360" max="360" step="5"></label>
+    <h3>2. Put the TOOL CENTER POINT (TCP)</h3><p class="small">Enter target coordinates, or drag the green target in the top/side drawings.</p>
+    <div class="cols3"><label>X<input type="number" id="tx" step="0.05" value="-0.621"></label><label>Y<input type="number" id="ty" step="0.05" value="-0.694"></label><label>Z<input type="number" id="tz" step="0.05" value="0.379"></label></div>
+    <h3>3. Robot load and clearance</h3><div class="cols2"><label>Payload [kg]<input id="payload" type="number" value="2" min="0" step=".5"></label><label>Clearance [m]<input id="clearance" type="number" value=".09" min=".01" max=".4" step=".01"></label></div>
+    <div class="checkboxline"><input type="checkbox" id="cage"><label for="cage">Show fenced reference cell</label></div>
+    <div class="checkboxline"><input type="checkbox" id="gate" checked><label for="gate">Virtual access gate CLOSED</label></div>
+    <label>Cell side length [m]<input id="cageSize" type="number" value="6.5" min="3" max="12" step=".5"></label>
+    <h3>4. Add collision obstacles</h3><p class="small">Axis-aligned boxes. Coordinates use the same world origin as the robot base.</p>
+    <div id="obstacles" class="obstacles"></div><button id="addObstacle" class="secondary" type="button">+ Add obstacle box</button>
+    <div class="actions"><button id="calculate" class="primary">CALCULATE PATHS</button><button id="applyFactory" class="secondary">PLACE / PLAY IN 3D FACTORY</button></div>
+    <div class="caution">*Heavy robots use a generic three-axis linkage and sample collision proxy, NOT KUKA/FANUC 6-axis kinematics. Cage and gate are visuals, not functional safety.</div>
+  </aside>
+  <section class="charts"><div class="figure-header"><b>Coordinate & robot setup diagram</b><div class="legend"><span class="orange">■ B base</span><span class="green">● TCP target</span><span class="red">■ Obstacle</span><span class="blue">━ Selected trajectory</span></div></div>
+    <div class="two-views"><div class="view"><div class="viewcap">TOP VIEW · WORLD X/Y (drag target)</div><canvas id="top" width="660" height="460" aria-label="Top view of virtual robot base, target, obstacles and route"></canvas></div><div class="view"><div class="viewcap">SIDE VIEW · X/Z (drag target height)</div><canvas id="side" width="660" height="460" aria-label="Side view of robot arm and workspace"></canvas></div></div>
+    <div class="figure-header"><b>Collision analysis & trajectory candidates</b><span id="resultStatus" class="pill">NOT CALCULATED</span></div>
+    <div id="robotMessage" class="message">Click CALCULATE PATHS to check base, target, reach, virtual obstacles and candidate routes.</div>
+    <div class="metrics"><div><span>Reach</span><strong id="outReach">—</strong></div><div><span>Payload limit</span><strong id="outLoad">—</strong></div><div><span>Suggested route</span><strong id="outRoute">—</strong></div><div><span>Est. motion</span><strong id="outDuration">—</strong></div></div>
+    <div class="tablewrap"><table><thead><tr><th>Candidate</th><th>Result</th><th>Estimated time</th><th>Distance</th></tr></thead><tbody id="candidates"></tbody></table></div>
+    <div class="player"><button id="play">▶ PLAY</button><input type="range" id="time" min="0" max="100" value="0" aria-label="Trajectory playback position"><span id="timeLabel">0%</span><button id="saveRobot" class="secondary">EXPORT STUDY JSON</button></div>
+    <div class="footnote">SIMULATION ONLY · Position-only planning and approximate sampled collision detection. Not collision certification, calibrated reachability, or an industrial robot program.</div>
+  </section>
+</main>
+<main id="panel-cam" class="panel hidden" role="tabpanel"><aside class="params"><h2>CAD-to-CAM assistant</h2><p class="small">Start with the machined part, not a machine assembly. STEP solids allow conservative cylindrical-hole suggestions when the optional OpenCascade engine is installed.</p>
+    <label for="cadFile">1. Load STEP or STL part</label><input id="cadFile" type="file" accept=".step,.stp,.stl"><button id="examplePart" class="secondary">LOAD INCLUDED EXAMPLE PLATE</button>
+    <button id="inspectCAD" class="primary">ANALYZE CAD GEOMETRY</button>
+    <div id="cadStatus" class="message">Choose a part. STEP analysis is limited to small, prismatic, axis-aligned parts.</div>
+    <h3>2. Review suggested operations</h3><div id="features" class="features">No detected features yet.</div>
+    <div class="checkboxline"><input type="checkbox" id="review"><label for="review">I reviewed the part orientation, tool positions, and stock/fixture assumptions.</label></div>
+    <div class="actions"><button id="previewCAM" class="primary" disabled>GENERATE SIMULATION PREVIEW</button><button id="sendCam" class="secondary" disabled>OPEN ADVANCED CAM STUDIO</button></div>
+    <div class="caution">NO AUTOMATIC MACHINE EXECUTION. Generated NC is an illustrative RS274 subset: not posted for any actual controller. Use a validated FreeCAD CAM setup, machine postprocessor, fixture model, and independent verification for real manufacturing.</div>
+  </aside><section class="charts"><div class="figure-header"><b>Geometry analysis and toolpath</b><span class="pill">CAD SOURCE: USER FILE</span></div>
+    <div class="two-views"><div class="view"><div class="viewcap">PART ENVELOPE / HOLE CANDIDATES</div><canvas id="cadCanvas" width="650" height="460"></canvas></div><div class="view"><div class="viewcap">SIMULATION TOOLPATH / PLAN VIEW</div><canvas id="pathCanvas" width="650" height="460"></canvas></div></div>
+    <div class="metrics"><div><span>Geometry</span><strong id="cadGeom">—</strong></div><div><span>Candidate holes</span><strong id="cadHoles">—</strong></div><div><span>Operations</span><strong id="camOps">—</strong></div><div><span>Estimated cycle</span><strong id="camTime">—</strong></div></div>
+    <div class="figure-header"><b>G-code preview · simulation only</b><button id="saveGcode" class="secondary" disabled>DOWNLOAD UNVERIFIED .NGC</button></div>
+    <pre id="gcode">No toolpath has been generated.</pre>
+  </section></main>
+<main id="panel-factory" class="panel hidden"><section class="full"><h2>Factory modules integrated in v0.15</h2><p>Add the press brake, column drill, or fenced industrial robot as equipment blocks in the existing 3D Factory. Click the model to inspect and edit its parameters. Reference models remain non-OEM approximations.</p>
+  <div class="machinecards"><article><div class="thumb">▣</div><b>CNC Biegemaschine</b><p>Reference press brake with detailed frame, ram, tools and backgauge. STEP / GLB included.</p><a href="/world3d">OPEN FACTORY →</a></article><article><div class="thumb">◉</div><b>Säulenbohrmaschine</b><p>Column drilling machine with spindle, quill, table and guards. STEP / GLB included.</p><a href="/world3d">OPEN FACTORY →</a></article><article><div class="thumb">⬡</div><b>120 kg Fenced Robot Cell</b><p>New original 114-part GLB visual robot cell, gate and fenced perimeter. NOT certified safeguarding.</p><a href="/world3d">OPEN FACTORY →</a></article></div>
+  <div class="links"><a href="/world3d">3D FACTORY + CAD</a><a href="/robotpaths">ADVANCED ROBOTICS</a><a href="/manufacturing">CNC TOOLS + GANTRY</a><a href="/analytics-studio">KNIME-STYLE ANALYTICS</a><a href="/fries">FOODWORKS</a></div></section></main>
+<footer>FORGETWIN ENGINEERING RESEARCH · LOCAL / SIMULATED · NO SAFETY OR PHYSICAL CONTROL VALIDATION</footer>
+<script src="/production_studio.js" defer></script><a href="/motion-studio" style="position:fixed;right:12px;bottom:12px;z-index:30;background:var(--ft-panel);color:var(--ft-text);border:1px solid var(--ft-line);padding:10px 13px;font:600 12px Arial,sans-serif;text-decoration:none;">MOTION / TIMING STUDIO →</a><script src="/navigation_v050.js" defer></script><script src="/industrial_interaction_v066.js"></script></body></html>

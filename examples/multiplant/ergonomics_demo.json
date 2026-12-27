@@ -1,0 +1,36 @@
+{
+  "workstations": [
+    {
+      "worker": {
+        "worker_id": "sample-standing-01",
+        "height_m": 1.74,
+        "posture": "standing",
+        "station_id": "workbench_manual"
+      },
+      "task": {
+        "task_id": "hand-assembly",
+        "surface_height_m": 1.05,
+        "horizontal_reach_m": 0.32,
+        "load_kg": 0.5,
+        "repetitions_per_minute": 4,
+        "shift_duration_h": 4
+      }
+    },
+    {
+      "worker": {
+        "worker_id": "sample-seated-02",
+        "height_m": 1.63,
+        "posture": "seated",
+        "station_id": "inspection_bench"
+      },
+      "task": {
+        "task_id": "inspection",
+        "surface_height_m": 0.74,
+        "horizontal_reach_m": 0.51,
+        "load_kg": 0.5,
+        "repetitions_per_minute": 18,
+        "shift_duration_h": 5
+      }
+    }
+  ]
+}

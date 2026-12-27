@@ -1,0 +1,62 @@
+{
+  "schema": "forgetwin-v300-showcase-manifest-1",
+  "examples": [
+    {
+      "file": "Classic1600_Complete_v300.json",
+      "ordered": 1344,
+      "delivered": 1033,
+      "backlog": 311,
+      "conveyors": 12,
+      "robots": 19,
+      "worker_travel_trips": 15548,
+      "ledger_errors": 0,
+      "genealogy_errors": 0
+    },
+    {
+      "file": "SurveyUAV_Complete_v300.json",
+      "ordered": 336,
+      "delivered": 334,
+      "backlog": 2,
+      "conveyors": 7,
+      "robots": 13,
+      "worker_travel_trips": 2,
+      "ledger_errors": 0,
+      "genealogy_errors": 0
+    },
+    {
+      "file": "PulseForge_Complete_v300.json",
+      "ordered": 700,
+      "delivered": 700,
+      "backlog": 0,
+      "conveyors": 4,
+      "robots": 9,
+      "worker_travel_trips": 31,
+      "ledger_errors": 0,
+      "genealogy_errors": 0
+    },
+    {
+      "file": "PulseForge_Handling_Complete_v300.json",
+      "ordered": 700,
+      "delivered": 700,
+      "backlog": 0,
+      "conveyors": 4,
+      "robots": 10,
+      "worker_travel_trips": 31,
+      "ledger_errors": 0,
+      "genealogy_errors": 0
+    },
+    {
+      "file": "Compact_Baseline_v300.json",
+      "delivered": 287,
+      "ledger_errors": 0,
+      "genealogy_errors": 0
+    },
+    {
+      "file": "Compact_Conveyor_v300.json",
+      "delivered": 178,
+      "ledger_errors": 0,
+      "genealogy_errors": 0
+    }
+  ],
+  "notice": "Planned simulation-only demonstrations with robots, moving/working rosters, and conveyors."
+}

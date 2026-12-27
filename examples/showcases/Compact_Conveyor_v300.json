@@ -1,0 +1,148 @@
+{
+  "schema": "forgetwin-universal-project-1",
+  "name": "ForgeTwin 3.0 conveyor demonstration",
+  "days": 1,
+  "seed": 42,
+  "electricity_eur_kwh": 0.2,
+  "labor_eur_hour": 30,
+  "plants": [
+    {
+      "id": "P",
+      "name": "Conveyor test hall",
+      "workers": 4,
+      "shift_hours": 24,
+      "width": 30,
+      "depth": 20
+    }
+  ],
+  "materials": [
+    {
+      "id": "raw",
+      "name": "Feedstock"
+    },
+    {
+      "id": "part",
+      "name": "Part"
+    },
+    {
+      "id": "final",
+      "name": "Finished unit"
+    }
+  ],
+  "buffers": [
+    {
+      "id": "input",
+      "plant": "P",
+      "material": "raw",
+      "capacity": 500,
+      "initial": 400
+    },
+    {
+      "id": "upstream",
+      "plant": "P",
+      "material": "part",
+      "capacity": 500,
+      "initial": 0
+    },
+    {
+      "id": "downstream",
+      "plant": "P",
+      "material": "part",
+      "capacity": 500,
+      "initial": 0
+    },
+    {
+      "id": "output",
+      "plant": "P",
+      "material": "final",
+      "capacity": 500,
+      "initial": 0
+    }
+  ],
+  "stations": [
+    {
+      "id": "A",
+      "name": "A",
+      "plant": "P",
+      "kind": "assembly",
+      "inputs": {
+        "input": 1
+      },
+      "output": "upstream",
+      "minutes": 5,
+      "positions": 1,
+      "workers": 1,
+      "kw": 1.0,
+      "continuous": true,
+      "reject_pct": 0.0,
+      "reject_to": "",
+      "x": 2,
+      "z": 2,
+      "width": 3,
+      "depth": 3,
+      "height": 2
+    },
+    {
+      "id": "B",
+      "name": "B",
+      "plant": "P",
+      "kind": "assembly",
+      "inputs": {
+        "downstream": 1
+      },
+      "output": "output",
+      "minutes": 5,
+      "positions": 1,
+      "workers": 1,
+      "kw": 1.0,
+      "continuous": true,
+      "reject_pct": 0.0,
+      "reject_to": "",
+      "x": 12,
+      "z": 2,
+      "width": 3,
+      "depth": 3,
+      "height": 2
+    }
+  ],
+  "suppliers": [],
+  "routes": [],
+  "demand": [
+    {
+      "id": "D",
+      "buffer": "output",
+      "daily": 400
+    }
+  ],
+  "traceability": true,
+  "detail_playback": true,
+  "conveyor_lines": [
+    {
+      "id": "BELT_A_B",
+      "plant": "P",
+      "source": "upstream",
+      "destination": "downstream",
+      "waypoints": [
+        [
+          -10,
+          -4
+        ],
+        [
+          -2,
+          -4
+        ],
+        [
+          2,
+          -4
+        ]
+      ],
+      "speed_m_min": 2,
+      "load_min": 1,
+      "unload_min": 1,
+      "capacity_units": 1,
+      "batch_units": 1,
+      "interval_min": 1,
+      "assumption": "Educational belt speed, batch and duration assumptions only."
+    }
+  ]
+}

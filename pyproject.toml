@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "industrial-twin-pilot"
+version = "3.0.0"
+description = "Offline multi-plant factory simulator, 3D layout planner, robot workcell studio, and CAM workbench"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{name = "Sumon Khosal"}]
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pillow>=10.0"]
+cad = ["numpy>=1.26", "trimesh>=4.0", "shapely>=2.0", "cadquery>=2.5"]
+
+[project.scripts]
+forgetwin = "industrial_twin.__main__:main"
+industrial-twin = "industrial_twin.__main__:main"
+
+[tool.setuptools.package-data]
+industrial_twin = ["static/*.html", "static/*.css", "static/*.js", "static/*.json", "static/*.png"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>ForgeTwin · Robot Validation Studio v0.35</title><link rel="stylesheet" href="/robot_validation_v035.css"><link rel="stylesheet" href="/navigation_v050.css"><link rel="stylesheet" href="/industrial_theme_v066.css">
+</head>
+<body>
+<div class="ft-app">
+  <header class="app-titlebar">
+    <div class="product-sign"><div class="product-icon">F<span>⌁</span></div><div><b>ForgeTwin</b><span class="product-edition">ROBOTICS STUDIO</span></div><i class="product-version">v0.35</i></div>
+    <nav class="app-menu" aria-label="Application sections"><a class="nav-current" href="/robot-validation">Robot Studio</a><a href="/robot-studio">Legacy editor</a><a href="/gantry-optimizer">Gantry</a><a href="/robot-manufacturing">CAM → Robot</a><a href="/manufacturing">CAM</a><a href="/workbench">Workbench</a></nav>
+    <div class="app-license"><span class="online-dot"></span> LOCAL SIMULATION <span class="app-menu-arrow">▾</span></div>
+  </header>
+  <div class="toolbar" role="toolbar" aria-label="Robot program actions">
+    <div class="tool-group"><span class="tool-label">STATION</span><div class="tool-actions"><button id="btnNew" title="Load the sample station">◫ <span>New</span></button><button id="btnLoad" title="Open a locally saved station">▤ <span>Open</span></button><button id="btnSave" title="Save station to the local library">▣ <span>Save</span></button><button id="btnExport" title="Download validation evidence as JSON">⇩ <span>Report</span></button></div></div>
+    <div class="tool-group"><span class="tool-label">PROGRAM</span><div class="tool-actions"><button id="btnAddJ">+ <span>MoveJ</span></button><button id="btnAddL">+ <span>MoveL</span></button><button id="btnAddWait">+ <span>Wait</span></button><button id="btnGenerate">⌁ <span>Generate</span></button></div></div>
+    <div class="tool-group"><span class="tool-label">SIMULATION</span><div class="tool-actions"><button id="btnPlay">▶ <span>Play</span></button><button id="btnStep">⤏ <span>Step</span></button><button id="btnFit">⌗ <span>Fit</span></button><button id="btnView">◧ <span>Top / Iso</span></button></div></div>
+    <div class="tool-group tool-validation"><span class="tool-label">REVIEW &amp; VALIDATE</span><div class="tool-actions"><button id="btnFixture">▣ <span>Fixture demo</span></button><button class="tool-primary" id="btnValidate">◇ <span>Validate program</span></button></div></div>
+    <div class="toolbar-status"><span class="small-pulse"></span><div><b id="headerState">NOT VALIDATED</b><small>Reference model · non-production</small></div></div>
+  </div>
+  <main class="workspace">
+    <aside class="panel station-pane"><div class="panel-header"><span>STATION EXPLORER</span><button id="btnCollapseTree" title="Collapse or expand the station tree">⌄</button></div>
+      <div class="station-head"><span class="folder-icon">▰</span><div><strong id="stationTitle">New Robot Station</strong><small>Reference workcell / 6D program</small></div><span class="tree-chevron">⌄</span></div>
+      <div class="station-structure" id="treeStruct">
+        <div class="tree-static"><span class="branch">├─</span><span class="tree-mark robotmark">⬡</span><span id="modelTree">UR10e class</span><span class="tree-tag">6 axis</span></div>
+        <div class="tree-static nested"><span class="branch">│ ├─</span><span class="tree-mark toolmark">⌁</span>Tool / TCP</div>
+        <div class="tree-static nested"><span class="branch">│ └─</span><span class="tree-mark">⦿</span>Robot base</div>
+        <div class="tree-static"><span class="branch">├─</span><span class="tree-mark">▦</span>Workpiece frame</div>
+        <div class="tree-static"><span class="branch">├─</span><span class="tree-mark warnmark">▣</span>Scene fixtures <span id="fixtureCount" class="tree-tag">0</span></div>
+        <div class="tree-static tree-program"><span class="branch">└─</span><span class="tree-mark programmark">▤</span>MainProgram <span id="instructionCount" class="tree-tag">4</span></div>
+        <div id="instructionTree" class="instruction-tree" role="listbox" aria-label="Program instructions"></div>
+      </div>
+      <div class="navigator-foot"><button id="btnUp" title="Move instruction up">↑</button><button id="btnDown" title="Move instruction down">↓</button><button id="btnDelete" title="Remove selected instruction">×</button><span>Select an instruction to edit</span></div>
+      <div class="pane-minihead"><span>WORKCELL SETUP</span><span>⌄</span></div>
+      <div class="setup-block"><label for="modelSelect">Robot model</label><select id="modelSelect"><option value="ur5e">UR5e class</option><option value="ur10e" selected>UR10e class</option><option value="ur16e">UR16e class</option></select><label for="sceneMargin">Clearance margin, mm</label><input type="number" id="sceneMargin" min="0" max="150" step="1" value="10"><div class="setup-small">Analytical DH robot + sampled proxy geometry. Imported meshes are not certified collision solids.</div></div>
+      <div class="pane-minihead"><span>SAVED STATIONS</span><button id="btnRefresh">↻</button></div><div id="stationLibrary" class="station-library"><span>Open to browse local stations</span></div>
+    </aside>
+    <section class="center-pane">
+      <div class="viewport-head"><div><strong>3D SIMULATION</strong><span class="viewport-sub">Station / Robot Base / World</span></div><div class="viewport-tools"><span class="chip ghost">ISOMETRIC</span><span class="chip geometry">PROXY GEOMETRY</span><button id="btnShowPath" title="Show or hide trajectory">⌁ Path</button></div></div>
+      <div class="viewport-stage" id="canvasWrap"><canvas id="robotCanvas" aria-label="Interactive isometric robot cell simulation"></canvas><div class="viewport-watermark"><b>FORGETWIN</b><span>ROBOT DIGITAL TWIN</span></div><div class="viewport-hint">Drag to orbit <span>·</span> Wheel to zoom <span>·</span> Click a target in the navigator</div><div class="view-gizmo"><i>Z</i><span class="gizmo-cross"><b class="gx">X</b><b class="gy">Y</b></span></div><div class="vp-summary"><span>TCP</span><strong id="tcpCoords">— / — / —</strong><span id="vpSample">t = 0.00 s</span></div></div>
+      <div class="playback-bar"><button id="btnHome" title="Jump to beginning">◀|</button><button id="btnPlayBottom" class="play-main" title="Play/pause">▶</button><button id="btnNext" title="Next program instruction">|▶</button><span class="timeline-time" id="timeNow">00:00.00</span><input id="timeSeek" type="range" min="0" max="1000" value="0" aria-label="Simulation position"><span class="timeline-time" id="timeTotal">00:00.00</span><select id="speedSelect" title="Playback speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select></div>
+      <div class="instruction-timeline" id="instructionTimeline" aria-label="Instruction timeline"></div>
+    </section>
+    <aside class="panel property-pane"><div class="panel-header"><span>PROPERTIES &amp; VALIDATION</span><span class="panel-menu">⋯</span></div>
+      <div class="property-tabs"><button data-inspector="target" class="active">Target</button><button data-inspector="station">Frames</button><button data-inspector="validation">Validation</button></div>
+      <div id="targetPanel" class="inspector-view active"><div class="inspector-hero"><span class="small-icon">⌖</span><div><small>SELECTED INSTRUCTION</small><strong id="selectedTitle">MoveJ</strong><small id="selectedType">Joint target</small></div></div><div id="targetFields"></div></div>
+      <div id="stationPanel" class="inspector-view"><div class="inspector-subtitle">REFERENCE FRAME</div><select id="framePick"><option value="base_frame">Robot Base</option><option value="work_frame">Workpiece</option><option value="tool_frame">Tool / TCP</option></select><div id="frameFields"></div><p class="disclaimer">Coordinate edits invalidate existing simulation evidence.</p></div>
+      <div id="validationPanel" class="inspector-view"><div class="inspector-subtitle">COLLISION SCENE</div><div id="sceneFields"></div><p class="disclaimer">Geometry is simplified, and all clearances are sampled. Validation is not a safety certificate.</p></div>
+      <div class="validation-drawer"><div class="drawer-heading">PROGRAM ANALYSIS <span>⌄</span></div><div class="analysis-state" id="analysisState"><span class="state-dot"></span><div><strong id="analysisStatus">Not evaluated</strong><small id="analysisReason">Select Validate program to run checks.</small></div></div><div class="metric-grid"><div><span>Cycle estimate</span><strong id="metricTime">—</strong></div><div><span>Min clearance</span><strong id="metricClearance">—</strong></div><div><span>Contact samples</span><strong id="metricContacts">—</strong></div><div><span>Singular samples</span><strong id="metricSingular">—</strong></div></div><div class="validation-warning">⚠ Simulation-only. No OEM or controller approval.</div></div>
+    </aside>
+  </main>
+  <section class="bottom-dock"><div class="dock-tabs"><button data-dock="problems" class="active">⚑ Problems <em id="problemBadge">0</em></button><button data-dock="instructions">▤ Instruction Analysis</button><button data-dock="console">▣ Simulation Log</button><span class="dock-spacer"></span><span class="dock-note" id="dockNote">No validation report</span></div>
+    <div id="problemsDock" class="dock-view active"><div id="problemList" class="problem-list"><div class="dock-empty">Run program validation to populate diagnostics. No machine instructions will be produced.</div></div></div>
+    <div id="instructionsDock" class="dock-view"><div id="instructionAnalysis" class="data-table"></div></div>
+    <div id="consoleDock" class="dock-view"><div id="logMessages" class="log-messages"></div></div>
+  </section>
+  <footer class="statusbar"><div><span class="status-indicator"></span><b id="statusLine">ForgeTwin Robot Studio ready</b><span class="status-foot">Simulation / Reference robot</span></div><div><span id="sampleCount">0 samples</span><span id="traceHash">Awaiting station fingerprint</span><strong>UNVERIFIED MACHINE PROGRAM</strong></div></footer>
+</div>
+<script src="/robot_validation_v035.js" defer></script><script src="/navigation_v050.js" defer></script><script src="/industrial_interaction_v066.js"></script></body></html>

@@ -1,0 +1,23 @@
+{
+  "schema": "forgetwin-civil-inspection-network-1",
+  "days": 56,
+  "demand_per_day": 6,
+  "export_pct": 25,
+  "seed": 42,
+  "shift_hours": 16,
+  "initial_kits": 180,
+  "reorder_point": 150,
+  "reorder_target": 210,
+  "buffer_multiplier": 1.0,
+  "labor_multiplier": 1.0,
+  "cycle_multiplier": {},
+  "route_multiplier": {},
+  "outages": [],
+  "quality_fail_pct": 4.0,
+  "retest_fail_pct": 10.0,
+  "airframe_reject_pct": 1.0,
+  "electricity_eur_kwh": 0.19,
+  "labor_eur_hour": 35.0,
+  "planning_mode": "demand",
+  "finished_target": 12
+}

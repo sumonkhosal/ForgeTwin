@@ -1,0 +1,76 @@
+{
+  "base": {
+    "ordered": 1344,
+    "delivered": 785,
+    "backlog": 559,
+    "unallocated": 373,
+    "allocated_in_flight": 186,
+    "made": 1036,
+    "scrap": 12,
+    "rework": 31,
+    "mean_delivered_lead_h": 116.5263694267516,
+    "energy_kwh": 204358.149999999,
+    "busy_labor_h": 14291.166666666666,
+    "cost": {
+      "purchased_eur": 2950811,
+      "transport_eur": 182567,
+      "opening_stock_eur": 176976,
+      "labor_eur": 500190.8333333333,
+      "energy_eur": 38828.04849999981,
+      "total_modeled_eur": 3849372.8818333335
+    },
+    "identity_balance_errors": {},
+    "token_balance": {
+      "created": 42045,
+      "consumed": 39081,
+      "live": 2964
+    },
+    "orders_by_channel": {
+      "EU": 1008,
+      "PE": 336
+    },
+    "delivered_by_channel": {
+      "EU": 662,
+      "PE": 123
+    }
+  },
+  "scenario": {
+    "ordered": 1344,
+    "delivered": 640,
+    "backlog": 704,
+    "unallocated": 566,
+    "allocated_in_flight": 138,
+    "made": 804,
+    "scrap": 10,
+    "rework": 26,
+    "mean_delivered_lead_h": 182.324375,
+    "energy_kwh": 166206.91666666616,
+    "busy_labor_h": 11417.766666666666,
+    "cost": {
+      "purchased_eur": 2448515,
+      "transport_eur": 150740,
+      "opening_stock_eur": 176976,
+      "labor_eur": 399621.8333333333,
+      "energy_eur": 31579.314166666572,
+      "total_modeled_eur": 3207432.1475
+    },
+    "identity_balance_errors": {},
+    "token_balance": {
+      "created": 33903,
+      "consumed": 31198,
+      "live": 2705
+    },
+    "orders_by_channel": {
+      "EU": 1008,
+      "PE": 336
+    },
+    "delivered_by_channel": {
+      "EU": 530,
+      "PE": 110
+    }
+  },
+  "base_fingerprint": "79b93f03bae21d44c6f34ebcdd56f0f0116d63b0e27049ab61873bd99797ddfd",
+  "scenario_fingerprint": "f92d098dbfefeba814e8961d34eae19545eae7dc67ffd1a3d614cafa3eb2c411",
+  "delivered_delta": -145,
+  "scope": "Same horizon, demand, export share and seed; base uses default equipment, inventory, release policy and logistics assumptions."
+}

@@ -1,0 +1,187 @@
+{
+  "schema": "forgetwin-universal-project-1",
+  "name": "v2.15 two-station loading stress case",
+  "days": 1,
+  "seed": 42,
+  "electricity_eur_kwh": 0.2,
+  "labor_eur_hour": 30,
+  "plants": [
+    {
+      "id": "hall",
+      "name": "Shared dock hall",
+      "workers": 2,
+      "shift_hours": 24,
+      "width": 40,
+      "depth": 30
+    }
+  ],
+  "materials": [
+    {
+      "id": "raw",
+      "name": "raw"
+    },
+    {
+      "id": "product",
+      "name": "product"
+    }
+  ],
+  "buffers": [
+    {
+      "id": "raw",
+      "plant": "hall",
+      "material": "raw",
+      "capacity": 250,
+      "initial": 220
+    },
+    {
+      "id": "product",
+      "plant": "hall",
+      "material": "product",
+      "capacity": 250,
+      "initial": 0
+    }
+  ],
+  "stations": [
+    {
+      "id": "make-a",
+      "name": "New station",
+      "plant": "hall",
+      "kind": "bench",
+      "inputs": {
+        "raw": 1
+      },
+      "output": "product",
+      "minutes": 5,
+      "positions": 1,
+      "workers": 1,
+      "kw": 0,
+      "continuous": true,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 5,
+      "z": 5,
+      "width": 2,
+      "depth": 2,
+      "height": 2
+    },
+    {
+      "id": "make-b",
+      "name": "New station",
+      "plant": "hall",
+      "kind": "bench",
+      "inputs": {
+        "raw": 1
+      },
+      "output": "product",
+      "minutes": 5,
+      "positions": 1,
+      "workers": 1,
+      "kw": 0,
+      "continuous": true,
+      "reject_pct": 0,
+      "reject_to": "",
+      "x": 7,
+      "z": 5,
+      "width": 2,
+      "depth": 2,
+      "height": 2
+    }
+  ],
+  "suppliers": [],
+  "routes": [],
+  "demand": [
+    {
+      "id": "demand",
+      "buffer": "product",
+      "daily": 220
+    }
+  ],
+  "detail_playback": true,
+  "traceability": true,
+  "workcell_handoffs": {
+    "make-a": {
+      "schema": "forgetwin-workcell-handoff-v214-1",
+      "station": "make-a",
+      "plant": "hall",
+      "mode": "manual",
+      "load_min": 8,
+      "unload_min": 1,
+      "recipe_sha256": "02dd4e429bbab01632e9e73bfa946e1558f42716c9d9cd80ad9b7a723020b9cd",
+      "motion_review_sha256": null,
+      "assumption": "Synthetic staging coordinates and load windows; not measured or safety qualified.",
+      "review_sha256": "3c99f06b90e8ab52a81d53e63f5e3df435b475329d3e570b19600ea3de13bab6"
+    },
+    "make-b": {
+      "schema": "forgetwin-workcell-handoff-v214-1",
+      "station": "make-b",
+      "plant": "hall",
+      "mode": "manual",
+      "load_min": 8,
+      "unload_min": 1,
+      "recipe_sha256": "f09461c8759ed99ce31f14c43385a26154f82eeed5f101ef665bf523376a428e",
+      "motion_review_sha256": null,
+      "assumption": "Synthetic staging coordinates and load windows; not measured or safety qualified.",
+      "review_sha256": "a3c2cd8eb29a9e628544bfce6edf53c1937025a48de1aeb6c5cc596a1a1667b8"
+    }
+  },
+  "workcell_ports": {
+    "make-a": {
+      "schema": "forgetwin-spatial-handoff-v215-1",
+      "station": "make-a",
+      "plant": "hall",
+      "pickup_xy": [
+        -14.0,
+        -9.0
+      ],
+      "dropoff_xy": [
+        -14.0,
+        -9.0
+      ],
+      "shared_staging_id": "dock-01",
+      "geometry_sha256": "64a78e1f382695cf0270ef858d1348b61ba532255cc640394ae0c75e8ed2f456",
+      "handoff_sha256": "3c99f06b90e8ab52a81d53e63f5e3df435b475329d3e570b19600ea3de13bab6",
+      "assumption": "Synthetic staging coordinates and load windows; not measured or safety qualified.",
+      "review_sha256": "c1f98f48cf67bcaaf3ada72f60190786a572c0474b7016d75212d3fc5a9e59db"
+    },
+    "make-b": {
+      "schema": "forgetwin-spatial-handoff-v215-1",
+      "station": "make-b",
+      "plant": "hall",
+      "pickup_xy": [
+        -12.0,
+        -9.0
+      ],
+      "dropoff_xy": [
+        -12.0,
+        -9.0
+      ],
+      "shared_staging_id": "dock-01",
+      "geometry_sha256": "64a78e1f382695cf0270ef858d1348b61ba532255cc640394ae0c75e8ed2f456",
+      "handoff_sha256": "a3c2cd8eb29a9e628544bfce6edf53c1937025a48de1aeb6c5cc596a1a1667b8",
+      "assumption": "Synthetic staging coordinates and load windows; not measured or safety qualified.",
+      "review_sha256": "d68bebf126c85246d42a13e8c17c1c08a4409b33fbcae80aede7bc6142a37f9e"
+    }
+  },
+  "workcell_coordination": {
+    "make-a": {
+      "schema": "forgetwin-workcell-coordination-v216-1",
+      "station": "make-a",
+      "plant": "hall",
+      "mode": "shared_load_unload",
+      "port_review_sha256": "c1f98f48cf67bcaaf3ada72f60190786a572c0474b7016d75212d3fc5a9e59db",
+      "handoff_review_sha256": "3c99f06b90e8ab52a81d53e63f5e3df435b475329d3e570b19600ea3de13bab6",
+      "assumption": "Shared bidirectional staging is a synthetic time-resource assumption, not a safety interlock.",
+      "review_sha256": "63e387b651fb6fcbaae220f680d3a846e2c3a84efd357cf837219114517a8cf6"
+    },
+    "make-b": {
+      "schema": "forgetwin-workcell-coordination-v216-1",
+      "station": "make-b",
+      "plant": "hall",
+      "mode": "shared_load_unload",
+      "port_review_sha256": "d68bebf126c85246d42a13e8c17c1c08a4409b33fbcae80aede7bc6142a37f9e",
+      "handoff_review_sha256": "a3c2cd8eb29a9e628544bfce6edf53c1937025a48de1aeb6c5cc596a1a1667b8",
+      "assumption": "Shared bidirectional staging is a synthetic time-resource assumption, not a safety interlock.",
+      "review_sha256": "f8ae8470423e6db102cff02a91e46e86be72e479df3fb4c20e116399faad0887"
+    }
+  }
+}

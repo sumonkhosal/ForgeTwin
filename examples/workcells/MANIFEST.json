@@ -1,0 +1,80 @@
+{
+  "schema": "forgetwin-v217-example-manifest-1",
+  "warning": "Virtual planning assumptions; NOT physical sensor evidence, robot or CNC control, or verified industrial interlocks. Browser and Windows acceptance pending.",
+  "cases": [
+    {
+      "file": "Compact_v217_Bidirectional_Only.json",
+      "parent": "Compact_v216_Bidirectional_Dock.json",
+      "portable_mesh_packed": false,
+      "sequenced_stations": [],
+      "delivered": 159,
+      "accounting_errors": 0,
+      "genealogy_errors": 0,
+      "release_checks": 0,
+      "custody_events_recorded": 0,
+      "event_log_truncated": false,
+      "status": "synthetic/unverified"
+    },
+    {
+      "file": "Compact_v217_Virtual_Release_Gates.json",
+      "parent": "Compact_v216_Bidirectional_Dock.json",
+      "portable_mesh_packed": false,
+      "sequenced_stations": [
+        "make-a",
+        "make-b"
+      ],
+      "delivered": 119,
+      "accounting_errors": 0,
+      "genealogy_errors": 0,
+      "release_checks": 119,
+      "custody_events_recorded": 838,
+      "event_log_truncated": false,
+      "status": "synthetic/unverified"
+    },
+    {
+      "file": "PulseForge_v217_Inspection_Release.json",
+      "parent": "PulseForge_v216_Inspection_Coordination.json",
+      "portable_mesh_packed": false,
+      "sequenced_stations": [
+        "qc_N"
+      ],
+      "delivered": 399,
+      "accounting_errors": 0,
+      "genealogy_errors": 0,
+      "release_checks": 392,
+      "custody_events_recorded": 2744,
+      "event_log_truncated": false,
+      "status": "synthetic/unverified"
+    },
+    {
+      "file": "SurveyUAV_v217_Assembly_Release.json",
+      "parent": "SurveyUAV_v216_Assembly_Coordination.json",
+      "portable_mesh_packed": true,
+      "sequenced_stations": [
+        "C40"
+      ],
+      "delivered": 333,
+      "accounting_errors": 0,
+      "genealogy_errors": 0,
+      "release_checks": 338,
+      "custody_events_recorded": 2366,
+      "event_log_truncated": false,
+      "status": "synthetic/unverified"
+    },
+    {
+      "file": "Classic1600_v217_CNC_Release.json",
+      "parent": "Classic1600_v216_CNC_Coordination.json",
+      "portable_mesh_packed": true,
+      "sequenced_stations": [
+        "E10"
+      ],
+      "delivered": 821,
+      "accounting_errors": 0,
+      "genealogy_errors": 0,
+      "release_checks": 1167,
+      "custody_events_recorded": 8169,
+      "event_log_truncated": false,
+      "status": "synthetic/unverified"
+    }
+  ]
+}

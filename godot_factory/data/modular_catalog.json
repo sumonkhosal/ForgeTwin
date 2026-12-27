@@ -1,0 +1,897 @@
+{
+  "schema_version": "forgetwin-modular-catalog-1",
+  "release": "0.9.0",
+  "units": "metres",
+  "asset_origin": "Original generic assets, no OEM models",
+  "machine_count": 36,
+  "assets": [
+    {
+      "id": "roller_conveyor",
+      "name": "Powered roller conveyor",
+      "category": "Material handling",
+      "footprint_m": [
+        4.6,
+        1.15
+      ],
+      "nominal_height_m": 1.12,
+      "model_path": "res://assets/models/roller_conveyor.glb",
+      "cad_path": "assets/cad/step/roller_conveyor.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 71,
+      "glb_bytes": 63796,
+      "step_bytes": 541004,
+      "sha256": "f1c21a336676314454d8e8da2365c198967337b1058fd6b1f17c40e3450afd2e"
+    },
+    {
+      "id": "belt_conveyor",
+      "name": "Food-grade belt conveyor",
+      "category": "Material handling",
+      "footprint_m": [
+        4.6,
+        1.22
+      ],
+      "nominal_height_m": 1.2,
+      "model_path": "res://assets/models/belt_conveyor.glb",
+      "cad_path": "assets/cad/step/belt_conveyor.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 46,
+      "glb_bytes": 40740,
+      "step_bytes": 385793,
+      "sha256": "2767632dd53c62edc21f301fe50c362c3968ceb0a298343c5dadf04b70448d83"
+    },
+    {
+      "id": "curved_conveyor",
+      "name": "90-degree curved conveyor",
+      "category": "Material handling",
+      "footprint_m": [
+        3.2,
+        3.1
+      ],
+      "nominal_height_m": 1.2,
+      "model_path": "res://assets/models/curved_conveyor.glb",
+      "cad_path": "assets/cad/step/curved_conveyor.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 42,
+      "glb_bytes": 32456,
+      "step_bytes": 484785,
+      "sha256": "1c9a057735cd3c999366d0beee486f744c03b32a41fa24941480f4498e9a92c2"
+    },
+    {
+      "id": "vertical_lift",
+      "name": "Vertical product lift",
+      "category": "Material handling",
+      "footprint_m": [
+        2.5,
+        2.2
+      ],
+      "nominal_height_m": 4.5,
+      "model_path": "res://assets/models/vertical_lift.glb",
+      "cad_path": "assets/cad/step/vertical_lift.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 14,
+      "glb_bytes": 12600,
+      "step_bytes": 168895,
+      "sha256": "41f8d8bbe44e3fb2c87ccf946fc1f1488e566a9c54022f58a0b9b6b508019136"
+    },
+    {
+      "id": "spiral_conveyor",
+      "name": "Spiral cooling conveyor",
+      "category": "Material handling",
+      "footprint_m": [
+        3.4,
+        3.4
+      ],
+      "nominal_height_m": 4.7,
+      "model_path": "res://assets/models/spiral_conveyor.glb",
+      "cad_path": "assets/cad/step/spiral_conveyor.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 50,
+      "glb_bytes": 37108,
+      "step_bytes": 619840,
+      "sha256": "e0b07469ee6ef93d118643566ac5026bedea3c540d6851a990e3b9b0d3423091"
+    },
+    {
+      "id": "vibratory_feeder",
+      "name": "Vibratory feeder",
+      "category": "Material handling",
+      "footprint_m": [
+        2.8,
+        1.55
+      ],
+      "nominal_height_m": 1.7,
+      "model_path": "res://assets/models/vibratory_feeder.glb",
+      "cad_path": "assets/cad/step/vibratory_feeder.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 26,
+      "glb_bytes": 20724,
+      "step_bytes": 326038,
+      "sha256": "f8afce1bd509159b3bcb9b6d1c7623f0c4848133d33a0610b4fd3a5f4e18a4fc"
+    },
+    {
+      "id": "accumulation_table",
+      "name": "Rotary accumulation table",
+      "category": "Material handling",
+      "footprint_m": [
+        2.7,
+        2.5
+      ],
+      "nominal_height_m": 1.3,
+      "model_path": "res://assets/models/accumulation_table.glb",
+      "cad_path": "assets/cad/step/accumulation_table.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 29,
+      "glb_bytes": 26464,
+      "step_bytes": 250736,
+      "sha256": "bd35109d811d012d5ed9d1d2391303b28b3617bab5a59aae082e2e33572ce43f"
+    },
+    {
+      "id": "pallet_transfer",
+      "name": "Pallet transfer shuttle",
+      "category": "Material handling",
+      "footprint_m": [
+        3.1,
+        2.5
+      ],
+      "nominal_height_m": 1.3,
+      "model_path": "res://assets/models/pallet_transfer.glb",
+      "cad_path": "assets/cad/step/pallet_transfer.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 23,
+      "glb_bytes": 20320,
+      "step_bytes": 214170,
+      "sha256": "4e0098569e2cf6efa1757712629fce947718675ed34f99f860f3e607b7b4e4bd"
+    },
+    {
+      "id": "cnc_lathe",
+      "name": "CNC turning center",
+      "category": "Machining",
+      "footprint_m": [
+        3.4,
+        2.55
+      ],
+      "nominal_height_m": 2.6,
+      "model_path": "res://assets/models/cnc_lathe.glb",
+      "cad_path": "assets/cad/step/cnc_lathe.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 19,
+      "glb_bytes": 15892,
+      "step_bytes": 242834,
+      "sha256": "7b25746fc5a48034dc7e4455dc645b82e0d337544a3e9f799a3d2d5ccb351181"
+    },
+    {
+      "id": "cnc_mill",
+      "name": "Compact CNC milling cell",
+      "category": "Machining",
+      "footprint_m": [
+        3.2,
+        2.9
+      ],
+      "nominal_height_m": 2.8,
+      "model_path": "res://assets/models/cnc_mill.glb",
+      "cad_path": "assets/cad/step/cnc_mill.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 26,
+      "glb_bytes": 19252,
+      "step_bytes": 368140,
+      "sha256": "9d5cc400c87768d44369ffbaec4530eb3c8a99bc70449a854b007613b5499f40"
+    },
+    {
+      "id": "drill_press",
+      "name": "Industrial drill press",
+      "category": "Machining",
+      "footprint_m": [
+        1.25,
+        1.5
+      ],
+      "nominal_height_m": 2.2,
+      "model_path": "res://assets/models/drill_press.glb",
+      "cad_path": "assets/cad/step/drill_press.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 13,
+      "glb_bytes": 12368,
+      "step_bytes": 141341,
+      "sha256": "022bf0000efa316d3693e3f4edd06c49d8cebde083ff3eb90ea1698ed56dd60f"
+    },
+    {
+      "id": "band_saw",
+      "name": "Horizontal band saw",
+      "category": "Machining",
+      "footprint_m": [
+        2.6,
+        1.5
+      ],
+      "nominal_height_m": 1.8,
+      "model_path": "res://assets/models/band_saw.glb",
+      "cad_path": "assets/cad/step/band_saw.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 13,
+      "glb_bytes": 12056,
+      "step_bytes": 152226,
+      "sha256": "9af96f66d3e2958e2479f3ab3b8ff11c08def294c75d8945b8deac761c814160"
+    },
+    {
+      "id": "laser_cell",
+      "name": "Sheet laser cutting cell",
+      "category": "Machining",
+      "footprint_m": [
+        5.0,
+        3.2
+      ],
+      "nominal_height_m": 2.8,
+      "model_path": "res://assets/models/laser_cell.glb",
+      "cad_path": "assets/cad/step/laser_cell.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 20,
+      "glb_bytes": 15528,
+      "step_bytes": 270327,
+      "sha256": "56cbc706e35dbdbe57e2cb0651999de4ae9ef3e420ed744e9be3ca79cf26884f"
+    },
+    {
+      "id": "press_brake",
+      "name": "Hydraulic press brake",
+      "category": "Machining",
+      "footprint_m": [
+        4.2,
+        2.1
+      ],
+      "nominal_height_m": 2.7,
+      "model_path": "res://assets/models/press_brake.glb",
+      "cad_path": "assets/cad/step/press_brake.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 13,
+      "glb_bytes": 12124,
+      "step_bytes": 153230,
+      "sha256": "e582bb0d1032d01fd83b41fd71e754d1d7f06cd9af510385dc25af26d6bae6b4"
+    },
+    {
+      "id": "surface_grinder",
+      "name": "Surface grinding machine",
+      "category": "Machining",
+      "footprint_m": [
+        2.6,
+        2.1
+      ],
+      "nominal_height_m": 2.15,
+      "model_path": "res://assets/models/surface_grinder.glb",
+      "cad_path": "assets/cad/step/surface_grinder.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 17,
+      "glb_bytes": 14756,
+      "step_bytes": 219511,
+      "sha256": "c3b936e601723c726fda72e69acc8d01413e2018c749d3cb4e87b564fdcb9b75"
+    },
+    {
+      "id": "welding_booth",
+      "name": "Robotic welding booth",
+      "category": "Machining",
+      "footprint_m": [
+        3.5,
+        3.0
+      ],
+      "nominal_height_m": 3.0,
+      "model_path": "res://assets/models/welding_booth.glb",
+      "cad_path": "assets/cad/step/welding_booth.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 19,
+      "glb_bytes": 16120,
+      "step_bytes": 243692,
+      "sha256": "66a487c8ac828a874351ce4e077a9c3480ee641ba9728ca88e0d09904732f191"
+    },
+    {
+      "id": "screw_station",
+      "name": "Automatic screwdriving bench",
+      "category": "Assembly & packaging",
+      "footprint_m": [
+        2.15,
+        1.5
+      ],
+      "nominal_height_m": 2.1,
+      "model_path": "res://assets/models/screw_station.glb",
+      "cad_path": "assets/cad/step/screw_station.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 23,
+      "glb_bytes": 18748,
+      "step_bytes": 285711,
+      "sha256": "d799bc93fc214753957244f2447afa8835cc093c7b35494c2f9f308330139bf6"
+    },
+    {
+      "id": "press_fit",
+      "name": "Servo press-fit station",
+      "category": "Assembly & packaging",
+      "footprint_m": [
+        1.9,
+        1.65
+      ],
+      "nominal_height_m": 2.5,
+      "model_path": "res://assets/models/press_fit.glb",
+      "cad_path": "assets/cad/step/press_fit.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 22,
+      "glb_bytes": 18520,
+      "step_bytes": 258629,
+      "sha256": "85f484926b079a0ebaa76d8b92c161a8b684cf2fa50ed3203edf3fc2d3a62cbe"
+    },
+    {
+      "id": "ultrasonic_welder",
+      "name": "Ultrasonic welding station",
+      "category": "Assembly & packaging",
+      "footprint_m": [
+        1.7,
+        1.55
+      ],
+      "nominal_height_m": 2.1,
+      "model_path": "res://assets/models/ultrasonic_welder.glb",
+      "cad_path": "assets/cad/step/ultrasonic_welder.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 22,
+      "glb_bytes": 18308,
+      "step_bytes": 269132,
+      "sha256": "4d4c4584a819350e78f9409944c8def774a1acbdc9f68e8fc3559d6edb05cc48"
+    },
+    {
+      "id": "case_erector",
+      "name": "Automated case erector",
+      "category": "Assembly & packaging",
+      "footprint_m": [
+        2.6,
+        1.95
+      ],
+      "nominal_height_m": 2.45,
+      "model_path": "res://assets/models/case_erector.glb",
+      "cad_path": "assets/cad/step/case_erector.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 37,
+      "glb_bytes": 31464,
+      "step_bytes": 382105,
+      "sha256": "080df58b7374e8a2f98685e094c17eb16e09b92c4477d4aec9b4773fc827a74a"
+    },
+    {
+      "id": "carton_sealer",
+      "name": "Carton sealing machine",
+      "category": "Assembly & packaging",
+      "footprint_m": [
+        2.7,
+        1.65
+      ],
+      "nominal_height_m": 1.85,
+      "model_path": "res://assets/models/carton_sealer.glb",
+      "cad_path": "assets/cad/step/carton_sealer.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 34,
+      "glb_bytes": 29568,
+      "step_bytes": 332538,
+      "sha256": "bcc2b1b1e20b48677ffd4314cdbf522f6512ec7bd1bc451448a2936926d9e69d"
+    },
+    {
+      "id": "stretch_wrapper",
+      "name": "Pallet stretch wrapping cell",
+      "category": "Assembly & packaging",
+      "footprint_m": [
+        2.7,
+        2.7
+      ],
+      "nominal_height_m": 2.9,
+      "model_path": "res://assets/models/stretch_wrapper.glb",
+      "cad_path": "assets/cad/step/stretch_wrapper.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 17,
+      "glb_bytes": 14376,
+      "step_bytes": 218779,
+      "sha256": "ce2105867f79bb8b3e179dd8aa55175278331a5007d9557525219c23c1fa2e62"
+    },
+    {
+      "id": "shrink_tunnel",
+      "name": "Heat shrink tunnel",
+      "category": "Assembly & packaging",
+      "footprint_m": [
+        3.4,
+        1.75
+      ],
+      "nominal_height_m": 2.0,
+      "model_path": "res://assets/models/shrink_tunnel.glb",
+      "cad_path": "assets/cad/step/shrink_tunnel.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 40,
+      "glb_bytes": 34096,
+      "step_bytes": 390540,
+      "sha256": "736b27b61a36b9d4300fd4dffb7f8949da0ecd1a840b1ca7ada3c8d3a8c045a0"
+    },
+    {
+      "id": "label_applicator",
+      "name": "Automatic print/apply labeler",
+      "category": "Assembly & packaging",
+      "footprint_m": [
+        2.3,
+        1.6
+      ],
+      "nominal_height_m": 2.0,
+      "model_path": "res://assets/models/label_applicator.glb",
+      "cad_path": "assets/cad/step/label_applicator.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 33,
+      "glb_bytes": 28904,
+      "step_bytes": 325303,
+      "sha256": "3531a78d29421803527977b4931d5a726af967fecc320f03abd4a3d3c3e36657"
+    },
+    {
+      "id": "potato_washer",
+      "name": "Rotary vegetable washer",
+      "category": "Food & quality",
+      "footprint_m": [
+        3.8,
+        2.3
+      ],
+      "nominal_height_m": 2.35,
+      "model_path": "res://assets/models/potato_washer.glb",
+      "cad_path": "assets/cad/step/potato_washer.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 26,
+      "glb_bytes": 25564,
+      "step_bytes": 243300,
+      "sha256": "b272c4973d4aa0ad2a858ac95a365b5bc687db845a2318e7c9ea7fb02e0a4d81"
+    },
+    {
+      "id": "inspection_belt",
+      "name": "Manual quality inspection belt",
+      "category": "Food & quality",
+      "footprint_m": [
+        3.6,
+        1.5
+      ],
+      "nominal_height_m": 1.45,
+      "model_path": "res://assets/models/inspection_belt.glb",
+      "cad_path": "assets/cad/step/inspection_belt.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 45,
+      "glb_bytes": 37296,
+      "step_bytes": 463657,
+      "sha256": "9d314c097356dc548a584bfdca4ca2044873e034c17d650818cfe16b16030c42"
+    },
+    {
+      "id": "air_knife_dryer",
+      "name": "Air-knife dryer",
+      "category": "Food & quality",
+      "footprint_m": [
+        3.5,
+        2.0
+      ],
+      "nominal_height_m": 2.45,
+      "model_path": "res://assets/models/air_knife_dryer.glb",
+      "cad_path": "assets/cad/step/air_knife_dryer.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 45,
+      "glb_bytes": 37016,
+      "step_bytes": 464135,
+      "sha256": "599507df69ab7f59ea2ddbdf553b52cbb4019919507cd94d56bdd38202bf94ce"
+    },
+    {
+      "id": "checkweigher",
+      "name": "High-speed checkweigher",
+      "category": "Food & quality",
+      "footprint_m": [
+        2.75,
+        1.42
+      ],
+      "nominal_height_m": 1.9,
+      "model_path": "res://assets/models/checkweigher.glb",
+      "cad_path": "assets/cad/step/checkweigher.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 33,
+      "glb_bytes": 29084,
+      "step_bytes": 315843,
+      "sha256": "55377a30a92e0c9a120082fd1d8068ee0df9302d2bc1dfd557c999353ff7f102"
+    },
+    {
+      "id": "metal_detector",
+      "name": "Tunnel metal detector",
+      "category": "Food & quality",
+      "footprint_m": [
+        2.2,
+        1.4
+      ],
+      "nominal_height_m": 2.0,
+      "model_path": "res://assets/models/metal_detector.glb",
+      "cad_path": "assets/cad/step/metal_detector.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 32,
+      "glb_bytes": 27788,
+      "step_bytes": 318693,
+      "sha256": "948b52655268c5229c9ed12bc1be635884f8a2b4abe4b59b82825dc92a015bbe"
+    },
+    {
+      "id": "vision_sorter",
+      "name": "Optical sorting cabinet",
+      "category": "Food & quality",
+      "footprint_m": [
+        3.0,
+        1.95
+      ],
+      "nominal_height_m": 2.65,
+      "model_path": "res://assets/models/vision_sorter.glb",
+      "cad_path": "assets/cad/step/vision_sorter.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 42,
+      "glb_bytes": 37220,
+      "step_bytes": 382941,
+      "sha256": "029956653633fb10c5decb0aee7fe2f03904780ae1c895bf6b1c9b2239bb016e"
+    },
+    {
+      "id": "vffs_bagger",
+      "name": "Vertical form-fill-seal machine",
+      "category": "Food & quality",
+      "footprint_m": [
+        2.1,
+        1.95
+      ],
+      "nominal_height_m": 3.25,
+      "model_path": "res://assets/models/vffs_bagger.glb",
+      "cad_path": "assets/cad/step/vffs_bagger.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 13,
+      "glb_bytes": 12120,
+      "step_bytes": 162679,
+      "sha256": "2d504f5cbd2169545c46e7fba297c9055e4f292d0535ae9e29b5d03d971a3598"
+    },
+    {
+      "id": "palletizer_cell",
+      "name": "Automatic palletizing cell",
+      "category": "Food & quality",
+      "footprint_m": [
+        4.0,
+        3.5
+      ],
+      "nominal_height_m": 3.2,
+      "model_path": "res://assets/models/palletizer_cell.glb",
+      "cad_path": "assets/cad/step/palletizer_cell.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 25,
+      "glb_bytes": 19772,
+      "step_bytes": 343168,
+      "sha256": "b5091000e8fde4d9c9bbfdc8a30bcf520fedb1d8f8e5e34d86b81fe43a5f98e4"
+    },
+    {
+      "id": "scissor_lift",
+      "name": "Industrial scissor-lift table",
+      "category": "Warehouse & utilities",
+      "footprint_m": [
+        2.65,
+        1.55
+      ],
+      "nominal_height_m": 1.6,
+      "model_path": "res://assets/models/scissor_lift.glb",
+      "cad_path": "assets/cad/step/scissor_lift.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 14,
+      "glb_bytes": 14060,
+      "step_bytes": 138981,
+      "sha256": "601853d6c5d771fefad3f06818c1190e21deb7a0ef2dc916114bd3346adfc62c"
+    },
+    {
+      "id": "pallet_dispenser",
+      "name": "Automatic pallet dispenser",
+      "category": "Warehouse & utilities",
+      "footprint_m": [
+        2.4,
+        1.9
+      ],
+      "nominal_height_m": 2.5,
+      "model_path": "res://assets/models/pallet_dispenser.glb",
+      "cad_path": "assets/cad/step/pallet_dispenser.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 34,
+      "glb_bytes": 22660,
+      "step_bytes": 523099,
+      "sha256": "8c67c1d099d92bf32e45533bc2313692575e2e594303391ef6ab78a2112c88b7"
+    },
+    {
+      "id": "dock_leveller",
+      "name": "Dock leveler platform",
+      "category": "Warehouse & utilities",
+      "footprint_m": [
+        3.7,
+        3.0
+      ],
+      "nominal_height_m": 1.1,
+      "model_path": "res://assets/models/dock_leveller.glb",
+      "cad_path": "assets/cad/step/dock_leveller.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 11,
+      "glb_bytes": 10024,
+      "step_bytes": 140686,
+      "sha256": "e66996adfdd1704385f5ba71cae3aac1558b8a41465ea638c19dac49f3cf8bc5"
+    },
+    {
+      "id": "compressor_skid",
+      "name": "Industrial air-compressor skid",
+      "category": "Warehouse & utilities",
+      "footprint_m": [
+        3.35,
+        1.85
+      ],
+      "nominal_height_m": 2.1,
+      "model_path": "res://assets/models/compressor_skid.glb",
+      "cad_path": "assets/cad/step/compressor_skid.step",
+      "source": "independently designed generic machine block",
+      "accuracy": "CONCEPTUAL - dimensions and form factors are illustrative, not OEM measured",
+      "parameters": {
+        "scale": 1.0,
+        "yaw_deg": 0
+      },
+      "part_count": 17,
+      "glb_bytes": 14632,
+      "step_bytes": 209023,
+      "sha256": "6769fe658b1749d2cf9559ba396d2af150914f88572c5a2a6d3d9286ff6295df"
+    },
+    {
+      "id": "worker_standing",
+      "name": "Standing worker avatar",
+      "category": "People & ergonomics",
+      "footprint_m": [
+        0.65,
+        0.65
+      ],
+      "nominal_height_m": 1.8,
+      "model_path": "res://assets/models/worker_standing.glb",
+      "source": "independently designed synthetic human figure",
+      "accuracy": "Conceptual proportions; not a biomechanical digital human model",
+      "avatar": true,
+      "part_count": 15,
+      "glb_bytes": 25612,
+      "step_bytes": 135903,
+      "sha256": "90ce79892bd5814c75ef8216dfd150509d2dfa057e622424b570e12d7371f9f9"
+    },
+    {
+      "id": "worker_seated",
+      "name": "Seated worker avatar",
+      "category": "People & ergonomics",
+      "footprint_m": [
+        0.65,
+        0.65
+      ],
+      "nominal_height_m": 1.28,
+      "model_path": "res://assets/models/worker_seated.glb",
+      "source": "independently designed synthetic human figure",
+      "accuracy": "Conceptual proportions; not a biomechanical digital human model",
+      "avatar": true,
+      "part_count": 14,
+      "glb_bytes": 22308,
+      "step_bytes": 111500,
+      "sha256": "114522e9f9ce9be5284d0d7e4e252146e8cf97725b5a18b3cd6b36f5f0aaae65"
+    },
+    {
+      "id": "worker_walking",
+      "name": "Walking worker avatar",
+      "category": "People & ergonomics",
+      "footprint_m": [
+        0.65,
+        0.65
+      ],
+      "nominal_height_m": 1.8,
+      "model_path": "res://assets/models/worker_walking.glb",
+      "source": "independently designed synthetic human figure",
+      "accuracy": "Conceptual proportions; not a biomechanical digital human model",
+      "avatar": true,
+      "part_count": 14,
+      "glb_bytes": 24884,
+      "step_bytes": 119388,
+      "sha256": "65d404436198bd8423c9b28c0b804e17ee34772f95bd73cf0de5ed71cf57cf1a"
+    },
+    {
+      "id": "workbench_manual",
+      "name": "Manual ergonomic workstation",
+      "category": "People & ergonomics",
+      "footprint_m": [
+        2.2,
+        1.3
+      ],
+      "nominal_height_m": 2.0,
+      "model_path": "res://assets/models/workbench_manual.glb",
+      "source": "independently designed adjustable workstation study",
+      "accuracy": "Conceptual dimensions; no compliance certification",
+      "part_count": 13,
+      "glb_bytes": 11376,
+      "step_bytes": 161599,
+      "sha256": "6a06957cf75c8f4b79b86e5c469d69bb59527ef9faf5df830fc5625186a403f1"
+    },
+    {
+      "id": "workbench_inspection",
+      "name": "Inspection ergonomic workstation",
+      "category": "People & ergonomics",
+      "footprint_m": [
+        2.2,
+        1.3
+      ],
+      "nominal_height_m": 2.0,
+      "model_path": "res://assets/models/workbench_inspection.glb",
+      "source": "independently designed adjustable workstation study",
+      "accuracy": "Conceptual dimensions; no compliance certification",
+      "part_count": 12,
+      "glb_bytes": 10304,
+      "step_bytes": 155545,
+      "sha256": "660e28b74e75745a01629368f24d3fa2d1bb6af1b4a8a8b07226300d69874e06"
+    }
+  ],
+  "category_order": [
+    "Material handling",
+    "Machining",
+    "Assembly & packaging",
+    "Food & quality",
+    "Warehouse & utilities",
+    "People & ergonomics"
+  ]
+}

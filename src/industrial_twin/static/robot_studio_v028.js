@@ -1,0 +1,176 @@
+'use strict';
+/* ForgeTwin v0.28 robotics - UI renders simulation-only data from Python. */
+(()=>{
+const el=id=>document.getElementById(id), copy=x=>JSON.parse(JSON.stringify(x));
+let station=null,selected=0,output=null,saved=null,activeFrame='base_frame';
+let yaw=-.78,pitch=.39,zoom=1.65,top=false,playing=false,position=0,last=0,drag=null,dragMode="orbit";
+const canvas=el('rsCanvas'),ctx=canvas.getContext('2d');
+const fmt=(x,n=2)=>Number(x).toFixed(n);
+const toast=(text,bad=false)=>{el('rsMessage').textContent=text;el('rsMessage').classList.toggle('bad',bad)};
+const val=(id)=>Number(el(id).value);
+const endpoint=async(path, data)=>{
+ const options=data===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)};
+ const res=await fetch(path,options);const body=await res.json();if(!res.ok)throw Error(body.error||`HTTP ${res.status}`);return body;
+};
+const stale=()=>{output=null;position=0;playing=false;el('rsPlay').textContent='▶';el('rsSummaryStatus').textContent='NOT GENERATED';el('rsDuration').textContent='—';el('rsSamples').textContent='—';el('rsOpSummary').textContent='Changes pending generation';el('rsTimeline').replaceChildren();el('rsWarnings').textContent='Preview stale. Re-run generation after edits. No collision or hardware validation.';draw()};
+function propInputs(container,values,onCommit,prefix){
+ const rows=document.createElement('div');rows.className='rs-input-grid';container.append(rows);
+ for(let i=0;i<6;i++){
+  let label=document.createElement('label');label.textContent=i<3?['X · mm','Y · mm','Z · mm'][i]:['Rx · °','Ry · °','Rz · °'][i-3];
+  let input=document.createElement('input');input.type='number';input.step=i<3?'1':'1';input.value=fmt(i<3?values[i]*1000:values[i],2);input.id=`${prefix}${i}`;
+  input.addEventListener('change',()=>{const v=Array.from({length:6},(_,j)=>val(`${prefix}${j}`));if(v.some(x=>!Number.isFinite(x))){toast('Enter six finite coordinates.',true);return}onCommit([...v.slice(0,3).map(x=>x/1000),...v.slice(3)])});
+  label.append(input);rows.append(label);
+ }
+}
+function jointInputs(container,values,onCommit,prefix){
+ const rows=document.createElement('div');rows.className='rs-input-grid';container.append(rows);
+ for(let i=0;i<6;i++){
+  let label=document.createElement('label');label.textContent=`J${i+1} · °`;
+  let inp=document.createElement('input');inp.type='number';inp.step='1';inp.value=fmt(values[i]*180/Math.PI,2);inp.id=`${prefix}${i}`;
+  inp.addEventListener('change',()=>{let j=Array.from({length:6},(_,k)=>val(`${prefix}${k}`));if(j.some(x=>!Number.isFinite(x)||Math.abs(x)>360)){toast('Joint values must be finite and within ±360° (demonstrator).',true);return}onCommit(j.map(x=>x*Math.PI/180))});
+  label.append(inp);rows.append(label);
+ }
+}
+function navPanel(name){document.querySelectorAll('.rs-tabs button').forEach(b=>b.classList.toggle('selected',b.dataset.nav===name));
+ document.querySelectorAll('.rs-nav-panel').forEach(p=>p.classList.toggle('active',p.id==='rsNav'+name[0].toUpperCase()+name.slice(1)));
+ if(name==='frames')renderFrames();if(name==='library')refreshLibrary();}
+function framePanel(frame){activeFrame=frame;document.querySelectorAll('[data-frame]').forEach(b=>b.classList.toggle('selected',b.dataset.frame===frame));renderFrames();}
+function renderFrames(){if(!station)return;let host=el('rsFrameForm');host.replaceChildren();
+ const p=station[activeFrame];let sub=document.createElement('p');sub.className='rs-hint';sub.textContent={base_frame:'Robot base in world coordinates',work_frame:'Workpiece in world coordinates',tool_frame:'TCP relative to robot flange'}[activeFrame];host.append(sub);
+ propInputs(host,[...p.translation_m,...p.rpy_deg],v=>{p.translation_m=v.slice(0,3);p.rpy_deg=v.slice(3);stale()},'frame-');}
+function renderNavigator(){if(!station)return;el('rsOpCount').textContent=`${station.instructions.length} OPS`;el('rsModel').value=station.model;
+ const host=el('rsInstructions');host.replaceChildren();station.instructions.forEach((op,i)=>{
+  const b=document.createElement('button');b.className=`rs-op ${op.type==='MoveL'?'linear':op.type==='Wait'?'wait':''} ${selected===i?'selected':''}`;
+  const icon=document.createElement('span');icon.className='rs-op-icon';icon.textContent=op.type==='MoveJ'?'J':op.type==='MoveL'?'L':'◷';
+  const info=document.createElement('span');const title=document.createElement('strong');title.textContent=`${String(i+1).padStart(2,'0')} · ${op.name}`;const tag=document.createElement('small');tag.textContent=op.type==='MoveJ'?'Joint move / 6D joint state':op.type==='MoveL'?'Linear 6D TCP':'Dwell / seconds';info.append(title,tag);b.append(icon,info);b.onclick=()=>{selected=i;renderNavigator();renderInspector();draw()};host.append(b);
+ });renderInspector();}
+function renderInspector(){if(!station)return;let op=station.instructions[selected];const host=el('rsInspector');host.replaceChildren();
+ if(!op){el('rsInspectorTitle').textContent='No operation selected';return}
+ el('rsInspectorTitle').textContent=`${op.type} / ${selected+1}`;
+ let n=document.createElement('div');n.className='rs-field';let l=document.createElement('label');l.textContent='Operation label';let inp=document.createElement('input');inp.value=op.name;inp.maxLength=65;inp.addEventListener('change',()=>{op.name=inp.value.trim()||`${op.type} ${selected+1}`;renderNavigator();stale()});l.append(inp);n.append(l);host.append(n);
+ const info=document.createElement('p');info.className='rs-inspector-note';info.textContent=op.type==='MoveJ'?'Joint-space motion. Edit target joint angles; full TCP orientation follows FK.':op.type==='MoveL'?'Cartesian straight-line TCP movement with orientation interpolation in the workpiece frame.':'Process pause; no physical I/O execution.';host.append(info);
+ if(op.type==='MoveJ'){
+  jointInputs(host,op.target_joints_rad||station.start_joints_rad,v=>{op.target_joints_rad=v;delete op.target_pose;stale()},'joint-');
+  fieldNumber(host,'Joint speed (rad/s)',op.speed_rad_s,.05,2.,.05,v=>{op.speed_rad_s=v;stale()});
+ }else if(op.type==='MoveL'){
+  const p=op.target_pose;propInputs(host,[...p.translation_m,...p.rpy_deg],v=>{p.translation_m=v.slice(0,3);p.rpy_deg=v.slice(3);stale()},'pose-');
+  fieldNumber(host,'TCP speed (m/s)',op.speed_m_s,.005,.5,.005,v=>{op.speed_m_s=v;stale()});
+  let solve=document.createElement('button');solve.className='rs-solve';solve.textContent='◇ Test this 6D target';solve.onclick=solveSelected;host.append(solve);
+ }else{
+  fieldNumber(host,'Dwell (seconds)',op.seconds,0,45,.1,v=>{op.seconds=v;stale()});
+ }
+ const apply=document.createElement('button');apply.className='rs-commit';apply.textContent='▶ Regenerate full program';apply.onclick=generate;host.append(apply);
+}
+function fieldNumber(host,name,value,min,max,step,change){let box=document.createElement('div');box.className='rs-field';let label=document.createElement('label');label.textContent=name;let input=document.createElement('input');input.type='number';input.value=value;input.min=min;input.max=max;input.step=step;input.onchange=()=>{let v=Number(input.value);if(!Number.isFinite(v)||v<min||v>max){toast(`Invalid ${name}`,true);return}change(v)};label.append(input);box.append(label);host.append(box)}
+function mutate(action){if(!station)return;action();selected=Math.min(selected,station.instructions.length-1);renderNavigator();stale();}
+function add(type){mutate(()=>{if(station.instructions.length>=16){toast('Maximum 16 program instructions.',true);return}
+ const last=station.instructions[Math.max(0,selected)];let pose=last?.target_pose||{translation_m:[-.65,-.40,.35],rpy_deg:[180,0,90]};
+ const op=type==='MoveJ'?{type,name:'MoveJ · target',target_joints_rad:[...station.start_joints_rad],speed_rad_s:.8}:type==='MoveL'?{type,name:'MoveL · target',target_pose:copy(pose),speed_m_s:.1}:{type,name:'Wait · dwell',seconds:.5};
+ station.instructions.splice(selected+1,0,op);selected+=1;});}
+const poseToScale=p=>[p[0]*1000,p[1]*1000,p[2]*1000];
+async function solveSelected(){if(!station)return;let op=station.instructions[selected];if(!op||!op.target_pose){toast('Select a MoveL pose target for 6D IK.',true);return}
+ try{el('rsIK').textContent='Solving 6D target…';const result=await endpoint('/api/v1/robot-studio/ik',{model:station.model,seed_joints_rad:station.start_joints_rad,base_frame:station.base_frame,work_frame:station.work_frame,tool_frame:station.tool_frame,target_pose:op.target_pose});
+ let text=result.reachable?`Reachable · position error ${fmt(result.position_error_mm,2)} mm · orientation ${fmt(result.orientation_error_deg,2)}° · J [${result.joints_rad.map(x=>fmt(x*180/Math.PI,1)).join(', ')}]°`:`No converged 6D IK solution for selected seed · ${result.position_error_mm} mm / ${result.orientation_error_deg}°`;el('rsIK').textContent=text;toast(result.reachable?'6D kinematic target solved (not collision checked).':'6D IK did not converge for the available seed set.',!result.reachable);
+ }catch(e){toast(e.message,true);el('rsIK').textContent=e.message;}}
+async function generate(){if(!station)return;const b=el('rsGenerate');b.disabled=true;toast('Generating simulated MoveJ/MoveL trajectory…');
+ try{const out=await endpoint('/api/v1/robot-studio/preview',station);output=out;position=0;playing=false;el('rsPlay').textContent='▶';
+ el('rsSummaryStatus').textContent=out.status;el('rsDuration').textContent=`${fmt(out.duration_s)} s`;el('rsSamples').textContent=out.samples;el('rsOpSummary').textContent=`${out.operations.length} / ${station.instructions.length} instructions previewed`;
+ el('rsWarnings').textContent=out.errors.length?out.errors.map(x=>`Instruction ${x.index+1}: ${x.reason}`).join(' · '):'No collision, self-collision, payload or OEM controller timing validation was performed.';
+ const timeline=el('rsTimeline');timeline.replaceChildren();out.operations.forEach(o=>{const b=document.createElement('button');b.className=`rs-timeline-item ${o.type==='MoveJ'?'joint':o.type==='Wait'?'wait':''}`;b.style.flexGrow=Math.max(1,o.duration_s*4);const title=document.createElement('b');title.textContent=o.name;const sub=document.createElement('span');sub.textContent=`${fmt(o.duration_s)} s · ${o.samples} samples`;b.append(title,sub);b.onclick=()=>{position=out.duration_s?o.start_s/out.duration_s:0;selected=o.index;renderNavigator();draw()};timeline.append(b)});
+ toast(out.status==='PREVIEWED'?`Program preview generated. ${out.samples} samples, ${fmt(out.duration_s)} s estimated. Not machine validated.`:`Preview incomplete: ${out.errors[0]?.reason||'unknown'}`,out.status!=='PREVIEWED');draw();
+ }catch(e){toast(e.message,true)}finally{b.disabled=false;}}
+async function loadDemo(model){try{let d=await endpoint('/api/v1/robot-studio/demo?model='+encodeURIComponent(model));station=d.station;saved=null;selected=1;el('rsStationName').textContent='Workcell / '+model.toUpperCase();renderNavigator();renderFrames();stale();await generate()}catch(e){toast(e.message,true)}}
+async function saveStation(){if(!station)return;try{const name=prompt('Name this simulated robot station:',saved?.name||`Robot cell · ${station.model.toUpperCase()}`);if(name===null)return;
+ const req={id:saved?.id,name,expected_revision:saved?.revision||0,station};const rec=await endpoint('/api/v1/robot-studio/library/save',req);saved={id:rec.id,name:rec.name,revision:rec.revision};el('rsStationName').textContent=rec.name;toast(`Station saved locally · revision ${rec.revision}`);await refreshLibrary();
+ }catch(e){toast(e.message,true)}}
+async function refreshLibrary(){try{const r=await endpoint('/api/v1/robot-studio/library');const host=el('rsLibrary');host.replaceChildren();for(const rec of r.stations){let b=document.createElement('button');b.textContent=`▤ ${rec.name} · r${rec.revision}`;if(saved?.id===rec.id)b.classList.add('active');b.onclick=async()=>{try{const data=await endpoint('/api/v1/robot-studio/library/get?id='+encodeURIComponent(rec.id));station=data.station;saved={id:data.id,name:data.name,revision:data.revision};selected=0;el('rsStationName').textContent=data.name;renderNavigator();renderFrames();stale();await generate();toast(`Reopened station ${data.name} · revision ${data.revision}`)}catch(e){toast(e.message,true)}};host.append(b)}if(!r.stations.length)host.textContent='No locally saved stations yet.';}catch(e){toast(e.message,true)}}
+function exportJson(){if(!station)return;let d={station,preview:output,source:'ForgeTwin v0.28 simulation; no controller output'};let blob=new Blob([JSON.stringify(d,null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='forgetwin_robot_studio_v028_preview.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),750)}
+function point3(q){return{x:q[0],y:q[1],z:q[2]}}
+function rotateFrame(p,vector){
+ const [rx,ry,rz]=p.rpy_deg.map(x=>x*Math.PI/180),cx=Math.cos(rx),sx=Math.sin(rx),cy=Math.cos(ry),sy=Math.sin(ry),cz=Math.cos(rz),sz=Math.sin(rz);
+ const R=[[cz*cy,cz*sy*sx-sz*cx,cz*sy*cx+sz*sx],[sz*cy,sz*sy*sx+cz*cx,sz*sy*cx-cz*sx],[-sy,cy*sx,cy*cx]];
+ return R.map(row=>row.reduce((a,x,i)=>a+x*vector[i],0));
+}
+function selectedTCP(){const op=station?.instructions?.[selected];if(op?.type!=="MoveL")return null;
+ const w=station.work_frame,p=op.target_pose.translation_m,v=rotateFrame(w,p);return v.map((x,i)=>x+w.translation_m[i]);}
+function changeDragMode(mode){dragMode=dragMode===mode?'orbit':mode;canvas.classList.toggle('target-mode',dragMode!=='orbit');
+ el('rsDragXY').classList.toggle('rs-mode-active',dragMode==='xy');el('rsDragZ').classList.toggle('rs-mode-active',dragMode==='z');
+ toast(dragMode==='orbit'?'Camera orbit active.':`Select a MoveL operation and drag its yellow target ${dragMode==='xy'?'in the workpiece XY plane':'along workpiece Z'}. Regenerate after editing.`);
+}
+
+function projection(q){let x=q.x+.2,y=q.y+.15,z=q.z-.35;
+ let cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch);
+ let xx=cy*x-sy*y,yy=sy*x+cy*y;let dep=sp*yy+cp*z,v=cp*yy-sp*z;
+ let sc=530*zoom/(2.8+.18*dep);return [canvas.clientWidth*.50+xx*sc,canvas.clientHeight*.58-v*sc,dep];}
+function line(p,q,color,width=2,dashes=[]){let [a,b]=projection(point3(p)),[c,d]=projection(point3(q));ctx.save();ctx.strokeStyle=color;ctx.lineWidth=width;ctx.lineCap='round';ctx.setLineDash(dashes);ctx.beginPath();ctx.moveTo(a,b);ctx.lineTo(c,d);ctx.stroke();ctx.restore()}
+function dot(p,c,r=5){let [x,y]=projection(point3(p));ctx.fillStyle=c;ctx.beginPath();ctx.arc(x,y,r,0,2*Math.PI);ctx.fill()}
+function drawAxes(p,size=.12){line(p,[p[0]+size,p[1],p[2]],'#df8274',2.2);line(p,[p[0],p[1]+size,p[2]],'#7ee2ab',2.2);line(p,[p[0],p[1],p[2]+size],'#7bbbe7',2.2)}
+function atTime(){if(!output?.trajectory?.length)return null;let t=Math.max(0,Math.min(output.duration_s,position*output.duration_s));const route=output.trajectory;let i=0;while(i<route.length-2&&route[i+1].t_s<t)i++;let a=route[i],b=route[Math.min(i+1,route.length-1)],f=b.t_s>a.t_s?Math.min(1,Math.max(0,(t-a.t_s)/(b.t_s-a.t_s))):0;
+ let pts=a.link_points_world_m.map((v,j)=>v.map((x,k)=>x+(b.link_points_world_m[j][k]-x)*f));let tcp=a.tcp_world_m.map((x,j)=>x+(b.tcp_world_m[j]-x)*f);return {pts,tcp,t};}
+function draw(){if(!station)return;let dpr=Math.min(2,window.devicePixelRatio||1),w=canvas.clientWidth,h=canvas.clientHeight;if(w<1||h<1)return;canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,w,h);
+ const gridz=0;for(let k=-7;k<=7;k++){let f=k*.2;line([f,-1.5,gridz],[f,1.3,gridz],'#244154',.75);line([-1.5,f,gridz],[1.3,f,gridz],'#244154',.75)}drawAxes([0,0,0],.25);
+ let state=atTime();
+ if(output?.trajectory){const p=output.trajectory;for(let j=1;j<p.length;j++){
+ const a=p[j-1],b=p[j],color=b.motion_type==='MoveJ'?'#6dd0ed':b.motion_type==='MoveL'?'#32e3be':'#a6b8c4';line(a.tcp_world_m,b.tcp_world_m,color,2.5,b.motion_type==='MoveJ'?[5,4]:[])}
+ dot(p[p.length-1].tcp_world_m,'#f8cd81',8);}
+ const target=selectedTCP();if(target){dot(target,'#ffe194',11);ctx.fillStyle='#ffdb88';ctx.font='bold 11px Segoe UI';let [xt,yt]=projection(point3(target));ctx.fillText('SELECTED TCP',xt+15,yt-12);}
+ if(state){const pts=state.pts;
+ // The articulated hierarchy comes from FK link points, not rigged manufacturer CAD.
+ for(let j=1;j<pts.length;j++){line(pts[j-1],pts[j],'#142536',21-j*.7);line(pts[j-1],pts[j],j<=3?'#e1e8ee':'#a8b9c8',14-j*.55);}
+ pts.forEach((p,j)=>{dot(p,j===0?'#db7c55':'#f0a557',j===0?10:7)});dot(state.tcp,'#fbf5d5',8);drawAxes(state.tcp,.12);
+ el('rsTCP').textContent=state.tcp.map(x=>fmt(x*1000,0)).join(' / ')+' mm';
+ }else{el('rsTCP').textContent='—';}
+ const tm=output?position*output.duration_s:0;el('rsTime').textContent=`${fmt(tm)} / ${fmt(output?.duration_s||0)} s`;el('rsScrub').value=Math.round(position*1000);
+ ctx.fillStyle='#90abba';ctx.font='11px Segoe UI, sans-serif';ctx.fillText('ARTICULATED DH PROXY · NOT OEM CAD · NOT COLLISION-VALIDATED',15,h-34);
+}
+function anim(ms){if(last&&playing&&output){position+=((ms-last)/1000)*Number(el('rsPlaybackSpeed').value)/Math.max(output.duration_s,.01);if(position>=1){position=1;playing=false;el('rsPlay').textContent='↺'}draw()}last=ms;requestAnimationFrame(anim)}
+canvas.addEventListener('pointerdown',e=>{
+ const target=selectedTCP(),at=target?projection(point3(target)):null,box=canvas.getBoundingClientRect();
+ let mouse=[e.clientX-box.left,e.clientY-box.top];
+ if(dragMode!=='orbit'&&at&&Math.hypot(at[0]-mouse[0],at[1]-mouse[1])<23){
+  drag={kind:'target',last:mouse,start:station.instructions[selected].target_pose.translation_m.slice(),target};
+  canvas.classList.add('target-dragging');
+ }else{drag={kind:'orbit',last:[e.clientX,e.clientY]}}
+ canvas.setPointerCapture(e.pointerId);
+});
+canvas.addEventListener('pointermove',e=>{
+ if(!drag)return;
+ if(drag.kind==='target'){
+  const box=canvas.getBoundingClientRect();let delta=[e.clientX-box.left-drag.last[0],e.clientY-box.top-drag.last[1]];
+  const w=station.work_frame,initial=drag.target,center=projection(point3(initial));
+  const a=rotateFrame(w,[1,0,0]),b=rotateFrame(w,[0,1,0]),z=rotateFrame(w,[0,0,1]);
+  const screen=v=>{const r=projection(point3(v.map((x,i)=>x+initial[i])));return [r[0]-center[0],r[1]-center[1]]};
+  let d=[0,0,0];
+  if(dragMode==='xy'){
+   const u=screen(a),v=screen(b),det=u[0]*v[1]-u[1]*v[0];
+   if(Math.abs(det)<3){toast('XY dragging unavailable from this camera angle. Orbit the view first.',true);return}
+   d[0]=(delta[0]*v[1]-delta[1]*v[0])/det;d[1]=(u[0]*delta[1]-u[1]*delta[0])/det;
+  }else{
+   const u=screen(z),norm=u[0]*u[0]+u[1]*u[1];
+   if(norm<9){toast('Z dragging unavailable from this camera angle. Orbit the view first.',true);return}
+   d[2]=(delta[0]*u[0]+delta[1]*u[1])/norm;
+  }
+  station.instructions[selected].target_pose.translation_m=drag.start.map((x,i)=>Math.round(Math.max(-2.5,Math.min(2.5,x+d[i]))/.005)*.005);
+  draw();
+ }else{
+  yaw+=(e.clientX-drag.last[0])*.008;pitch=Math.max(-1.2,Math.min(1.2,pitch+(e.clientY-drag.last[1])*.008));drag.last=[e.clientX,e.clientY];top=false;el('rsCameraCaption').textContent='FREE ORBIT';draw();
+ }
+});
+const finishDrag=()=>{if(drag?.kind==='target'){renderInspector();stale();toast('TCP target moved in workpiece coordinates. Regenerate to recompute 6D IK and motion.')}drag=null;canvas.classList.remove('target-dragging')};
+canvas.addEventListener('pointerup',finishDrag);canvas.addEventListener('pointercancel',finishDrag);
+canvas.addEventListener('wheel',e=>{e.preventDefault();zoom=Math.max(.6,Math.min(3.1,zoom*(e.deltaY>0?.93:1.075)));draw()},{passive:false});window.addEventListener('resize',draw);
+function setup(){
+ document.querySelectorAll('[data-nav]').forEach(b=>b.onclick=()=>navPanel(b.dataset.nav));document.querySelectorAll('[data-frame]').forEach(b=>b.onclick=()=>framePanel(b.dataset.frame));
+ el('rsModel').onchange=()=>loadDemo(el('rsModel').value);el('rsNew').onclick=()=>loadDemo(el('rsModel').value);el('rsGenerate').onclick=generate;el('rsSolve').onclick=solveSelected;el('rsSave').onclick=saveStation;el('rsExport').onclick=exportJson;
+ el('rsAddJoint').onclick=()=>add('MoveJ');el('rsAddLinear').onclick=()=>add('MoveL');el('rsAddWait').onclick=()=>add('Wait');el('rsRefreshLibrary').onclick=refreshLibrary;
+ el('rsDelete').onclick=()=>mutate(()=>{if(station.instructions.length===1){toast('A station needs at least one instruction.',true);return}station.instructions.splice(selected,1)});
+ el('rsMoveUp').onclick=()=>mutate(()=>{if(selected>0){[station.instructions[selected-1],station.instructions[selected]]=[station.instructions[selected],station.instructions[selected-1]];selected--}});
+ el('rsMoveDown').onclick=()=>mutate(()=>{if(selected<station.instructions.length-1){[station.instructions[selected+1],station.instructions[selected]]=[station.instructions[selected],station.instructions[selected+1]];selected++}});
+ el('rsDragXY').onclick=()=>changeDragMode('xy');el('rsDragZ').onclick=()=>changeDragMode('z');
+ el('rsFit').onclick=()=>{yaw=-.78;pitch=.39;zoom=1.65;top=false;el('rsCameraCaption').textContent='ISOMETRIC';draw()};el('rsTop').onclick=()=>{top=!top;yaw=top?0:-.78;pitch=top?0:.39;el('rsCameraCaption').textContent=top?'TOP':'ISOMETRIC';draw()};
+ el('rsStart').onclick=()=>{position=0;playing=false;el('rsPlay').textContent='▶';draw()};el('rsEnd').onclick=()=>{position=1;playing=false;el('rsPlay').textContent='↺';draw()};
+ el('rsPlay').onclick=()=>{if(!output)return;if(position>=1)position=0;playing=!playing;el('rsPlay').textContent=playing?'Ⅱ':'▶';draw()};el('rsScrub').oninput=e=>{position=Number(e.target.value)/1000;playing=false;el('rsPlay').textContent='▶';draw()};
+ requestAnimationFrame(anim);loadDemo('ur10e');
+}
+setup();
+})();

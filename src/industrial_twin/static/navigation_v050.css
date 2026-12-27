@@ -1,0 +1,131 @@
+/* ForgeTwin v0.66: shared industrial palette; local layout retained. */
+/* v0.50 global navigation deliberately avoids styling ForgeTwin engineering components. */
+:root{--ft50-rail:62px;}
+body{padding-left:var(--ft50-rail) !important;}
+.ft50-system{font-family:var(--ft-font) !important;color:var(--ft-text) !important;font-size:13px !important;line-height:1.35 !important;}
+.ft50-system *{box-sizing:border-box !important;}
+.ft50-rail{position:fixed !important;left:0;top:0;bottom:0;width:var(--ft50-rail);z-index:2147482000;background:var(--ft-panel);border-right:1px solid var(--ft-line);box-shadow:none;display:flex;flex-direction:column;align-items:center;padding:11px 7px;gap:9px;}
+.ft50-system a,.ft50-system button{text-decoration:none !important;cursor:pointer !important;font-family:var(--ft-font) !important;}
+.ft50-logo{width:43px;height:43px;display:grid;place-items:center;color:var(--ft-accent-text) !important;background:var(--ft-panel);border:1px solid var(--ft-line);border-radius:4px;font-size:30px;font-weight:bold;}
+.ft50-rail-button,.ft50-rail-link{width:43px;height:41px;min-width:43px;display:grid;place-items:center;border-radius:4px;border:1px solid transparent;background:transparent;color:var(--ft-text) !important;font-size:24px !important;line-height:1 !important;padding:0 !important;}
+.ft50-rail-button:hover,.ft50-rail-link:hover{background:var(--ft-hover);color:var(--ft-text) !important;border-color:var(--ft-line);}
+.ft50-rail-link.is-active{background:var(--ft-panel);border-color:var(--ft-accent);color:var(--ft-text) !important;}
+.ft50-mainmenu{margin:4px 0 12px;background:var(--ft-panel);border-color:var(--ft-line);font-size:19px !important;}
+.ft50-rail-group{display:flex;flex-direction:column;gap:8px;align-items:center;}
+.ft50-rail-foot{margin-top:auto;display:flex;flex-direction:column;gap:10px;}
+.ft50-mask{position:fixed;inset:0;background:var(--ft-panel);z-index:2147482001;backdrop-filter:blur(2px);}
+.ft50-drawer{position:fixed;top:0;bottom:0;left:var(--ft50-rail);width:min(440px,calc(100vw - var(--ft50-rail)));z-index:2147482002;display:flex;flex-direction:column;background:var(--ft-panel);border-right:1px solid var(--ft-line);box-shadow:none;}
+.ft50-drawer[hidden],.ft50-mask[hidden]{display:none !important;}
+.ft50-drawer-head{display:flex;justify-content:space-between;align-items:center;padding:21px 22px 13px;gap:10px;}
+.ft50-drawer-heading{display:flex;flex-direction:column;gap:5px;}.ft50-drawer-heading strong{font-size:20px !important;color:var(--ft-text) !important;}.ft50-drawer-heading span{font-size:9px;letter-spacing:0;color:var(--ft-muted);}
+.ft50-close{width:34px;height:34px;border:1px solid var(--ft-line);color:var(--ft-text);background:var(--ft-panel);border-radius:4px;font-size:24px;}
+.ft50-crumbs{margin:0 22px 14px;padding-bottom:12px;border-bottom:1px solid var(--ft-line);color:var(--ft-text);font-size:11px;}
+.ft50-search{margin:0 18px 11px;width:calc(100% - 36px) !important;padding:13px 15px !important;border-radius:4px !important;border:1px solid var(--ft-line) !important;background:var(--ft-panel) !important;color:var(--ft-text) !important;outline:0 !important;font-size:13px !important;}
+.ft50-search:focus{border-color:var(--ft-accent) !important;box-shadow:none !important;}
+.ft50-drawer-content{padding:1px 15px 22px;overflow:auto;scrollbar-width:thin;flex:1;}
+.ft50-group{padding:7px 1px 12px;}.ft50-group h3{color:var(--ft-muted) !important;font-size:10px !important;letter-spacing:0 !important;font-weight:800 !important;margin:10px 10px 9px !important;}
+.ft50-result{display:flex;align-items:center;gap:11px;padding:10px 12px;border:1px solid transparent;border-radius:4px;color:var(--ft-text) !important;margin:2px 0;min-height:56px;background:transparent;}
+.ft50-result:hover,.ft50-result:focus{background:var(--ft-hover) !important;border-color:var(--ft-accent) !important;outline:0;}.ft50-result.is-current{background:var(--ft-panel);border-color:var(--ft-line);}
+.ft50-result-icon{font-size:20px;display:grid;place-items:center;width:34px;min-width:34px;height:34px;border-radius:4px;background:var(--ft-panel);color:var(--ft-accent-text);}
+.ft50-result-body{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1;}.ft50-result-body strong{font-size:12px !important;color:var(--ft-text) !important;}.ft50-result-body small{font-size:10px !important;color:var(--ft-muted) !important;line-height:1.4 !important;}
+.ft50-active-badge{font-size:9px;color:var(--ft-accent-text);background:var(--ft-panel);border-radius:4px;padding:4px 5px;}.ft50-drawer-footer{font-size:10px;color:var(--ft-muted);padding:12px 22px;border-top:1px solid var(--ft-line);letter-spacing:.6px;}
+.ft50-empty,.ft50-help p{padding:4px 10px;color:var(--ft-text) !important;line-height:1.6 !important;}.ft50-help h3{padding-left:10px;color:var(--ft-text) !important;}
+.ft50-system :focus-visible{outline:2px solid var(--ft-accent) !important;outline-offset:2px;}
+@media(max-width:780px){:root{--ft50-rail:49px;}.ft50-rail{padding:9px 3px;}.ft50-logo,.ft50-rail-link,.ft50-rail-button{width:39px;min-width:39px;height:39px;}.ft50-drawer{width:calc(100vw - var(--ft50-rail));}}
+
+/* Show textual shortcuts so the navigation is understandable without hover. */
+.ft50-rail-link{display:flex !important;flex-direction:column !important;gap:3px !important;justify-content:center !important;height:53px !important;}
+.ft50-rail-symbol{font-size:21px !important;line-height:23px !important;}
+.ft50-rail-label{font-size:7px !important;letter-spacing:0 !important;font-weight:750 !important;line-height:9px !important;color:var(--ft-muted) !important;}
+.ft50-rail-link.is-active .ft50-rail-label{color:var(--ft-text) !important;}
+
+/* ── Unified Single-Window Embedded Mode (strips duplicate legacy chrome) ── */
+html.ft-embedded body{padding-left:0 !important;}
+html.ft-embedded .ft50-system{display:none !important;}
+html.ft-embedded body > a[style*="position:fixed"],
+html.ft-embedded body > a[style*="position: fixed"]{display:none !important;}
+
+/* Automotive Plant */
+html.ft-embedded body[data-ft-page="automotive"] .titlebar,
+html.ft-embedded body[data-ft-page="automotive"] nav.menubar,
+html.ft-embedded body[data-ft-page="automotive"] .project-bottom > a,
+html.ft-embedded body[data-ft-page="automotive"] .footer{display:none !important;}
+html.ft-embedded body[data-ft-page="automotive"] .autoapp{height:100vh !important;}
+
+/* French-Fry Factory */
+html.ft-embedded body[data-ft-page="fries"] .left > .brand,
+html.ft-embedded body[data-ft-page="fries"] .left > .project,
+html.ft-embedded body[data-ft-page="fries"] .left > .label-sm:first-of-type,
+html.ft-embedded body[data-ft-page="fries"] .sidebarbottom > a{display:none !important;}
+
+/* 3D Factory World */
+html.ft-embedded body[data-ft-page="world3d"] .sidebar > .brand,
+html.ft-embedded body[data-ft-page="world3d"] .sidebar > .project-card,
+html.ft-embedded body[data-ft-page="world3d"] .sidebar > .rail-heading:first-of-type,
+html.ft-embedded body[data-ft-page="world3d"] .sidebar > a[href],
+html.ft-embedded body[data-ft-page="world3d"] .sidebar-bottom > a{display:none !important;}
+html.ft-embedded body[data-ft-page="world3d"] .app{min-height:0 !important;height:100vh !important;}
+
+/* Live Operations Dashboard (index.html) */
+html.ft-embedded body[data-ft-page="dashboard"] .sidebar > .brand,
+html.ft-embedded body[data-ft-page="dashboard"] .sidebar > .nav-section-label:first-of-type,
+html.ft-embedded body[data-ft-page="dashboard"] .sidebar > a.nav-link,
+html.ft-embedded body[data-ft-page="dashboard"] .sidebar-bottom,
+html.ft-embedded body[data-ft-page="dashboard"] .footer,
+html.ft-embedded body[data-ft-page="dashboard"] .main-content > p:has(> a[href="/fries"]){display:none !important;}
+
+/* Engineering Lab */
+html.ft-embedded body[data-ft-page="engineering"] .sidebar > .brand,
+html.ft-embedded body[data-ft-page="engineering"] .sidebar > .sectionlabel:first-of-type,
+html.ft-embedded body[data-ft-page="engineering"] .sidebar > nav:not(#sections),
+html.ft-embedded body[data-ft-page="engineering"] footer{display:none !important;}
+
+/* Unified Robot Workcell v0.44 */
+html.ft-embedded body[data-ft-page="robot-workcell"] header.titlebar,
+html.ft-embedded body[data-ft-page="robot-workcell"] footer.statusbar{display:none !important;}
+html.ft-embedded body[data-ft-page="robot-workcell"] .app{height:100vh !important;}
+
+/* Robot Validation Studio v0.35 */
+html.ft-embedded body[data-ft-page="robot-validation"] header.app-titlebar,
+html.ft-embedded body[data-ft-page="robot-validation"] footer.statusbar{display:none !important;}
+html.ft-embedded body[data-ft-page="robot-validation"] .ft-app{grid-template-rows:80px minmax(260px,1fr) 206px !important;min-height:0 !important;height:100vh !important;}
+
+/* Robot Manufacturing v0.32, Gantry Optimizer v0.33, External Axis v0.31, Classic Robot Studio, Robot Paths */
+html.ft-embedded body[data-ft-page="robot-manufacturing"] header.top,
+html.ft-embedded body[data-ft-page="gantry-optimizer"] header.top,
+html.ft-embedded body[data-ft-page="gantry-optimizer"] footer,
+html.ft-embedded body[data-ft-page="external-axis-studio"] header.header,
+html.ft-embedded body[data-ft-page="robot-studio"] header.rs-header,
+html.ft-embedded body[data-ft-page="robotpaths"] header.top{display:none !important;}
+html.ft-embedded body[data-ft-page="external-axis-studio"] .columns{min-height:calc(100vh - 64px) !important;}
+html.ft-embedded body[data-ft-page="gantry-optimizer"] .gridMain{min-height:calc(100vh - 110px) !important;}
+html.ft-embedded body[data-ft-page="robot-manufacturing"] .mainGrid{min-height:calc(100vh - 110px) !important;}
+
+/* Heavy Robots, OEM Cobots, Joint Accuracy Lab, Motion Studio, Production Studio */
+html.ft-embedded body[data-ft-page="heavy-robots"] > header,
+html.ft-embedded body[data-ft-page="heavy-robots"] > nav,
+html.ft-embedded body[data-ft-page="oem-cobots"] > header,
+html.ft-embedded body[data-ft-page="oem-cobots"] > nav,
+html.ft-embedded body[data-ft-page="robot-accuracy"] > header,
+html.ft-embedded body[data-ft-page="robot-accuracy"] > nav,
+html.ft-embedded body[data-ft-page="motion-studio"] > header,
+html.ft-embedded body[data-ft-page="motion-studio"] footer,
+html.ft-embedded body[data-ft-page="production-studio"] header.header,
+html.ft-embedded body[data-ft-page="production-studio"] nav.navbar,
+html.ft-embedded body[data-ft-page="production-studio"] footer{display:none !important;}
+
+/* Manufacturing / CNC CAM / XYZ Gantry / Quick Flow */
+html.ft-embedded body[data-ft-page="manufacturing"] aside.rail,
+html.ft-embedded body[data-ft-page="manufacturing"] .workspace > header,
+html.ft-embedded body[data-ft-page="manufacturing"] footer{display:none !important;}
+html.ft-embedded body[data-ft-page="manufacturing"] .workspace{width:100% !important;max-width:100% !important;padding:10px 14px !important;}
+
+/* Visual Analytics Studio */
+html.ft-embedded body[data-ft-page="analytics-studio"] header.system-head,
+html.ft-embedded body[data-ft-page="analytics-studio"] .studio-nav > .group-title:first-child,
+html.ft-embedded body[data-ft-page="analytics-studio"] .studio-nav > a,
+html.ft-embedded body[data-ft-page="analytics-studio"] footer.work-footer{display:none !important;}
+html.ft-embedded body[data-ft-page="analytics-studio"] .studio-layout{min-height:100vh !important;}
+
+/* Universal project builder: outer Studio owns the navigation in embedded mode. */
+html.ft-embedded body[data-ft-page="project-builder"] > header{display:none !important;}

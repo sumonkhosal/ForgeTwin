@@ -1,0 +1,489 @@
+{
+  "slug": "column_drill_reference",
+  "title": "Industrial column drilling machine / S\u00e4ulenbohrmaschine",
+  "units_step": "millimetres",
+  "units_glb": "metres",
+  "bounds_mm": [
+    -332.6,
+    -485.1,
+    -0.1,
+    438.0,
+    560.1,
+    2022.2
+  ],
+  "parts": 76,
+  "triangles_glb": 97555,
+  "components": [
+    {
+      "name": "Cast_iron_floor_base",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 91051758.0
+    },
+    {
+      "name": "Base_machined_pad",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 7657752.6
+    },
+    {
+      "name": "Base_T_slot_-1",
+      "group": "static",
+      "material": "black",
+      "volume_mm3": 34468.6
+    },
+    {
+      "name": "Base_T_slot_1",
+      "group": "static",
+      "material": "black",
+      "volume_mm3": 34468.6
+    },
+    {
+      "name": "Ground_precision_column",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 50327026.3
+    },
+    {
+      "name": "Bottom_column_collar",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 2814298.4
+    },
+    {
+      "name": "Table_adjustable_collar",
+      "group": "table_z",
+      "material": "dark",
+      "volume_mm3": 2771839.8
+    },
+    {
+      "name": "Table_collar_lock_arm",
+      "group": "table_z",
+      "material": "metal",
+      "volume_mm3": 318122.6
+    },
+    {
+      "name": "Table_vertical_support",
+      "group": "table_z",
+      "material": "steel",
+      "volume_mm3": 9540373.6
+    },
+    {
+      "name": "T_slot_machine_table",
+      "group": "table_z",
+      "material": "metal",
+      "volume_mm3": 26148730.0
+    },
+    {
+      "name": "Upper_table_surface",
+      "group": "table_z",
+      "material": "steel",
+      "volume_mm3": 4591607.5
+    },
+    {
+      "name": "Table_T_slot_-180",
+      "group": "table_z",
+      "material": "black",
+      "volume_mm3": 64930.2
+    },
+    {
+      "name": "Table_T_slot_0",
+      "group": "table_z",
+      "material": "black",
+      "volume_mm3": 64930.2
+    },
+    {
+      "name": "Table_T_slot_180",
+      "group": "table_z",
+      "material": "black",
+      "volume_mm3": 64930.2
+    },
+    {
+      "name": "Table_edge_clamp_0",
+      "group": "table_z",
+      "material": "dark",
+      "volume_mm3": 143694.1
+    },
+    {
+      "name": "Table_edge_clamp_1",
+      "group": "table_z",
+      "material": "dark",
+      "volume_mm3": 143694.1
+    },
+    {
+      "name": "Machine_vise_base",
+      "group": "table_z",
+      "material": "dark",
+      "volume_mm3": 6034330.7
+    },
+    {
+      "name": "Vise_fixed_jaw",
+      "group": "table_z",
+      "material": "steel",
+      "volume_mm3": 1346530.9
+    },
+    {
+      "name": "Vise_mobile_jaw",
+      "group": "table_z",
+      "material": "steel",
+      "volume_mm3": 1346530.9
+    },
+    {
+      "name": "Vise_adjustment_screw",
+      "group": "table_z",
+      "material": "metal",
+      "volume_mm3": 210587.2
+    },
+    {
+      "name": "Workpiece_drilling_sample",
+      "group": "workpiece",
+      "material": "brass",
+      "volume_mm3": 1449501.1
+    },
+    {
+      "name": "Upper_head_main_casting",
+      "group": "static",
+      "material": "light",
+      "volume_mm3": 148823960.7
+    },
+    {
+      "name": "Upper_head_top_cover",
+      "group": "static",
+      "material": "blue",
+      "volume_mm3": 53358480.3
+    },
+    {
+      "name": "Side_gear_cover_left",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 4628400.0
+    },
+    {
+      "name": "Head_back_flange",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 9473681.5
+    },
+    {
+      "name": "Motor_housing",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 20271063.8
+    },
+    {
+      "name": "Motor_fin_0",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 54286.7
+    },
+    {
+      "name": "Motor_fin_1",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 54286.7
+    },
+    {
+      "name": "Motor_fin_2",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 54286.7
+    },
+    {
+      "name": "Motor_fin_3",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 54286.7
+    },
+    {
+      "name": "Motor_fin_4",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 54286.7
+    },
+    {
+      "name": "Motor_fin_5",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 54286.7
+    },
+    {
+      "name": "Motor_fin_6",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 54286.7
+    },
+    {
+      "name": "Motor_fin_7",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 54286.7
+    },
+    {
+      "name": "Motor_fin_8",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 54286.7
+    },
+    {
+      "name": "Motor_fin_9",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 54286.7
+    },
+    {
+      "name": "Motor_vent_end",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 4679559.3
+    },
+    {
+      "name": "Spindle_bearing_bore",
+      "group": "quill",
+      "material": "dark",
+      "volume_mm3": 6647610.1
+    },
+    {
+      "name": "Quill_sliding_tube",
+      "group": "quill",
+      "material": "metal",
+      "volume_mm3": 3054130.7
+    },
+    {
+      "name": "Quill_guide_collar",
+      "group": "quill",
+      "material": "steel",
+      "volume_mm3": 982533.1
+    },
+    {
+      "name": "Spindle_MT3_taper",
+      "group": "quill",
+      "material": "steel",
+      "volume_mm3": 431822.4
+    },
+    {
+      "name": "Three_jaw_drill_chuck",
+      "group": "quill",
+      "material": "dark",
+      "volume_mm3": 284569.7
+    },
+    {
+      "name": "Chuck_grip_0",
+      "group": "quill",
+      "material": "steel",
+      "volume_mm3": 14561.3
+    },
+    {
+      "name": "Chuck_grip_1",
+      "group": "quill",
+      "material": "steel",
+      "volume_mm3": 14561.3
+    },
+    {
+      "name": "Chuck_grip_2",
+      "group": "quill",
+      "material": "steel",
+      "volume_mm3": 14561.3
+    },
+    {
+      "name": "Drill_bit_shank",
+      "group": "quill",
+      "material": "metal",
+      "volume_mm3": 45553.1
+    },
+    {
+      "name": "Twist_drill_tip",
+      "group": "quill",
+      "material": "steel",
+      "volume_mm3": 3022.8
+    },
+    {
+      "name": "Feed_handle_hub",
+      "group": "quill",
+      "material": "steel",
+      "volume_mm3": 413512.1
+    },
+    {
+      "name": "Feed_spoke_0",
+      "group": "quill",
+      "material": "metal",
+      "volume_mm3": 158451.1
+    },
+    {
+      "name": "Feed_knob_0",
+      "group": "quill",
+      "material": "dark",
+      "volume_mm3": 126819.8
+    },
+    {
+      "name": "Feed_spoke_1",
+      "group": "quill",
+      "material": "metal",
+      "volume_mm3": 158451.1
+    },
+    {
+      "name": "Feed_knob_1",
+      "group": "quill",
+      "material": "dark",
+      "volume_mm3": 126819.8
+    },
+    {
+      "name": "Feed_spoke_2",
+      "group": "quill",
+      "material": "metal",
+      "volume_mm3": 158451.1
+    },
+    {
+      "name": "Feed_knob_2",
+      "group": "quill",
+      "material": "dark",
+      "volume_mm3": 126819.8
+    },
+    {
+      "name": "Safety_shield_mast",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 259708.0
+    },
+    {
+      "name": "Safety_shield_cross",
+      "group": "static",
+      "material": "steel",
+      "volume_mm3": 223624.0
+    },
+    {
+      "name": "Polycarbonate_spindle_guard",
+      "group": "guard",
+      "material": "glass",
+      "volume_mm3": 693552.5
+    },
+    {
+      "name": "Guard_top_frame",
+      "group": "guard",
+      "material": "metal",
+      "volume_mm3": 113797.6
+    },
+    {
+      "name": "Guard_side_frame_-1",
+      "group": "guard",
+      "material": "metal",
+      "volume_mm3": 50717.2
+    },
+    {
+      "name": "Guard_side_frame_1",
+      "group": "guard",
+      "material": "metal",
+      "volume_mm3": 50717.2
+    },
+    {
+      "name": "Drill_control_box",
+      "group": "static",
+      "material": "white",
+      "volume_mm3": 12864402.3
+    },
+    {
+      "name": "Speed_selector_plate",
+      "group": "static",
+      "material": "dark",
+      "volume_mm3": 115500.0
+    },
+    {
+      "name": "Indicator_light_0",
+      "group": "static",
+      "material": "green",
+      "volume_mm3": 8494.9
+    },
+    {
+      "name": "Indicator_light_1",
+      "group": "static",
+      "material": "yellow",
+      "volume_mm3": 8494.9
+    },
+    {
+      "name": "Indicator_light_2",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 8494.9
+    },
+    {
+      "name": "Emergency_off_red",
+      "group": "static",
+      "material": "red",
+      "volume_mm3": 168992.6
+    },
+    {
+      "name": "Coolant_maintenance_tube",
+      "group": "static",
+      "material": "blue",
+      "volume_mm3": 356987.0
+    },
+    {
+      "name": "Spiral_cable_exit",
+      "group": "static",
+      "material": "black",
+      "volume_mm3": 338445.6
+    },
+    {
+      "name": "Head_bolt_0",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 12315.0
+    },
+    {
+      "name": "Head_bolt_1",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 12315.0
+    },
+    {
+      "name": "Head_bolt_2",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 12315.0
+    },
+    {
+      "name": "Head_bolt_3",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 12315.0
+    },
+    {
+      "name": "Head_bolt_4",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 12315.0
+    },
+    {
+      "name": "Head_bolt_5",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 12315.0
+    },
+    {
+      "name": "Head_bolt_6",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 12315.0
+    },
+    {
+      "name": "Head_bolt_7",
+      "group": "static",
+      "material": "metal",
+      "volume_mm3": 12315.0
+    }
+  ],
+  "caveats": [
+    "Original independently modeled visual engineering study, not OEM CAD",
+    "Exterior fine details approximate unless explicitly specified",
+    "Not a validated collision, dynamic, safety or machine manufacturing model"
+  ],
+  "type": "column_drill",
+  "published_reference": "ALZMETALL ALZSTAR 30/S class",
+  "steel_drilling_capacity_mm": 30,
+  "spindle_stroke_mm": 140,
+  "spindle_taper": "MT3",
+  "reference_urls": [
+    "https://alzmetall.de/en/produkt/alzstar-30-s-2/",
+    "https://www.hahn-kolb.de/ALZMETALL-ALZSTAR-30S-pillar-drill/ZM1603%207.sku/en/US/EUR/"
+  ],
+  "model_assumptions": "Original detailed visual study; castings, head external dimensions, drive, guards and table approximate."
+}

@@ -1,0 +1,7614 @@
+{
+  "format": "forgetwin-asset-package-1",
+  "payload": {
+    "schema": "forgetwin-universal-project-1",
+    "name": "FT Survey | Civilian inspection product network — editable migration",
+    "days": 56,
+    "seed": 42,
+    "electricity_eur_kwh": 0.19,
+    "labor_eur_hour": 35,
+    "plants": [
+      {
+        "id": "airframe",
+        "name": "Airframe supply",
+        "workers": 8,
+        "shift_hours": 16,
+        "width": 40,
+        "depth": 30
+      },
+      {
+        "id": "electronics",
+        "name": "Electronics supply",
+        "workers": 8,
+        "shift_hours": 16,
+        "width": 40,
+        "depth": 30
+      },
+      {
+        "id": "modules",
+        "name": "Module supply",
+        "workers": 8,
+        "shift_hours": 16,
+        "width": 40,
+        "depth": 30
+      },
+      {
+        "id": "optics",
+        "name": "Imaging supply",
+        "workers": 6,
+        "shift_hours": 16,
+        "width": 40,
+        "depth": 30
+      },
+      {
+        "id": "assembly",
+        "name": "Final integration",
+        "workers": 12,
+        "shift_hours": 16,
+        "width": 40,
+        "depth": 30
+      },
+      {
+        "id": "quality",
+        "name": "Quality & dispatch",
+        "workers": 8,
+        "shift_hours": 16,
+        "width": 40,
+        "depth": 30
+      },
+      {
+        "id": "dealer_eu",
+        "name": "Regional distribution",
+        "workers": 4,
+        "shift_hours": 16,
+        "width": 40,
+        "depth": 30
+      },
+      {
+        "id": "dealer_ex",
+        "name": "Export distribution",
+        "workers": 4,
+        "shift_hours": 16,
+        "width": 40,
+        "depth": 30
+      }
+    ],
+    "materials": [
+      {
+        "id": "airframe_kits",
+        "name": "Airframe Kits"
+      },
+      {
+        "id": "electronics_kits",
+        "name": "Electronics Kits"
+      },
+      {
+        "id": "electronics_ready",
+        "name": "Electronics Ready"
+      },
+      {
+        "id": "electronics_received",
+        "name": "Electronics Received"
+      },
+      {
+        "id": "environment_reviewed",
+        "name": "Environment Reviewed"
+      },
+      {
+        "id": "finished",
+        "name": "Finished"
+      },
+      {
+        "id": "frame_dwell",
+        "name": "Frame Dwell"
+      },
+      {
+        "id": "frame_reviewed",
+        "name": "Frame Reviewed"
+      },
+      {
+        "id": "frames",
+        "name": "Frames"
+      },
+      {
+        "id": "imaging_kits",
+        "name": "Imaging Kits"
+      },
+      {
+        "id": "imaging_ready",
+        "name": "Imaging Ready"
+      },
+      {
+        "id": "imaging_received",
+        "name": "Imaging Received"
+      },
+      {
+        "id": "integrated",
+        "name": "Integrated"
+      },
+      {
+        "id": "module_kits",
+        "name": "Module Kits"
+      },
+      {
+        "id": "modules_ready",
+        "name": "Modules Ready"
+      },
+      {
+        "id": "modules_received",
+        "name": "Modules Received"
+      },
+      {
+        "id": "packaging_kits",
+        "name": "Packaging Kits"
+      },
+      {
+        "id": "power_kits",
+        "name": "Power Kits"
+      },
+      {
+        "id": "repaired",
+        "name": "Repaired"
+      },
+      {
+        "id": "rework",
+        "name": "Rework"
+      }
+    ],
+    "buffers": [
+      {
+        "id": "buffer-1",
+        "plant": "airframe",
+        "material": "airframe_kits",
+        "capacity": 220,
+        "initial": 180
+      },
+      {
+        "id": "buffer-2",
+        "plant": "electronics",
+        "material": "electronics_kits",
+        "capacity": 220,
+        "initial": 180
+      },
+      {
+        "id": "buffer-3",
+        "plant": "modules",
+        "material": "module_kits",
+        "capacity": 220,
+        "initial": 180
+      },
+      {
+        "id": "buffer-4",
+        "plant": "optics",
+        "material": "imaging_kits",
+        "capacity": 220,
+        "initial": 180
+      },
+      {
+        "id": "buffer-5",
+        "plant": "assembly",
+        "material": "power_kits",
+        "capacity": 220,
+        "initial": 180
+      },
+      {
+        "id": "buffer-6",
+        "plant": "assembly",
+        "material": "packaging_kits",
+        "capacity": 220,
+        "initial": 180
+      },
+      {
+        "id": "buffer-7",
+        "plant": "airframe",
+        "material": "frame_reviewed",
+        "capacity": 60,
+        "initial": 0
+      },
+      {
+        "id": "buffer-8",
+        "plant": "airframe",
+        "material": "frame_dwell",
+        "capacity": 60,
+        "initial": 0
+      },
+      {
+        "id": "buffer-9",
+        "plant": "airframe",
+        "material": "frames",
+        "capacity": 60,
+        "initial": 0
+      },
+      {
+        "id": "buffer-10",
+        "plant": "electronics",
+        "material": "electronics_received",
+        "capacity": 60,
+        "initial": 0
+      },
+      {
+        "id": "buffer-11",
+        "plant": "electronics",
+        "material": "electronics_ready",
+        "capacity": 60,
+        "initial": 0
+      },
+      {
+        "id": "buffer-12",
+        "plant": "modules",
+        "material": "modules_received",
+        "capacity": 60,
+        "initial": 0
+      },
+      {
+        "id": "buffer-13",
+        "plant": "modules",
+        "material": "modules_ready",
+        "capacity": 60,
+        "initial": 0
+      },
+      {
+        "id": "buffer-14",
+        "plant": "optics",
+        "material": "imaging_received",
+        "capacity": 60,
+        "initial": 0
+      },
+      {
+        "id": "buffer-15",
+        "plant": "optics",
+        "material": "imaging_ready",
+        "capacity": 60,
+        "initial": 0
+      },
+      {
+        "id": "buffer-16",
+        "plant": "assembly",
+        "material": "integrated",
+        "capacity": 60,
+        "initial": 0
+      },
+      {
+        "id": "buffer-17",
+        "plant": "assembly",
+        "material": "environment_reviewed",
+        "capacity": 60,
+        "initial": 0
+      },
+      {
+        "id": "buffer-18",
+        "plant": "quality",
+        "material": "finished",
+        "capacity": 60,
+        "initial": 0
+      },
+      {
+        "id": "buffer-19",
+        "plant": "quality",
+        "material": "repaired",
+        "capacity": 60,
+        "initial": 0
+      },
+      {
+        "id": "buffer-20",
+        "plant": "dealer_eu",
+        "material": "finished",
+        "capacity": 60,
+        "initial": 0
+      },
+      {
+        "id": "buffer-21",
+        "plant": "dealer_ex",
+        "material": "finished",
+        "capacity": 60,
+        "initial": 0
+      },
+      {
+        "id": "buffer-22",
+        "plant": "assembly",
+        "material": "frames",
+        "capacity": 60,
+        "initial": 0
+      },
+      {
+        "id": "buffer-23",
+        "plant": "assembly",
+        "material": "electronics_ready",
+        "capacity": 60,
+        "initial": 0
+      },
+      {
+        "id": "buffer-24",
+        "plant": "assembly",
+        "material": "modules_ready",
+        "capacity": 60,
+        "initial": 0
+      },
+      {
+        "id": "buffer-25",
+        "plant": "assembly",
+        "material": "imaging_ready",
+        "capacity": 60,
+        "initial": 0
+      },
+      {
+        "id": "buffer-26",
+        "plant": "quality",
+        "material": "environment_reviewed",
+        "capacity": 60,
+        "initial": 0
+      },
+      {
+        "id": "buffer-27",
+        "plant": "dealer_eu",
+        "material": "finished",
+        "capacity": 60,
+        "initial": 0
+      },
+      {
+        "id": "buffer-28",
+        "plant": "dealer_ex",
+        "material": "finished",
+        "capacity": 60,
+        "initial": 0
+      },
+      {
+        "id": "buffer-29",
+        "plant": "quality",
+        "material": "rework",
+        "capacity": 60,
+        "initial": 0
+      }
+    ],
+    "stations": [
+      {
+        "id": "F10",
+        "name": "Incoming material review",
+        "plant": "airframe",
+        "kind": "bench",
+        "minutes": 35,
+        "positions": 2,
+        "workers": 1,
+        "kw": 3,
+        "continuous": false,
+        "reject_pct": 0,
+        "width": 5,
+        "depth": 4,
+        "height": 3,
+        "inputs": {
+          "buffer-1": 1
+        },
+        "output": "buffer-7",
+        "reject_to": "",
+        "x": 2.25,
+        "z": 1.5500000000000007
+      },
+      {
+        "id": "F20",
+        "name": "Airframe service dwell",
+        "plant": "airframe",
+        "kind": "oven",
+        "minutes": 180,
+        "positions": 4,
+        "workers": 0,
+        "kw": 12,
+        "continuous": true,
+        "reject_pct": 0,
+        "width": 5,
+        "depth": 4,
+        "height": 3,
+        "inputs": {
+          "buffer-7": 1
+        },
+        "output": "buffer-8",
+        "reject_to": "",
+        "x": 13.75,
+        "z": 1.5500000000000007
+      },
+      {
+        "id": "E30",
+        "name": "Airframe acceptance",
+        "plant": "airframe",
+        "kind": "test",
+        "minutes": 25,
+        "positions": 2,
+        "workers": 1,
+        "kw": 4,
+        "continuous": false,
+        "reject_pct": 1,
+        "width": 5,
+        "depth": 4,
+        "height": 3,
+        "inputs": {
+          "buffer-8": 1
+        },
+        "output": "buffer-9",
+        "reject_to": "",
+        "x": 2.25,
+        "z": 6.300000000000001
+      },
+      {
+        "id": "E10",
+        "name": "Electronics receiving",
+        "plant": "electronics",
+        "kind": "bench",
+        "minutes": 35,
+        "positions": 2,
+        "workers": 1,
+        "kw": 3,
+        "continuous": false,
+        "reject_pct": 0,
+        "width": 5,
+        "depth": 4,
+        "height": 3,
+        "inputs": {
+          "buffer-2": 1
+        },
+        "output": "buffer-10",
+        "reject_to": "",
+        "x": 2.25,
+        "z": 1.5500000000000007
+      },
+      {
+        "id": "E20",
+        "name": "Electronics QA",
+        "plant": "electronics",
+        "kind": "test",
+        "minutes": 25,
+        "positions": 2,
+        "workers": 1,
+        "kw": 4,
+        "continuous": false,
+        "reject_pct": 0,
+        "width": 5,
+        "depth": 4,
+        "height": 3,
+        "inputs": {
+          "buffer-10": 1
+        },
+        "output": "buffer-11",
+        "reject_to": "",
+        "x": 13.75,
+        "z": 1.5500000000000007
+      },
+      {
+        "id": "M10",
+        "name": "Subsystem receiving",
+        "plant": "modules",
+        "kind": "bench",
+        "minutes": 30,
+        "positions": 2,
+        "workers": 1,
+        "kw": 3,
+        "continuous": false,
+        "reject_pct": 0,
+        "width": 5,
+        "depth": 4,
+        "height": 3,
+        "inputs": {
+          "buffer-3": 1
+        },
+        "output": "buffer-12",
+        "reject_to": "",
+        "x": 2.25,
+        "z": 1.5500000000000007
+      },
+      {
+        "id": "M20",
+        "name": "Subsystem acceptance",
+        "plant": "modules",
+        "kind": "test",
+        "minutes": 30,
+        "positions": 2,
+        "workers": 1,
+        "kw": 4,
+        "continuous": false,
+        "reject_pct": 0,
+        "width": 5,
+        "depth": 4,
+        "height": 3,
+        "inputs": {
+          "buffer-12": 1
+        },
+        "output": "buffer-13",
+        "reject_to": "",
+        "x": 13.75,
+        "z": 1.5500000000000007
+      },
+      {
+        "id": "O10",
+        "name": "Imaging module receiving",
+        "plant": "optics",
+        "kind": "bench",
+        "minutes": 30,
+        "positions": 2,
+        "workers": 1,
+        "kw": 3,
+        "continuous": false,
+        "reject_pct": 0,
+        "width": 5,
+        "depth": 4,
+        "height": 3,
+        "inputs": {
+          "buffer-4": 1
+        },
+        "output": "buffer-14",
+        "reject_to": "",
+        "x": 2.25,
+        "z": 1.5500000000000007
+      },
+      {
+        "id": "O20",
+        "name": "Cleanroom QA hold",
+        "plant": "optics",
+        "kind": "test",
+        "minutes": 40,
+        "positions": 2,
+        "workers": 1,
+        "kw": 4,
+        "continuous": false,
+        "reject_pct": 0,
+        "width": 5,
+        "depth": 4,
+        "height": 3,
+        "inputs": {
+          "buffer-14": 1
+        },
+        "output": "buffer-15",
+        "reject_to": "",
+        "x": 13.75,
+        "z": 1.5500000000000007
+      },
+      {
+        "id": "C40",
+        "name": "Integration release",
+        "plant": "assembly",
+        "kind": "bench",
+        "minutes": 90,
+        "positions": 3,
+        "workers": 2,
+        "kw": 5,
+        "continuous": false,
+        "reject_pct": 0,
+        "width": 5,
+        "depth": 4,
+        "height": 3,
+        "inputs": {
+          "buffer-22": 1,
+          "buffer-23": 1,
+          "buffer-24": 1,
+          "buffer-25": 1,
+          "buffer-5": 1,
+          "buffer-6": 1
+        },
+        "output": "buffer-16",
+        "reject_to": "",
+        "x": 2.25,
+        "z": 1.5500000000000007
+      },
+      {
+        "id": "C50",
+        "name": "Environmental dwell",
+        "plant": "assembly",
+        "kind": "oven",
+        "minutes": 270,
+        "positions": 5,
+        "workers": 0,
+        "kw": 9,
+        "continuous": true,
+        "reject_pct": 0,
+        "width": 5,
+        "depth": 4,
+        "height": 3,
+        "inputs": {
+          "buffer-16": 1
+        },
+        "output": "buffer-17",
+        "reject_to": "",
+        "x": 19.5,
+        "z": 1.5500000000000007
+      },
+      {
+        "id": "Q10",
+        "name": "Final acceptance review",
+        "plant": "quality",
+        "kind": "test",
+        "minutes": 45,
+        "positions": 3,
+        "workers": 1,
+        "kw": 5,
+        "continuous": false,
+        "reject_pct": 4,
+        "width": 5,
+        "depth": 4,
+        "height": 3,
+        "inputs": {
+          "buffer-26": 1
+        },
+        "output": "buffer-18",
+        "reject_to": "buffer-29",
+        "x": 2.25,
+        "z": 1.5500000000000007
+      },
+      {
+        "id": "Q20",
+        "name": "Quality disposition / rework",
+        "plant": "quality",
+        "kind": "bench",
+        "minutes": 60,
+        "positions": 2,
+        "workers": 1,
+        "kw": 4,
+        "continuous": false,
+        "reject_pct": 0,
+        "width": 5,
+        "depth": 4,
+        "height": 3,
+        "inputs": {
+          "buffer-29": 1
+        },
+        "output": "buffer-19",
+        "reject_to": "",
+        "x": 19.5,
+        "z": 1.5500000000000007
+      },
+      {
+        "id": "Q30",
+        "name": "Independent retest",
+        "plant": "quality",
+        "kind": "test",
+        "minutes": 30,
+        "positions": 1,
+        "workers": 1,
+        "kw": 4,
+        "continuous": false,
+        "reject_pct": 10,
+        "width": 5,
+        "depth": 4,
+        "height": 3,
+        "inputs": {
+          "buffer-19": 1
+        },
+        "output": "buffer-18",
+        "reject_to": "",
+        "x": 31,
+        "z": 1.5500000000000007
+      },
+      {
+        "id": "D10",
+        "name": "Receiving & release",
+        "plant": "dealer_eu",
+        "kind": "bench",
+        "minutes": 30,
+        "positions": 2,
+        "workers": 1,
+        "kw": 2,
+        "continuous": false,
+        "reject_pct": 0,
+        "width": 5,
+        "depth": 4,
+        "height": 3,
+        "inputs": {
+          "buffer-27": 1
+        },
+        "output": "buffer-20",
+        "reject_to": "",
+        "x": 2.25,
+        "z": 1.5500000000000007
+      },
+      {
+        "id": "D20",
+        "name": "Receiving & release",
+        "plant": "dealer_ex",
+        "kind": "bench",
+        "minutes": 30,
+        "positions": 2,
+        "workers": 1,
+        "kw": 2,
+        "continuous": false,
+        "reject_pct": 0,
+        "width": 5,
+        "depth": 4,
+        "height": 3,
+        "inputs": {
+          "buffer-28": 1
+        },
+        "output": "buffer-21",
+        "reject_to": "",
+        "x": 2.25,
+        "z": 1.5500000000000007
+      }
+    ],
+    "suppliers": [
+      {
+        "id": "buy-airframe_kits",
+        "name": "Composite goods supplier",
+        "lead_min": 20160,
+        "review_min": 720,
+        "reorder_point": 150,
+        "target": 210,
+        "cost_eur": 260,
+        "buffer": "buffer-1"
+      },
+      {
+        "id": "buy-electronics_kits",
+        "name": "Electronics supplier",
+        "lead_min": 40320,
+        "review_min": 720,
+        "reorder_point": 150,
+        "target": 210,
+        "cost_eur": 420,
+        "buffer": "buffer-2"
+      },
+      {
+        "id": "buy-module_kits",
+        "name": "Qualified subsystem supplier",
+        "lead_min": 20160,
+        "review_min": 720,
+        "reorder_point": 150,
+        "target": 210,
+        "cost_eur": 360,
+        "buffer": "buffer-3"
+      },
+      {
+        "id": "buy-imaging_kits",
+        "name": "Commercial imaging supplier",
+        "lead_min": 40320,
+        "review_min": 720,
+        "reorder_point": 150,
+        "target": 210,
+        "cost_eur": 250,
+        "buffer": "buffer-4"
+      },
+      {
+        "id": "buy-power_kits",
+        "name": "Qualified power module supplier",
+        "lead_min": 20160,
+        "review_min": 720,
+        "reorder_point": 150,
+        "target": 210,
+        "cost_eur": 180,
+        "buffer": "buffer-5"
+      },
+      {
+        "id": "buy-packaging_kits",
+        "name": "Packaging supplier",
+        "lead_min": 10080,
+        "review_min": 720,
+        "reorder_point": 150,
+        "target": 210,
+        "cost_eur": 35,
+        "buffer": "buffer-6"
+      }
+    ],
+    "routes": [
+      {
+        "id": "EG",
+        "name": "truck",
+        "lead_min": 360,
+        "interval_min": 720,
+        "capacity": 24,
+        "fleet": 2,
+        "cost_eur": 120,
+        "source": "buffer-9",
+        "destination": "buffer-22"
+      },
+      {
+        "id": "EE",
+        "name": "truck",
+        "lead_min": 480,
+        "interval_min": 720,
+        "capacity": 24,
+        "fleet": 2,
+        "cost_eur": 150,
+        "source": "buffer-11",
+        "destination": "buffer-23"
+      },
+      {
+        "id": "MM",
+        "name": "truck",
+        "lead_min": 360,
+        "interval_min": 720,
+        "capacity": 24,
+        "fleet": 2,
+        "cost_eur": 120,
+        "source": "buffer-13",
+        "destination": "buffer-24"
+      },
+      {
+        "id": "OO",
+        "name": "truck",
+        "lead_min": 480,
+        "interval_min": 720,
+        "capacity": 24,
+        "fleet": 2,
+        "cost_eur": 150,
+        "source": "buffer-15",
+        "destination": "buffer-25"
+      },
+      {
+        "id": "AQ",
+        "name": "trolley",
+        "lead_min": 20,
+        "interval_min": 60,
+        "capacity": 6,
+        "fleet": 2,
+        "cost_eur": 8,
+        "source": "buffer-17",
+        "destination": "buffer-26"
+      },
+      {
+        "id": "EU",
+        "name": "truck",
+        "lead_min": 4320,
+        "interval_min": 1440,
+        "capacity": 24,
+        "fleet": 8,
+        "cost_eur": 300,
+        "source": "buffer-18",
+        "destination": "buffer-27"
+      },
+      {
+        "id": "PE",
+        "name": "air cargo (abstract)",
+        "lead_min": 7200,
+        "interval_min": 1440,
+        "capacity": 24,
+        "fleet": 12,
+        "cost_eur": 700,
+        "source": "buffer-18",
+        "destination": "buffer-28"
+      }
+    ],
+    "demand": [
+      {
+        "id": "delivered_eu",
+        "daily": 4,
+        "buffer": "buffer-20"
+      },
+      {
+        "id": "delivered_ex",
+        "daily": 2,
+        "buffer": "buffer-21"
+      }
+    ],
+    "traceability": true,
+    "detail_playback": true,
+    "playback_event_limit": 100000,
+    "geometry": {
+      "airframe": {
+        "assets": [
+          {
+            "id": "build-wall-1",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 0,
+            "z": -14.3,
+            "yaw": 0,
+            "params": {
+              "width": 38.8,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-2",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": -19.299999999999997,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 0.2,
+              "depth": 28.400000000000002,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-3",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 19.299999999999997,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 0.2,
+              "depth": 28.400000000000002,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-4",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": -10.45,
+            "z": 14.3,
+            "yaw": 0,
+            "params": {
+              "width": 17.9,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-5",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 10.45,
+            "z": 14.3,
+            "yaw": 0,
+            "params": {
+              "width": 17.9,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-1",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -13.700000000000001,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-2",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-3",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-4",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-5",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-6",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 13.699999999999998,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-7",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -13.700000000000001,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-8",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-9",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-10",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-11",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-12",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 13.699999999999998,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-roof_panel-1",
+            "type": "roof_panel",
+            "name": "Display roof panel",
+            "x": 0,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 38.8,
+              "depth": 28.8,
+              "height": 8
+            }
+          },
+          {
+            "id": "auto-F10-1",
+            "name": "Incoming material review · 1",
+            "type": "custom_mesh",
+            "x": -15.25,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 0
+          },
+          {
+            "id": "auto-F10-2",
+            "name": "Incoming material review · 2",
+            "type": "custom_mesh",
+            "x": -9.5,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 0
+          },
+          {
+            "id": "auto-F20-1",
+            "name": "Airframe service dwell · 1",
+            "type": "custom_mesh",
+            "x": -3.75,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 1
+          },
+          {
+            "id": "auto-F20-2",
+            "name": "Airframe service dwell · 2",
+            "type": "custom_mesh",
+            "x": 2,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 1
+          },
+          {
+            "id": "auto-F20-3",
+            "name": "Airframe service dwell · 3",
+            "type": "custom_mesh",
+            "x": 7.75,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 1
+          },
+          {
+            "id": "auto-F20-4",
+            "name": "Airframe service dwell · 4",
+            "type": "custom_mesh",
+            "x": 13.5,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 1
+          },
+          {
+            "id": "auto-E30-1",
+            "name": "Airframe acceptance · 1",
+            "type": "custom_mesh",
+            "x": -15.25,
+            "z": -6.699999999999999,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 2
+          },
+          {
+            "id": "auto-E30-2",
+            "name": "Airframe acceptance · 2",
+            "type": "custom_mesh",
+            "x": -9.5,
+            "z": -6.699999999999999,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 2
+          },
+          {
+            "id": "auto-buffer-buffer-1",
+            "name": "Buffer buffer-1",
+            "type": "storage_zone",
+            "x": 17.25,
+            "z": -12.95,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          },
+          {
+            "id": "auto-buffer-buffer-7",
+            "name": "Buffer buffer-7",
+            "type": "storage_zone",
+            "x": 17.25,
+            "z": -11.2,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          },
+          {
+            "id": "auto-buffer-buffer-8",
+            "name": "Buffer buffer-8",
+            "type": "storage_zone",
+            "x": 17.25,
+            "z": -9.45,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          },
+          {
+            "id": "auto-buffer-buffer-9",
+            "name": "Buffer buffer-9",
+            "type": "storage_zone",
+            "x": -5.75,
+            "z": -8.2,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          }
+        ],
+        "bindings": {
+          "F10": "auto-F10-1",
+          "F20": "auto-F20-1",
+          "E30": "auto-E30-1"
+        }
+      },
+      "electronics": {
+        "assets": [
+          {
+            "id": "build-wall-1",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 0,
+            "z": -14.3,
+            "yaw": 0,
+            "params": {
+              "width": 38.8,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-2",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": -19.299999999999997,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 0.2,
+              "depth": 28.400000000000002,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-3",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 19.299999999999997,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 0.2,
+              "depth": 28.400000000000002,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-4",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": -10.45,
+            "z": 14.3,
+            "yaw": 0,
+            "params": {
+              "width": 17.9,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-5",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 10.45,
+            "z": 14.3,
+            "yaw": 0,
+            "params": {
+              "width": 17.9,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-1",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -13.700000000000001,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-2",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-3",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-4",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-5",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-6",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 13.699999999999998,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-7",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -13.700000000000001,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-8",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-9",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-10",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-11",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-12",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 13.699999999999998,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-roof_panel-1",
+            "type": "roof_panel",
+            "name": "Display roof panel",
+            "x": 0,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 38.8,
+              "depth": 28.8,
+              "height": 8
+            }
+          },
+          {
+            "id": "auto-E10-1",
+            "name": "Electronics receiving · 1",
+            "type": "custom_mesh",
+            "x": -15.25,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 0
+          },
+          {
+            "id": "auto-E10-2",
+            "name": "Electronics receiving · 2",
+            "type": "custom_mesh",
+            "x": -9.5,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 0
+          },
+          {
+            "id": "auto-E20-1",
+            "name": "Electronics QA · 1",
+            "type": "custom_mesh",
+            "x": -3.75,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 2
+          },
+          {
+            "id": "auto-E20-2",
+            "name": "Electronics QA · 2",
+            "type": "custom_mesh",
+            "x": 2,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 2
+          },
+          {
+            "id": "auto-buffer-buffer-2",
+            "name": "Buffer buffer-2",
+            "type": "storage_zone",
+            "x": 5.75,
+            "z": -12.95,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          },
+          {
+            "id": "auto-buffer-buffer-10",
+            "name": "Buffer buffer-10",
+            "type": "storage_zone",
+            "x": 7.5,
+            "z": -12.95,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          },
+          {
+            "id": "auto-buffer-buffer-11",
+            "name": "Buffer buffer-11",
+            "type": "storage_zone",
+            "x": 9.25,
+            "z": -12.95,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          }
+        ],
+        "bindings": {
+          "E10": "auto-E10-1",
+          "E20": "auto-E20-1"
+        }
+      },
+      "modules": {
+        "assets": [
+          {
+            "id": "build-wall-1",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 0,
+            "z": -14.3,
+            "yaw": 0,
+            "params": {
+              "width": 38.8,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-2",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": -19.299999999999997,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 0.2,
+              "depth": 28.400000000000002,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-3",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 19.299999999999997,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 0.2,
+              "depth": 28.400000000000002,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-4",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": -10.45,
+            "z": 14.3,
+            "yaw": 0,
+            "params": {
+              "width": 17.9,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-5",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 10.45,
+            "z": 14.3,
+            "yaw": 0,
+            "params": {
+              "width": 17.9,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-1",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -13.700000000000001,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-2",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-3",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-4",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-5",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-6",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 13.699999999999998,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-7",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -13.700000000000001,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-8",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-9",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-10",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-11",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-12",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 13.699999999999998,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-roof_panel-1",
+            "type": "roof_panel",
+            "name": "Display roof panel",
+            "x": 0,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 38.8,
+              "depth": 28.8,
+              "height": 8
+            }
+          },
+          {
+            "id": "auto-M10-1",
+            "name": "Subsystem receiving · 1",
+            "type": "custom_mesh",
+            "x": -15.25,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 0
+          },
+          {
+            "id": "auto-M10-2",
+            "name": "Subsystem receiving · 2",
+            "type": "custom_mesh",
+            "x": -9.5,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 0
+          },
+          {
+            "id": "auto-M20-1",
+            "name": "Subsystem acceptance · 1",
+            "type": "custom_mesh",
+            "x": -3.75,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 2
+          },
+          {
+            "id": "auto-M20-2",
+            "name": "Subsystem acceptance · 2",
+            "type": "custom_mesh",
+            "x": 2,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 2
+          },
+          {
+            "id": "auto-buffer-buffer-3",
+            "name": "Buffer buffer-3",
+            "type": "storage_zone",
+            "x": 5.75,
+            "z": -12.95,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          },
+          {
+            "id": "auto-buffer-buffer-12",
+            "name": "Buffer buffer-12",
+            "type": "storage_zone",
+            "x": 7.5,
+            "z": -12.95,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          },
+          {
+            "id": "auto-buffer-buffer-13",
+            "name": "Buffer buffer-13",
+            "type": "storage_zone",
+            "x": 9.25,
+            "z": -12.95,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          }
+        ],
+        "bindings": {
+          "M10": "auto-M10-1",
+          "M20": "auto-M20-1"
+        }
+      },
+      "optics": {
+        "assets": [
+          {
+            "id": "build-wall-1",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 0,
+            "z": -14.3,
+            "yaw": 0,
+            "params": {
+              "width": 38.8,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-2",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": -19.299999999999997,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 0.2,
+              "depth": 28.400000000000002,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-3",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 19.299999999999997,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 0.2,
+              "depth": 28.400000000000002,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-4",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": -10.45,
+            "z": 14.3,
+            "yaw": 0,
+            "params": {
+              "width": 17.9,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-5",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 10.45,
+            "z": 14.3,
+            "yaw": 0,
+            "params": {
+              "width": 17.9,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-1",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -13.700000000000001,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-2",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-3",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-4",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-5",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-6",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 13.699999999999998,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-7",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -13.700000000000001,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-8",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-9",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-10",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-11",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-12",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 13.699999999999998,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-roof_panel-1",
+            "type": "roof_panel",
+            "name": "Display roof panel",
+            "x": 0,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 38.8,
+              "depth": 28.8,
+              "height": 8
+            }
+          },
+          {
+            "id": "auto-O10-1",
+            "name": "Imaging module receiving · 1",
+            "type": "custom_mesh",
+            "x": -15.25,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 0
+          },
+          {
+            "id": "auto-O10-2",
+            "name": "Imaging module receiving · 2",
+            "type": "custom_mesh",
+            "x": -9.5,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 0
+          },
+          {
+            "id": "auto-O20-1",
+            "name": "Cleanroom QA hold · 1",
+            "type": "custom_mesh",
+            "x": -3.75,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 2
+          },
+          {
+            "id": "auto-O20-2",
+            "name": "Cleanroom QA hold · 2",
+            "type": "custom_mesh",
+            "x": 2,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 2
+          },
+          {
+            "id": "auto-buffer-buffer-4",
+            "name": "Buffer buffer-4",
+            "type": "storage_zone",
+            "x": 5.75,
+            "z": -12.95,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          },
+          {
+            "id": "auto-buffer-buffer-14",
+            "name": "Buffer buffer-14",
+            "type": "storage_zone",
+            "x": 7.5,
+            "z": -12.95,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          },
+          {
+            "id": "auto-buffer-buffer-15",
+            "name": "Buffer buffer-15",
+            "type": "storage_zone",
+            "x": 9.25,
+            "z": -12.95,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          }
+        ],
+        "bindings": {
+          "O10": "auto-O10-1",
+          "O20": "auto-O20-1"
+        }
+      },
+      "assembly": {
+        "assets": [
+          {
+            "id": "build-wall-1",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 0,
+            "z": -14.3,
+            "yaw": 0,
+            "params": {
+              "width": 38.8,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-2",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": -19.299999999999997,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 0.2,
+              "depth": 28.400000000000002,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-3",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 19.299999999999997,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 0.2,
+              "depth": 28.400000000000002,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-4",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": -10.45,
+            "z": 14.3,
+            "yaw": 0,
+            "params": {
+              "width": 17.9,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-5",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 10.45,
+            "z": 14.3,
+            "yaw": 0,
+            "params": {
+              "width": 17.9,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-1",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -13.700000000000001,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-2",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-3",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-4",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-5",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-6",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 13.699999999999998,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-7",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -13.700000000000001,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-8",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-9",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-10",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-11",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-12",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 13.699999999999998,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-roof_panel-1",
+            "type": "roof_panel",
+            "name": "Display roof panel",
+            "x": 0,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 38.8,
+              "depth": 28.8,
+              "height": 8
+            }
+          },
+          {
+            "id": "auto-C40-1",
+            "name": "Integration release · 1",
+            "type": "custom_mesh",
+            "x": -15.25,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 0
+          },
+          {
+            "id": "auto-C40-2",
+            "name": "Integration release · 2",
+            "type": "custom_mesh",
+            "x": -9.5,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 0
+          },
+          {
+            "id": "auto-C40-3",
+            "name": "Integration release · 3",
+            "type": "custom_mesh",
+            "x": -3.75,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 0
+          },
+          {
+            "id": "auto-C50-1",
+            "name": "Environmental dwell · 1",
+            "type": "custom_mesh",
+            "x": 2,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 1
+          },
+          {
+            "id": "auto-C50-2",
+            "name": "Environmental dwell · 2",
+            "type": "custom_mesh",
+            "x": 7.75,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 1
+          },
+          {
+            "id": "auto-C50-3",
+            "name": "Environmental dwell · 3",
+            "type": "custom_mesh",
+            "x": 13.5,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 1
+          },
+          {
+            "id": "auto-C50-4",
+            "name": "Environmental dwell · 4",
+            "type": "custom_mesh",
+            "x": -15.25,
+            "z": -6.699999999999999,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 1
+          },
+          {
+            "id": "auto-C50-5",
+            "name": "Environmental dwell · 5",
+            "type": "custom_mesh",
+            "x": -9.5,
+            "z": -6.699999999999999,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 1
+          },
+          {
+            "id": "auto-buffer-buffer-5",
+            "name": "Buffer buffer-5",
+            "type": "storage_zone",
+            "x": 17.25,
+            "z": -12.95,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          },
+          {
+            "id": "auto-buffer-buffer-6",
+            "name": "Buffer buffer-6",
+            "type": "storage_zone",
+            "x": 17.25,
+            "z": -11.2,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          },
+          {
+            "id": "auto-buffer-buffer-16",
+            "name": "Buffer buffer-16",
+            "type": "storage_zone",
+            "x": 17.25,
+            "z": -9.45,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          },
+          {
+            "id": "auto-buffer-buffer-17",
+            "name": "Buffer buffer-17",
+            "type": "storage_zone",
+            "x": -5.75,
+            "z": -8.2,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          },
+          {
+            "id": "auto-buffer-buffer-22",
+            "name": "Buffer buffer-22",
+            "type": "storage_zone",
+            "x": -4,
+            "z": -8.2,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          },
+          {
+            "id": "auto-buffer-buffer-23",
+            "name": "Buffer buffer-23",
+            "type": "storage_zone",
+            "x": -2.25,
+            "z": -8.2,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          },
+          {
+            "id": "auto-buffer-buffer-24",
+            "name": "Buffer buffer-24",
+            "type": "storage_zone",
+            "x": -0.5,
+            "z": -8.2,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          },
+          {
+            "id": "auto-buffer-buffer-25",
+            "name": "Buffer buffer-25",
+            "type": "storage_zone",
+            "x": 1.25,
+            "z": -8.2,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          }
+        ],
+        "bindings": {
+          "C40": "auto-C40-1",
+          "C50": "auto-C50-1"
+        }
+      },
+      "quality": {
+        "assets": [
+          {
+            "id": "build-wall-1",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 0,
+            "z": -14.3,
+            "yaw": 0,
+            "params": {
+              "width": 38.8,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-2",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": -19.299999999999997,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 0.2,
+              "depth": 28.400000000000002,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-3",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 19.299999999999997,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 0.2,
+              "depth": 28.400000000000002,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-4",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": -10.45,
+            "z": 14.3,
+            "yaw": 0,
+            "params": {
+              "width": 17.9,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-5",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 10.45,
+            "z": 14.3,
+            "yaw": 0,
+            "params": {
+              "width": 17.9,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-1",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -13.700000000000001,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-2",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-3",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-4",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-5",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-6",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 13.699999999999998,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-7",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -13.700000000000001,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-8",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-9",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-10",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-11",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-12",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 13.699999999999998,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-roof_panel-1",
+            "type": "roof_panel",
+            "name": "Display roof panel",
+            "x": 0,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 38.8,
+              "depth": 28.8,
+              "height": 8
+            }
+          },
+          {
+            "id": "auto-Q10-1",
+            "name": "Final acceptance review · 1",
+            "type": "custom_mesh",
+            "x": -15.25,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 2
+          },
+          {
+            "id": "auto-Q10-2",
+            "name": "Final acceptance review · 2",
+            "type": "custom_mesh",
+            "x": -9.5,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 2
+          },
+          {
+            "id": "auto-Q10-3",
+            "name": "Final acceptance review · 3",
+            "type": "custom_mesh",
+            "x": -3.75,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 2
+          },
+          {
+            "id": "auto-Q20-1",
+            "name": "Quality disposition / rework · 1",
+            "type": "custom_mesh",
+            "x": 2,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 0
+          },
+          {
+            "id": "auto-Q20-2",
+            "name": "Quality disposition / rework · 2",
+            "type": "custom_mesh",
+            "x": 7.75,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 0
+          },
+          {
+            "id": "auto-Q30-1",
+            "name": "Independent retest · 1",
+            "type": "custom_mesh",
+            "x": 13.5,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 2
+          },
+          {
+            "id": "auto-buffer-buffer-18",
+            "name": "Buffer buffer-18",
+            "type": "storage_zone",
+            "x": 17.25,
+            "z": -12.95,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          },
+          {
+            "id": "auto-buffer-buffer-19",
+            "name": "Buffer buffer-19",
+            "type": "storage_zone",
+            "x": 17.25,
+            "z": -11.2,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          },
+          {
+            "id": "auto-buffer-buffer-26",
+            "name": "Buffer buffer-26",
+            "type": "storage_zone",
+            "x": 17.25,
+            "z": -9.45,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          },
+          {
+            "id": "auto-buffer-buffer-29",
+            "name": "Buffer buffer-29",
+            "type": "storage_zone",
+            "x": -17.25,
+            "z": -8.2,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          }
+        ],
+        "bindings": {
+          "Q10": "auto-Q10-1",
+          "Q20": "auto-Q20-1",
+          "Q30": "auto-Q30-1"
+        }
+      },
+      "dealer_eu": {
+        "assets": [
+          {
+            "id": "build-wall-1",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 0,
+            "z": -14.3,
+            "yaw": 0,
+            "params": {
+              "width": 38.8,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-2",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": -19.299999999999997,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 0.2,
+              "depth": 28.400000000000002,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-3",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 19.299999999999997,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 0.2,
+              "depth": 28.400000000000002,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-4",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": -10.45,
+            "z": 14.3,
+            "yaw": 0,
+            "params": {
+              "width": 17.9,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-5",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 10.45,
+            "z": 14.3,
+            "yaw": 0,
+            "params": {
+              "width": 17.9,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-1",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -13.700000000000001,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-2",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-3",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-4",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-5",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-6",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 13.699999999999998,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-7",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -13.700000000000001,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-8",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-9",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-10",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-11",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-12",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 13.699999999999998,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-roof_panel-1",
+            "type": "roof_panel",
+            "name": "Display roof panel",
+            "x": 0,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 38.8,
+              "depth": 28.8,
+              "height": 8
+            }
+          },
+          {
+            "id": "auto-D10-1",
+            "name": "Receiving & release · 1",
+            "type": "custom_mesh",
+            "x": -15.25,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 0
+          },
+          {
+            "id": "auto-D10-2",
+            "name": "Receiving & release · 2",
+            "type": "custom_mesh",
+            "x": -9.5,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 0
+          },
+          {
+            "id": "auto-buffer-buffer-20",
+            "name": "Buffer buffer-20",
+            "type": "storage_zone",
+            "x": -5.75,
+            "z": -12.95,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          },
+          {
+            "id": "auto-buffer-buffer-27",
+            "name": "Buffer buffer-27",
+            "type": "storage_zone",
+            "x": -4,
+            "z": -12.95,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          }
+        ],
+        "bindings": {
+          "D10": "auto-D10-1"
+        }
+      },
+      "dealer_ex": {
+        "assets": [
+          {
+            "id": "build-wall-1",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 0,
+            "z": -14.3,
+            "yaw": 0,
+            "params": {
+              "width": 38.8,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-2",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": -19.299999999999997,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 0.2,
+              "depth": 28.400000000000002,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-3",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 19.299999999999997,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 0.2,
+              "depth": 28.400000000000002,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-4",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": -10.45,
+            "z": 14.3,
+            "yaw": 0,
+            "params": {
+              "width": 17.9,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-wall-5",
+            "type": "wall",
+            "name": "Hall wall",
+            "x": 10.45,
+            "z": 14.3,
+            "yaw": 0,
+            "params": {
+              "width": 17.9,
+              "depth": 0.2,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-1",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -13.700000000000001,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-2",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-3",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": -2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-4",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-5",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-6",
+            "type": "column",
+            "name": "Structural column",
+            "x": -18.7,
+            "z": 13.699999999999998,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-7",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -13.700000000000001,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-8",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-9",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": -2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-10",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 2.74,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-11",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 8.22,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-column-12",
+            "type": "column",
+            "name": "Structural column",
+            "x": 18.7,
+            "z": 13.699999999999998,
+            "yaw": 0,
+            "params": {
+              "width": 0.4,
+              "depth": 0.4,
+              "height": 8
+            }
+          },
+          {
+            "id": "build-roof_panel-1",
+            "type": "roof_panel",
+            "name": "Display roof panel",
+            "x": 0,
+            "z": 0,
+            "yaw": 0,
+            "params": {
+              "width": 38.8,
+              "depth": 28.8,
+              "height": 8
+            }
+          },
+          {
+            "id": "auto-D20-1",
+            "name": "Receiving & release · 1",
+            "type": "custom_mesh",
+            "x": -15.25,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 0
+          },
+          {
+            "id": "auto-D20-2",
+            "name": "Receiving & release · 2",
+            "type": "custom_mesh",
+            "x": -9.5,
+            "z": -11.45,
+            "yaw": 0,
+            "params": {
+              "width": 5,
+              "depth": 4,
+              "height": 3
+            },
+            "mesh_ref": 0
+          },
+          {
+            "id": "auto-buffer-buffer-21",
+            "name": "Buffer buffer-21",
+            "type": "storage_zone",
+            "x": -5.75,
+            "z": -12.95,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          },
+          {
+            "id": "auto-buffer-buffer-28",
+            "name": "Buffer buffer-28",
+            "type": "storage_zone",
+            "x": -4,
+            "z": -12.95,
+            "yaw": 0,
+            "params": {
+              "width": 1,
+              "depth": 1,
+              "height": 0.3
+            }
+          }
+        ],
+        "bindings": {
+          "D20": "auto-D20-1"
+        }
+      }
+    },
+    "machine_slots": {
+      "F10": [
+        {
+          "asset": "auto-F10-1",
+          "outages": []
+        },
+        {
+          "asset": "auto-F10-2",
+          "outages": []
+        }
+      ],
+      "F20": [
+        {
+          "asset": "auto-F20-1",
+          "outages": []
+        },
+        {
+          "asset": "auto-F20-2",
+          "outages": []
+        },
+        {
+          "asset": "auto-F20-3",
+          "outages": []
+        },
+        {
+          "asset": "auto-F20-4",
+          "outages": []
+        }
+      ],
+      "E30": [
+        {
+          "asset": "auto-E30-1",
+          "outages": []
+        },
+        {
+          "asset": "auto-E30-2",
+          "outages": []
+        }
+      ],
+      "E10": [
+        {
+          "asset": "auto-E10-1",
+          "outages": []
+        },
+        {
+          "asset": "auto-E10-2",
+          "outages": []
+        }
+      ],
+      "E20": [
+        {
+          "asset": "auto-E20-1",
+          "outages": []
+        },
+        {
+          "asset": "auto-E20-2",
+          "outages": []
+        }
+      ],
+      "M10": [
+        {
+          "asset": "auto-M10-1",
+          "outages": []
+        },
+        {
+          "asset": "auto-M10-2",
+          "outages": []
+        }
+      ],
+      "M20": [
+        {
+          "asset": "auto-M20-1",
+          "outages": []
+        },
+        {
+          "asset": "auto-M20-2",
+          "outages": []
+        }
+      ],
+      "O10": [
+        {
+          "asset": "auto-O10-1",
+          "outages": []
+        },
+        {
+          "asset": "auto-O10-2",
+          "outages": []
+        }
+      ],
+      "O20": [
+        {
+          "asset": "auto-O20-1",
+          "outages": []
+        },
+        {
+          "asset": "auto-O20-2",
+          "outages": []
+        }
+      ],
+      "C40": [
+        {
+          "asset": "auto-C40-1",
+          "outages": []
+        },
+        {
+          "asset": "auto-C40-2",
+          "outages": []
+        },
+        {
+          "asset": "auto-C40-3",
+          "outages": []
+        }
+      ],
+      "C50": [
+        {
+          "asset": "auto-C50-1",
+          "outages": []
+        },
+        {
+          "asset": "auto-C50-2",
+          "outages": []
+        },
+        {
+          "asset": "auto-C50-3",
+          "outages": []
+        },
+        {
+          "asset": "auto-C50-4",
+          "outages": []
+        },
+        {
+          "asset": "auto-C50-5",
+          "outages": []
+        }
+      ],
+      "Q10": [
+        {
+          "asset": "auto-Q10-1",
+          "outages": []
+        },
+        {
+          "asset": "auto-Q10-2",
+          "outages": []
+        },
+        {
+          "asset": "auto-Q10-3",
+          "outages": []
+        }
+      ],
+      "Q20": [
+        {
+          "asset": "auto-Q20-1",
+          "outages": []
+        },
+        {
+          "asset": "auto-Q20-2",
+          "outages": []
+        }
+      ],
+      "Q30": [
+        {
+          "asset": "auto-Q30-1",
+          "outages": []
+        }
+      ],
+      "D10": [
+        {
+          "asset": "auto-D10-1",
+          "outages": []
+        },
+        {
+          "asset": "auto-D10-2",
+          "outages": []
+        }
+      ],
+      "D20": [
+        {
+          "asset": "auto-D20-1",
+          "outages": []
+        },
+        {
+          "asset": "auto-D20-2",
+          "outages": []
+        }
+      ]
+    },
+    "buffer_access": {
+      "buffer-1": {
+        "asset": "auto-buffer-buffer-1",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-7": {
+        "asset": "auto-buffer-buffer-7",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-8": {
+        "asset": "auto-buffer-buffer-8",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-9": {
+        "asset": "auto-buffer-buffer-9",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-2": {
+        "asset": "auto-buffer-buffer-2",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-10": {
+        "asset": "auto-buffer-buffer-10",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-11": {
+        "asset": "auto-buffer-buffer-11",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-3": {
+        "asset": "auto-buffer-buffer-3",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-12": {
+        "asset": "auto-buffer-buffer-12",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-13": {
+        "asset": "auto-buffer-buffer-13",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-4": {
+        "asset": "auto-buffer-buffer-4",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-14": {
+        "asset": "auto-buffer-buffer-14",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-15": {
+        "asset": "auto-buffer-buffer-15",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-5": {
+        "asset": "auto-buffer-buffer-5",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-6": {
+        "asset": "auto-buffer-buffer-6",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-16": {
+        "asset": "auto-buffer-buffer-16",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-17": {
+        "asset": "auto-buffer-buffer-17",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-22": {
+        "asset": "auto-buffer-buffer-22",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-23": {
+        "asset": "auto-buffer-buffer-23",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-24": {
+        "asset": "auto-buffer-buffer-24",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-25": {
+        "asset": "auto-buffer-buffer-25",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-18": {
+        "asset": "auto-buffer-buffer-18",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-19": {
+        "asset": "auto-buffer-buffer-19",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-26": {
+        "asset": "auto-buffer-buffer-26",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-29": {
+        "asset": "auto-buffer-buffer-29",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-20": {
+        "asset": "auto-buffer-buffer-20",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-27": {
+        "asset": "auto-buffer-buffer-27",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-21": {
+        "asset": "auto-buffer-buffer-21",
+        "x": 0,
+        "z": 0.875
+      },
+      "buffer-28": {
+        "asset": "auto-buffer-buffer-28",
+        "x": 0,
+        "z": 0.875
+      }
+    },
+    "lab_evidence": {
+      "C40": {
+        "schema": "forgetwin-lab-binding-v209-1",
+        "kind": "robot",
+        "station": "C40",
+        "slot": 0,
+        "asset": "auto-C40-1",
+        "plant": "assembly",
+        "revision": "SYNTHETIC-PREVIEW-R01",
+        "source_file": "RobotStudio_v030_SAMPLE_simulation_only.json",
+        "source_schema": "forgetwin-robot-studio-v030-export",
+        "source_sha256": "c5a2d170c28ac522a4f535e435f333eee1b71a3170a92b7cc84478484bb0f989",
+        "source_status": "simulated_not_controller_validated",
+        "duration_s": 2.4577,
+        "station_minutes_at_review": 90,
+        "yaw_deg": 0,
+        "base_height_m": 0,
+        "identity": {
+          "program_id": "C40",
+          "machine_id": "ur10e",
+          "fixture_id": "not-declared"
+        },
+        "timing": {
+          "difference_s": -5397.5423,
+          "matches": false,
+          "policy": "Review only. Simulation uses station.minutes; evidence never changes station duration."
+        },
+        "payload": {
+          "model": "ur10e",
+          "samples": [
+            [
+              0.0,
+              -0.664182,
+              -0.442786,
+              0.587886,
+              0.35,
+              -1.45,
+              1.65,
+              -0.45,
+              1.45,
+              0.15
+            ],
+            [
+              0.22443,
+              -0.655406,
+              -0.485912,
+              0.579505,
+              0.4066667,
+              -1.4166667,
+              1.6233333,
+              -0.4433333,
+              1.46,
+              0.1933333
+            ],
+            [
+              0.44887,
+              -0.643675,
+              -0.52937,
+              0.570467,
+              0.4633333,
+              -1.3833333,
+              1.5966667,
+              -0.4366667,
+              1.47,
+              0.2366667
+            ],
+            [
+              0.6733,
+              -0.62891,
+              -0.572942,
+              0.560775,
+              0.52,
+              -1.35,
+              1.57,
+              -0.43,
+              1.48,
+              0.28
+            ],
+            [
+              0.89105,
+              -0.627664,
+              -0.589477,
+              0.55565,
+              0.5405702,
+              -1.3313686,
+              1.5573871,
+              -0.4417342,
+              1.4998219,
+              0.3000414
+            ],
+            [
+              1.10879,
+              -0.627247,
+              -0.606151,
+              0.550673,
+              0.5603138,
+              -1.3112193,
+              1.5420233,
+              -0.4515683,
+              1.5196176,
+              0.3199839
+            ],
+            [
+              1.70879,
+              -0.627247,
+              -0.606151,
+              0.550673,
+              0.5603138,
+              -1.3112193,
+              1.5420233,
+              -0.4515683,
+              1.5196176,
+              0.3199839
+            ],
+            [
+              1.95842,
+              -0.64438,
+              -0.551092,
+              0.56436,
+              0.4902092,
+              -1.3574795,
+              1.5780155,
+              -0.4510455,
+              1.4964117,
+              0.2633226
+            ],
+            [
+              2.20805,
+              -0.656625,
+              -0.496486,
+              0.576769,
+              0.4201046,
+              -1.4037398,
+              1.6140078,
+              -0.4505228,
+              1.4732059,
+              0.2066613
+            ],
+            [
+              2.45768,
+              -0.664182,
+              -0.442786,
+              0.587886,
+              0.35,
+              -1.45,
+              1.65,
+              -0.45,
+              1.45,
+              0.15
+            ]
+          ],
+          "coordinate_frame": "robot_source_world_XY_horizontal_Z_up_m"
+        },
+        "evidence_sha256": "bad3a95255e02170599501d6be6d1bf48d9eb4dade151a84e603c2d9da9e366a"
+      }
+    },
+    "layout_policies": {
+      "assembly": {
+        "pedestrian_m": 0.9,
+        "vehicle_m": 2.4,
+        "service_m": 1.0,
+        "wall_m": 0.6,
+        "zones": {
+          "auto-C40-1": {
+            "side": "west",
+            "depth_m": 1.0
+          }
+        }
+      }
+    },
+    "workcell_motion": {
+      "C40": {
+        "schema": "forgetwin-workcell-motion-v213-1",
+        "station": "C40",
+        "plant": "assembly",
+        "slot": 0,
+        "asset": "auto-C40-1",
+        "kind": "robot",
+        "lab_evidence_sha256": "bad3a95255e02170599501d6be6d1bf48d9eb4dade151a84e603c2d9da9e366a",
+        "source_sha256": "c5a2d170c28ac522a4f535e435f333eee1b71a3170a92b7cc84478484bb0f989",
+        "source_revision": "SYNTHETIC-PREVIEW-R01",
+        "payload": {
+          "model": "ur10e",
+          "base_xyz_m": [
+            -0.0,
+            -0.0,
+            -0.0
+          ],
+          "max_tcp_residual_mm": 0.001,
+          "method": "sampled_joints_educational_UR_DH_translation_only",
+          "sample_count": 10
+        },
+        "review_sha256": "44e424b09677f531724105d4b0f35a14ad9320d445d8bb301ced24558105b87d"
+      }
+    },
+    "workcell_handoffs": {
+      "C40": {
+        "schema": "forgetwin-workcell-handoff-v214-1",
+        "station": "C40",
+        "plant": "assembly",
+        "mode": "robot_assisted",
+        "load_min": 2,
+        "unload_min": 1,
+        "recipe_sha256": "b40c9b7e9823eec91a1d3dd562f3f5350ae6bdbcce083c5dc75651f23c17e1fc",
+        "motion_review_sha256": "44e424b09677f531724105d4b0f35a14ad9320d445d8bb301ced24558105b87d",
+        "assumption": "Synthetic planning assumptions for illustrative loading/unloading; no measured machine or robot data.",
+        "review_sha256": "0ffa659a185fd8d8a0227df8f111e71e438d7b734b55c86b465cee8512004f8b"
+      }
+    },
+    "workcell_ports": {
+      "C40": {
+        "schema": "forgetwin-spatial-handoff-v215-1",
+        "station": "C40",
+        "plant": "assembly",
+        "pickup_xy": [
+          -15.25,
+          -11.45
+        ],
+        "dropoff_xy": [
+          -15.25,
+          -11.45
+        ],
+        "shared_staging_id": "assembly-local-C40",
+        "geometry_sha256": "f14cab682328ccb8a29c221bd02572c3ac5d828733494669996ad2bb87ba9749",
+        "handoff_sha256": "0ffa659a185fd8d8a0227df8f111e71e438d7b734b55c86b465cee8512004f8b",
+        "assumption": "Synthetic staging coordinates and load windows; not measured or safety qualified.",
+        "review_sha256": "049a72b6fd89fc2f9f985d4a52ab0d13280a3cafa4416d14e96ce6c366ce30a1"
+      }
+    },
+    "workcell_coordination": {
+      "C40": {
+        "schema": "forgetwin-workcell-coordination-v216-1",
+        "station": "C40",
+        "plant": "assembly",
+        "mode": "shared_load_unload",
+        "port_review_sha256": "049a72b6fd89fc2f9f985d4a52ab0d13280a3cafa4416d14e96ce6c366ce30a1",
+        "handoff_review_sha256": "0ffa659a185fd8d8a0227df8f111e71e438d7b734b55c86b465cee8512004f8b",
+        "assumption": "Shared bidirectional staging is a synthetic time-resource assumption, not a safety interlock.",
+        "review_sha256": "b30bf3141d04f286747e1ddc30b314dbd50c8d3d7e28566d86bf1730cf39eb93"
+      }
+    },
+    "workcell_sequences": {
+      "C40": {
+        "schema": "forgetwin-virtual-custody-sequence-v217-1",
+        "station": "C40",
+        "plant": "assembly",
+        "mode": "virtual_fixture_release",
+        "fixture_confirm_min": 2,
+        "release_check_min": 3,
+        "coordination_sha256": "b30bf3141d04f286747e1ddc30b314dbd50c8d3d7e28566d86bf1730cf39eb93",
+        "handoff_sha256": "0ffa659a185fd8d8a0227df8f111e71e438d7b734b55c86b465cee8512004f8b",
+        "assumption": "Unverified simulation-only fixture confirmation and release check; no sensor or safety evidence.",
+        "review_sha256": "5adc24211850d826ca6c73562fd2912cc698913277e01e604d255d229cb398db"
+      }
+    }
+  },
+  "meshes": [
+    {
+      "vertices": [
+        [
+          0.030435,
+          0,
+          0.138462
+        ],
+        [
+          0.030435,
+          0.48048,
+          0.138462
+        ],
+        [
+          0.030435,
+          0,
+          0.046154
+        ],
+        [
+          0.082609,
+          0,
+          0.046154
+        ],
+        [
+          0.030435,
+          0.48048,
+          0.046154
+        ],
+        [
+          0.082609,
+          0.48048,
+          0.138462
+        ],
+        [
+          0.082609,
+          0,
+          0.138462
+        ],
+        [
+          0.082609,
+          0.48048,
+          0.046154
+        ],
+        [
+          0.030435,
+          0,
+          0.953846
+        ],
+        [
+          0.030435,
+          0.48048,
+          0.953846
+        ],
+        [
+          0.030435,
+          0,
+          0.861538
+        ],
+        [
+          0.082609,
+          0,
+          0.861538
+        ],
+        [
+          0.030435,
+          0.48048,
+          0.861538
+        ],
+        [
+          0.082609,
+          0.48048,
+          0.953846
+        ],
+        [
+          0.082609,
+          0,
+          0.953846
+        ],
+        [
+          0.082609,
+          0.48048,
+          0.861538
+        ],
+        [
+          0.917391,
+          0,
+          0.138462
+        ],
+        [
+          0.917391,
+          0.48048,
+          0.138462
+        ],
+        [
+          0.917391,
+          0,
+          0.046154
+        ],
+        [
+          0.969565,
+          0,
+          0.046154
+        ],
+        [
+          0.917391,
+          0.48048,
+          0.046154
+        ],
+        [
+          0.969565,
+          0.48048,
+          0.138462
+        ],
+        [
+          0.969565,
+          0,
+          0.138462
+        ],
+        [
+          0.969565,
+          0.48048,
+          0.046154
+        ],
+        [
+          0.917391,
+          0,
+          0.953846
+        ],
+        [
+          0.917391,
+          0.48048,
+          0.953846
+        ],
+        [
+          0.917391,
+          0,
+          0.861538
+        ],
+        [
+          0.969565,
+          0,
+          0.861538
+        ],
+        [
+          0.917391,
+          0.48048,
+          0.861538
+        ],
+        [
+          0.969565,
+          0.48048,
+          0.953846
+        ],
+        [
+          0.969565,
+          0,
+          0.953846
+        ],
+        [
+          0.969565,
+          0.48048,
+          0.861538
+        ],
+        [
+          0.021739,
+          0.54955,
+          0.107692
+        ],
+        [
+          0.021739,
+          1,
+          0.107692
+        ],
+        [
+          0.021739,
+          0.54955,
+          0.030769
+        ],
+        [
+          0.978261,
+          0.54955,
+          0.030769
+        ],
+        [
+          0.021739,
+          1,
+          0.030769
+        ],
+        [
+          0.978261,
+          1,
+          0.107692
+        ],
+        [
+          0.978261,
+          0.54955,
+          0.107692
+        ],
+        [
+          0.978261,
+          1,
+          0.030769
+        ],
+        [
+          0.1,
+          0.528529,
+          0.453846
+        ],
+        [
+          0.1,
+          0.660661,
+          0.453846
+        ],
+        [
+          0.1,
+          0.528529,
+          0.1
+        ],
+        [
+          0.317391,
+          0.528529,
+          0.1
+        ],
+        [
+          0.1,
+          0.660661,
+          0.1
+        ],
+        [
+          0.317391,
+          0.660661,
+          0.453846
+        ],
+        [
+          0.317391,
+          0.528529,
+          0.453846
+        ],
+        [
+          0.317391,
+          0.660661,
+          0.1
+        ],
+        [
+          0,
+          0.456456,
+          1
+        ],
+        [
+          0,
+          0.540541,
+          1
+        ],
+        [
+          0,
+          0.456456,
+          0
+        ],
+        [
+          1,
+          0.456456,
+          0
+        ],
+        [
+          0,
+          0.540541,
+          0
+        ],
+        [
+          1,
+          0.540541,
+          1
+        ],
+        [
+          1,
+          0.456456,
+          1
+        ],
+        [
+          1,
+          0.540541,
+          0
+        ],
+        [
+          0.715217,
+          0.522523,
+          0.480769
+        ],
+        [
+          0.715217,
+          0.702703,
+          0.480769
+        ],
+        [
+          0.715217,
+          0.522523,
+          0.134615
+        ],
+        [
+          0.91087,
+          0.522523,
+          0.134615
+        ],
+        [
+          0.715217,
+          0.702703,
+          0.134615
+        ],
+        [
+          0.91087,
+          0.702703,
+          0.480769
+        ],
+        [
+          0.91087,
+          0.522523,
+          0.480769
+        ],
+        [
+          0.91087,
+          0.702703,
+          0.134615
+        ]
+      ],
+      "triangles": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          4
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          6,
+          0,
+          3
+        ],
+        [
+          6,
+          5,
+          0
+        ],
+        [
+          1,
+          5,
+          4
+        ],
+        [
+          7,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          7
+        ],
+        [
+          7,
+          6,
+          3
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          8,
+          9,
+          10
+        ],
+        [
+          11,
+          8,
+          10
+        ],
+        [
+          10,
+          9,
+          12
+        ],
+        [
+          12,
+          11,
+          10
+        ],
+        [
+          8,
+          13,
+          9
+        ],
+        [
+          14,
+          8,
+          11
+        ],
+        [
+          14,
+          13,
+          8
+        ],
+        [
+          9,
+          13,
+          12
+        ],
+        [
+          15,
+          11,
+          12
+        ],
+        [
+          12,
+          13,
+          15
+        ],
+        [
+          15,
+          14,
+          11
+        ],
+        [
+          13,
+          14,
+          15
+        ],
+        [
+          16,
+          17,
+          18
+        ],
+        [
+          19,
+          16,
+          18
+        ],
+        [
+          18,
+          17,
+          20
+        ],
+        [
+          20,
+          19,
+          18
+        ],
+        [
+          16,
+          21,
+          17
+        ],
+        [
+          22,
+          16,
+          19
+        ],
+        [
+          22,
+          21,
+          16
+        ],
+        [
+          17,
+          21,
+          20
+        ],
+        [
+          23,
+          19,
+          20
+        ],
+        [
+          20,
+          21,
+          23
+        ],
+        [
+          23,
+          22,
+          19
+        ],
+        [
+          21,
+          22,
+          23
+        ],
+        [
+          24,
+          25,
+          26
+        ],
+        [
+          27,
+          24,
+          26
+        ],
+        [
+          26,
+          25,
+          28
+        ],
+        [
+          28,
+          27,
+          26
+        ],
+        [
+          24,
+          29,
+          25
+        ],
+        [
+          30,
+          24,
+          27
+        ],
+        [
+          30,
+          29,
+          24
+        ],
+        [
+          25,
+          29,
+          28
+        ],
+        [
+          31,
+          27,
+          28
+        ],
+        [
+          28,
+          29,
+          31
+        ],
+        [
+          31,
+          30,
+          27
+        ],
+        [
+          29,
+          30,
+          31
+        ],
+        [
+          32,
+          33,
+          34
+        ],
+        [
+          35,
+          32,
+          34
+        ],
+        [
+          34,
+          33,
+          36
+        ],
+        [
+          36,
+          35,
+          34
+        ],
+        [
+          32,
+          37,
+          33
+        ],
+        [
+          38,
+          32,
+          35
+        ],
+        [
+          38,
+          37,
+          32
+        ],
+        [
+          33,
+          37,
+          36
+        ],
+        [
+          39,
+          35,
+          36
+        ],
+        [
+          36,
+          37,
+          39
+        ],
+        [
+          39,
+          38,
+          35
+        ],
+        [
+          37,
+          38,
+          39
+        ],
+        [
+          40,
+          41,
+          42
+        ],
+        [
+          43,
+          40,
+          42
+        ],
+        [
+          42,
+          41,
+          44
+        ],
+        [
+          44,
+          43,
+          42
+        ],
+        [
+          40,
+          45,
+          41
+        ],
+        [
+          46,
+          40,
+          43
+        ],
+        [
+          46,
+          45,
+          40
+        ],
+        [
+          41,
+          45,
+          44
+        ],
+        [
+          47,
+          43,
+          44
+        ],
+        [
+          44,
+          45,
+          47
+        ],
+        [
+          47,
+          46,
+          43
+        ],
+        [
+          45,
+          46,
+          47
+        ],
+        [
+          48,
+          49,
+          50
+        ],
+        [
+          51,
+          48,
+          50
+        ],
+        [
+          50,
+          49,
+          52
+        ],
+        [
+          52,
+          51,
+          50
+        ],
+        [
+          48,
+          53,
+          49
+        ],
+        [
+          54,
+          48,
+          51
+        ],
+        [
+          54,
+          53,
+          48
+        ],
+        [
+          49,
+          53,
+          52
+        ],
+        [
+          55,
+          51,
+          52
+        ],
+        [
+          52,
+          53,
+          55
+        ],
+        [
+          55,
+          54,
+          51
+        ],
+        [
+          53,
+          54,
+          55
+        ],
+        [
+          56,
+          57,
+          58
+        ],
+        [
+          59,
+          56,
+          58
+        ],
+        [
+          58,
+          57,
+          60
+        ],
+        [
+          60,
+          59,
+          58
+        ],
+        [
+          56,
+          61,
+          57
+        ],
+        [
+          62,
+          56,
+          59
+        ],
+        [
+          62,
+          61,
+          56
+        ],
+        [
+          57,
+          61,
+          60
+        ],
+        [
+          63,
+          59,
+          60
+        ],
+        [
+          60,
+          61,
+          63
+        ],
+        [
+          63,
+          62,
+          59
+        ],
+        [
+          61,
+          62,
+          63
+        ]
+      ]
+    },
+    {
+      "vertices": [
+        [
+          0.202381,
+          0.940299,
+          0.642857
+        ],
+        [
+          0.202381,
+          1,
+          0.642857
+        ],
+        [
+          0.202381,
+          0.940299,
+          0.357143
+        ],
+        [
+          0.797619,
+          0.940299,
+          0.357143
+        ],
+        [
+          0.202381,
+          1,
+          0.357143
+        ],
+        [
+          0.797619,
+          1,
+          0.642857
+        ],
+        [
+          0.797619,
+          0.940299,
+          0.642857
+        ],
+        [
+          0.797619,
+          1,
+          0.357143
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0.069652,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0.069652,
+          0
+        ],
+        [
+          1,
+          0.069652,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0.069652,
+          0
+        ],
+        [
+          0,
+          0.126866,
+          0.814286
+        ],
+        [
+          0,
+          0.156716,
+          0.814286
+        ],
+        [
+          0,
+          0.126866,
+          0.185714
+        ],
+        [
+          1,
+          0.126866,
+          0.185714
+        ],
+        [
+          0,
+          0.156716,
+          0.185714
+        ],
+        [
+          1,
+          0.156716,
+          0.814286
+        ],
+        [
+          1,
+          0.126866,
+          0.814286
+        ],
+        [
+          1,
+          0.156716,
+          0.185714
+        ],
+        [
+          0,
+          0.034826,
+          0.057143
+        ],
+        [
+          0,
+          0.905473,
+          0.057143
+        ],
+        [
+          0,
+          0.034826,
+          0
+        ],
+        [
+          1,
+          0.034826,
+          0
+        ],
+        [
+          0,
+          0.905473,
+          0
+        ],
+        [
+          1,
+          0.905473,
+          0.057143
+        ],
+        [
+          1,
+          0.034826,
+          0.057143
+        ],
+        [
+          1,
+          0.905473,
+          0
+        ],
+        [
+          0,
+          0.894279,
+          1
+        ],
+        [
+          0,
+          0.956468,
+          1
+        ],
+        [
+          0,
+          0.894279,
+          0
+        ],
+        [
+          1,
+          0.894279,
+          0
+        ],
+        [
+          0,
+          0.956468,
+          0
+        ],
+        [
+          1,
+          0.956468,
+          1
+        ],
+        [
+          1,
+          0.894279,
+          1
+        ],
+        [
+          1,
+          0.956468,
+          0
+        ],
+        [
+          0,
+          0.029851,
+          0.994286
+        ],
+        [
+          0,
+          0.900498,
+          0.994286
+        ],
+        [
+          0,
+          0.029851,
+          0.948571
+        ],
+        [
+          1,
+          0.029851,
+          0.948571
+        ],
+        [
+          0,
+          0.900498,
+          0.948571
+        ],
+        [
+          1,
+          0.900498,
+          0.994286
+        ],
+        [
+          1,
+          0.029851,
+          0.994286
+        ],
+        [
+          1,
+          0.900498,
+          0.948571
+        ]
+      ],
+      "triangles": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          4
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          6,
+          0,
+          3
+        ],
+        [
+          6,
+          5,
+          0
+        ],
+        [
+          1,
+          5,
+          4
+        ],
+        [
+          7,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          7
+        ],
+        [
+          7,
+          6,
+          3
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          8,
+          9,
+          10
+        ],
+        [
+          11,
+          8,
+          10
+        ],
+        [
+          10,
+          9,
+          12
+        ],
+        [
+          12,
+          11,
+          10
+        ],
+        [
+          8,
+          13,
+          9
+        ],
+        [
+          14,
+          8,
+          11
+        ],
+        [
+          14,
+          13,
+          8
+        ],
+        [
+          9,
+          13,
+          12
+        ],
+        [
+          15,
+          11,
+          12
+        ],
+        [
+          12,
+          13,
+          15
+        ],
+        [
+          15,
+          14,
+          11
+        ],
+        [
+          13,
+          14,
+          15
+        ],
+        [
+          16,
+          17,
+          18
+        ],
+        [
+          19,
+          16,
+          18
+        ],
+        [
+          18,
+          17,
+          20
+        ],
+        [
+          20,
+          19,
+          18
+        ],
+        [
+          16,
+          21,
+          17
+        ],
+        [
+          22,
+          16,
+          19
+        ],
+        [
+          22,
+          21,
+          16
+        ],
+        [
+          17,
+          21,
+          20
+        ],
+        [
+          23,
+          19,
+          20
+        ],
+        [
+          20,
+          21,
+          23
+        ],
+        [
+          23,
+          22,
+          19
+        ],
+        [
+          21,
+          22,
+          23
+        ],
+        [
+          24,
+          25,
+          26
+        ],
+        [
+          27,
+          24,
+          26
+        ],
+        [
+          26,
+          25,
+          28
+        ],
+        [
+          28,
+          27,
+          26
+        ],
+        [
+          24,
+          29,
+          25
+        ],
+        [
+          30,
+          24,
+          27
+        ],
+        [
+          30,
+          29,
+          24
+        ],
+        [
+          25,
+          29,
+          28
+        ],
+        [
+          31,
+          27,
+          28
+        ],
+        [
+          28,
+          29,
+          31
+        ],
+        [
+          31,
+          30,
+          27
+        ],
+        [
+          29,
+          30,
+          31
+        ],
+        [
+          32,
+          33,
+          34
+        ],
+        [
+          35,
+          32,
+          34
+        ],
+        [
+          34,
+          33,
+          36
+        ],
+        [
+          36,
+          35,
+          34
+        ],
+        [
+          32,
+          37,
+          33
+        ],
+        [
+          38,
+          32,
+          35
+        ],
+        [
+          38,
+          37,
+          32
+        ],
+        [
+          33,
+          37,
+          36
+        ],
+        [
+          39,
+          35,
+          36
+        ],
+        [
+          36,
+          37,
+          39
+        ],
+        [
+          39,
+          38,
+          35
+        ],
+        [
+          37,
+          38,
+          39
+        ],
+        [
+          40,
+          41,
+          42
+        ],
+        [
+          43,
+          40,
+          42
+        ],
+        [
+          42,
+          41,
+          44
+        ],
+        [
+          44,
+          43,
+          42
+        ],
+        [
+          40,
+          45,
+          41
+        ],
+        [
+          46,
+          40,
+          43
+        ],
+        [
+          46,
+          45,
+          40
+        ],
+        [
+          41,
+          45,
+          44
+        ],
+        [
+          47,
+          43,
+          44
+        ],
+        [
+          44,
+          45,
+          47
+        ],
+        [
+          47,
+          46,
+          43
+        ],
+        [
+          45,
+          46,
+          47
+        ]
+      ]
+    },
+    {
+      "vertices": [
+        [
+          0.375,
+          0.660793,
+          0.173285
+        ],
+        [
+          0.375,
+          0.863436,
+          0.173285
+        ],
+        [
+          0.375,
+          0.660793,
+          0.144404
+        ],
+        [
+          0.625,
+          0.660793,
+          0.144404
+        ],
+        [
+          0.375,
+          0.863436,
+          0.144404
+        ],
+        [
+          0.625,
+          0.863436,
+          0.173285
+        ],
+        [
+          0.625,
+          0.660793,
+          0.173285
+        ],
+        [
+          0.625,
+          0.863436,
+          0.144404
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0.220264,
+          1
+        ],
+        [
+          0,
+          0,
+          0.205776
+        ],
+        [
+          1,
+          0,
+          0.205776
+        ],
+        [
+          0,
+          0.220264,
+          0.205776
+        ],
+        [
+          1,
+          0.220264,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0.220264,
+          0.205776
+        ],
+        [
+          0.215789,
+          0.259912,
+          0.241877
+        ],
+        [
+          0.178947,
+          0.259912,
+          0.241877
+        ],
+        [
+          0.210853,
+          0.290749,
+          0.241877
+        ],
+        [
+          0.215789,
+          0.259912,
+          0.963899
+        ],
+        [
+          0.210853,
+          0.290749,
+          0.963899
+        ],
+        [
+          0.178947,
+          0.259912,
+          0.963899
+        ],
+        [
+          0.197368,
+          0.313322,
+          0.241877
+        ],
+        [
+          0.197368,
+          0.313322,
+          0.963899
+        ],
+        [
+          0.178947,
+          0.321586,
+          0.241877
+        ],
+        [
+          0.178947,
+          0.321586,
+          0.963899
+        ],
+        [
+          0.160526,
+          0.313322,
+          0.241877
+        ],
+        [
+          0.160526,
+          0.313322,
+          0.963899
+        ],
+        [
+          0.147042,
+          0.290749,
+          0.241877
+        ],
+        [
+          0.147042,
+          0.290749,
+          0.963899
+        ],
+        [
+          0.142105,
+          0.259912,
+          0.241877
+        ],
+        [
+          0.142105,
+          0.259912,
+          0.963899
+        ],
+        [
+          0.147042,
+          0.229075,
+          0.241877
+        ],
+        [
+          0.147042,
+          0.229075,
+          0.963899
+        ],
+        [
+          0.160526,
+          0.206502,
+          0.241877
+        ],
+        [
+          0.160526,
+          0.206502,
+          0.963899
+        ],
+        [
+          0.178947,
+          0.198238,
+          0.241877
+        ],
+        [
+          0.178947,
+          0.198238,
+          0.963899
+        ],
+        [
+          0.197368,
+          0.206502,
+          0.241877
+        ],
+        [
+          0.197368,
+          0.206502,
+          0.963899
+        ],
+        [
+          0.210853,
+          0.229075,
+          0.241877
+        ],
+        [
+          0.210853,
+          0.229075,
+          0.963899
+        ],
+        [
+          0.294737,
+          0.259912,
+          0.241877
+        ],
+        [
+          0.257895,
+          0.259912,
+          0.241877
+        ],
+        [
+          0.2898,
+          0.290749,
+          0.241877
+        ],
+        [
+          0.294737,
+          0.259912,
+          0.963899
+        ],
+        [
+          0.2898,
+          0.290749,
+          0.963899
+        ],
+        [
+          0.257895,
+          0.259912,
+          0.963899
+        ],
+        [
+          0.276316,
+          0.313322,
+          0.241877
+        ],
+        [
+          0.276316,
+          0.313322,
+          0.963899
+        ],
+        [
+          0.257895,
+          0.321586,
+          0.241877
+        ],
+        [
+          0.257895,
+          0.321586,
+          0.963899
+        ],
+        [
+          0.239474,
+          0.313322,
+          0.241877
+        ],
+        [
+          0.239474,
+          0.313322,
+          0.963899
+        ],
+        [
+          0.225989,
+          0.290749,
+          0.241877
+        ],
+        [
+          0.225989,
+          0.290749,
+          0.963899
+        ],
+        [
+          0.221053,
+          0.259912,
+          0.241877
+        ],
+        [
+          0.221053,
+          0.259912,
+          0.963899
+        ],
+        [
+          0.225989,
+          0.229075,
+          0.241877
+        ],
+        [
+          0.225989,
+          0.229075,
+          0.963899
+        ],
+        [
+          0.239474,
+          0.206502,
+          0.241877
+        ],
+        [
+          0.239474,
+          0.206502,
+          0.963899
+        ],
+        [
+          0.257895,
+          0.198238,
+          0.241877
+        ],
+        [
+          0.257895,
+          0.198238,
+          0.963899
+        ],
+        [
+          0.276316,
+          0.206502,
+          0.241877
+        ],
+        [
+          0.276316,
+          0.206502,
+          0.963899
+        ],
+        [
+          0.2898,
+          0.229075,
+          0.241877
+        ],
+        [
+          0.2898,
+          0.229075,
+          0.963899
+        ],
+        [
+          0.807895,
+          0.259912,
+          0.241877
+        ],
+        [
+          0.771053,
+          0.259912,
+          0.241877
+        ],
+        [
+          0.802958,
+          0.290749,
+          0.241877
+        ],
+        [
+          0.807895,
+          0.259912,
+          0.963899
+        ],
+        [
+          0.802958,
+          0.290749,
+          0.963899
+        ],
+        [
+          0.771053,
+          0.259912,
+          0.963899
+        ],
+        [
+          0.789474,
+          0.313322,
+          0.241877
+        ],
+        [
+          0.789474,
+          0.313322,
+          0.963899
+        ],
+        [
+          0.771053,
+          0.321586,
+          0.241877
+        ],
+        [
+          0.771053,
+          0.321586,
+          0.963899
+        ],
+        [
+          0.752632,
+          0.313322,
+          0.241877
+        ],
+        [
+          0.752632,
+          0.313322,
+          0.963899
+        ],
+        [
+          0.739147,
+          0.290749,
+          0.241877
+        ],
+        [
+          0.739147,
+          0.290749,
+          0.963899
+        ],
+        [
+          0.734211,
+          0.259912,
+          0.241877
+        ],
+        [
+          0.734211,
+          0.259912,
+          0.963899
+        ],
+        [
+          0.739147,
+          0.229075,
+          0.241877
+        ],
+        [
+          0.739147,
+          0.229075,
+          0.963899
+        ],
+        [
+          0.752632,
+          0.206502,
+          0.241877
+        ],
+        [
+          0.752632,
+          0.206502,
+          0.963899
+        ],
+        [
+          0.771053,
+          0.198238,
+          0.241877
+        ],
+        [
+          0.771053,
+          0.198238,
+          0.963899
+        ],
+        [
+          0.789474,
+          0.206502,
+          0.241877
+        ],
+        [
+          0.789474,
+          0.206502,
+          0.963899
+        ],
+        [
+          0.802958,
+          0.229075,
+          0.241877
+        ],
+        [
+          0.802958,
+          0.229075,
+          0.963899
+        ],
+        [
+          0.886842,
+          0.259912,
+          0.241877
+        ],
+        [
+          0.85,
+          0.259912,
+          0.241877
+        ],
+        [
+          0.881905,
+          0.290749,
+          0.241877
+        ],
+        [
+          0.886842,
+          0.259912,
+          0.963899
+        ],
+        [
+          0.881905,
+          0.290749,
+          0.963899
+        ],
+        [
+          0.85,
+          0.259912,
+          0.963899
+        ],
+        [
+          0.868421,
+          0.313322,
+          0.241877
+        ],
+        [
+          0.868421,
+          0.313322,
+          0.963899
+        ],
+        [
+          0.85,
+          0.321586,
+          0.241877
+        ],
+        [
+          0.85,
+          0.321586,
+          0.963899
+        ],
+        [
+          0.831579,
+          0.313322,
+          0.241877
+        ],
+        [
+          0.831579,
+          0.313322,
+          0.963899
+        ],
+        [
+          0.818095,
+          0.290749,
+          0.241877
+        ],
+        [
+          0.818095,
+          0.290749,
+          0.963899
+        ],
+        [
+          0.813158,
+          0.259912,
+          0.241877
+        ],
+        [
+          0.813158,
+          0.259912,
+          0.963899
+        ],
+        [
+          0.818095,
+          0.229075,
+          0.241877
+        ],
+        [
+          0.818095,
+          0.229075,
+          0.963899
+        ],
+        [
+          0.831579,
+          0.206502,
+          0.241877
+        ],
+        [
+          0.831579,
+          0.206502,
+          0.963899
+        ],
+        [
+          0.85,
+          0.198238,
+          0.241877
+        ],
+        [
+          0.85,
+          0.198238,
+          0.963899
+        ],
+        [
+          0.868421,
+          0.206502,
+          0.241877
+        ],
+        [
+          0.868421,
+          0.206502,
+          0.963899
+        ],
+        [
+          0.881905,
+          0.229075,
+          0.241877
+        ],
+        [
+          0.881905,
+          0.229075,
+          0.963899
+        ],
+        [
+          0.019737,
+          0.220264,
+          0.972924
+        ],
+        [
+          0.019737,
+          0.273128,
+          0.972924
+        ],
+        [
+          0.019737,
+          0.220264,
+          0.232852
+        ],
+        [
+          0.980263,
+          0.220264,
+          0.232852
+        ],
+        [
+          0.019737,
+          0.273128,
+          0.232852
+        ],
+        [
+          0.980263,
+          0.273128,
+          0.972924
+        ],
+        [
+          0.980263,
+          0.220264,
+          0.972924
+        ],
+        [
+          0.980263,
+          0.273128,
+          0.232852
+        ],
+        [
+          0.289474,
+          0.162996,
+          0.144404
+        ],
+        [
+          0.289474,
+          1,
+          0.144404
+        ],
+        [
+          0.289474,
+          0.162996,
+          0
+        ],
+        [
+          0.710526,
+          0.162996,
+          0
+        ],
+        [
+          0.289474,
+          1,
+          0
+        ],
+        [
+          0.710526,
+          1,
+          0.144404
+        ],
+        [
+          0.710526,
+          0.162996,
+          0.144404
+        ],
+        [
+          0.710526,
+          1,
+          0
+        ]
+      ],
+      "triangles": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          4
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          6,
+          0,
+          3
+        ],
+        [
+          6,
+          5,
+          0
+        ],
+        [
+          1,
+          5,
+          4
+        ],
+        [
+          7,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          7
+        ],
+        [
+          7,
+          6,
+          3
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          8,
+          9,
+          10
+        ],
+        [
+          11,
+          8,
+          10
+        ],
+        [
+          10,
+          9,
+          12
+        ],
+        [
+          12,
+          11,
+          10
+        ],
+        [
+          8,
+          13,
+          9
+        ],
+        [
+          14,
+          8,
+          11
+        ],
+        [
+          14,
+          13,
+          8
+        ],
+        [
+          9,
+          13,
+          12
+        ],
+        [
+          15,
+          11,
+          12
+        ],
+        [
+          12,
+          13,
+          15
+        ],
+        [
+          15,
+          14,
+          11
+        ],
+        [
+          13,
+          14,
+          15
+        ],
+        [
+          16,
+          17,
+          18
+        ],
+        [
+          16,
+          18,
+          19
+        ],
+        [
+          19,
+          18,
+          20
+        ],
+        [
+          19,
+          20,
+          21
+        ],
+        [
+          18,
+          17,
+          22
+        ],
+        [
+          18,
+          22,
+          20
+        ],
+        [
+          20,
+          22,
+          23
+        ],
+        [
+          20,
+          23,
+          21
+        ],
+        [
+          22,
+          17,
+          24
+        ],
+        [
+          22,
+          24,
+          23
+        ],
+        [
+          23,
+          24,
+          25
+        ],
+        [
+          23,
+          25,
+          21
+        ],
+        [
+          24,
+          17,
+          26
+        ],
+        [
+          24,
+          26,
+          25
+        ],
+        [
+          25,
+          26,
+          27
+        ],
+        [
+          25,
+          27,
+          21
+        ],
+        [
+          26,
+          17,
+          28
+        ],
+        [
+          26,
+          28,
+          27
+        ],
+        [
+          27,
+          28,
+          29
+        ],
+        [
+          27,
+          29,
+          21
+        ],
+        [
+          28,
+          17,
+          30
+        ],
+        [
+          28,
+          30,
+          29
+        ],
+        [
+          29,
+          30,
+          31
+        ],
+        [
+          29,
+          31,
+          21
+        ],
+        [
+          30,
+          17,
+          32
+        ],
+        [
+          30,
+          32,
+          31
+        ],
+        [
+          31,
+          32,
+          33
+        ],
+        [
+          31,
+          33,
+          21
+        ],
+        [
+          32,
+          17,
+          34
+        ],
+        [
+          32,
+          34,
+          33
+        ],
+        [
+          33,
+          34,
+          35
+        ],
+        [
+          33,
+          35,
+          21
+        ],
+        [
+          34,
+          17,
+          36
+        ],
+        [
+          34,
+          36,
+          35
+        ],
+        [
+          35,
+          36,
+          37
+        ],
+        [
+          35,
+          37,
+          21
+        ],
+        [
+          36,
+          17,
+          38
+        ],
+        [
+          36,
+          38,
+          37
+        ],
+        [
+          37,
+          38,
+          39
+        ],
+        [
+          37,
+          39,
+          21
+        ],
+        [
+          38,
+          17,
+          40
+        ],
+        [
+          38,
+          40,
+          39
+        ],
+        [
+          39,
+          40,
+          41
+        ],
+        [
+          39,
+          41,
+          21
+        ],
+        [
+          40,
+          17,
+          16
+        ],
+        [
+          40,
+          16,
+          41
+        ],
+        [
+          41,
+          16,
+          19
+        ],
+        [
+          41,
+          19,
+          21
+        ],
+        [
+          42,
+          43,
+          44
+        ],
+        [
+          42,
+          44,
+          45
+        ],
+        [
+          45,
+          44,
+          46
+        ],
+        [
+          45,
+          46,
+          47
+        ],
+        [
+          44,
+          43,
+          48
+        ],
+        [
+          44,
+          48,
+          46
+        ],
+        [
+          46,
+          48,
+          49
+        ],
+        [
+          46,
+          49,
+          47
+        ],
+        [
+          48,
+          43,
+          50
+        ],
+        [
+          48,
+          50,
+          49
+        ],
+        [
+          49,
+          50,
+          51
+        ],
+        [
+          49,
+          51,
+          47
+        ],
+        [
+          50,
+          43,
+          52
+        ],
+        [
+          50,
+          52,
+          51
+        ],
+        [
+          51,
+          52,
+          53
+        ],
+        [
+          51,
+          53,
+          47
+        ],
+        [
+          52,
+          43,
+          54
+        ],
+        [
+          52,
+          54,
+          53
+        ],
+        [
+          53,
+          54,
+          55
+        ],
+        [
+          53,
+          55,
+          47
+        ],
+        [
+          54,
+          43,
+          56
+        ],
+        [
+          54,
+          56,
+          55
+        ],
+        [
+          55,
+          56,
+          57
+        ],
+        [
+          55,
+          57,
+          47
+        ],
+        [
+          56,
+          43,
+          58
+        ],
+        [
+          56,
+          58,
+          57
+        ],
+        [
+          57,
+          58,
+          59
+        ],
+        [
+          57,
+          59,
+          47
+        ],
+        [
+          58,
+          43,
+          60
+        ],
+        [
+          58,
+          60,
+          59
+        ],
+        [
+          59,
+          60,
+          61
+        ],
+        [
+          59,
+          61,
+          47
+        ],
+        [
+          60,
+          43,
+          62
+        ],
+        [
+          60,
+          62,
+          61
+        ],
+        [
+          61,
+          62,
+          63
+        ],
+        [
+          61,
+          63,
+          47
+        ],
+        [
+          62,
+          43,
+          64
+        ],
+        [
+          62,
+          64,
+          63
+        ],
+        [
+          63,
+          64,
+          65
+        ],
+        [
+          63,
+          65,
+          47
+        ],
+        [
+          64,
+          43,
+          66
+        ],
+        [
+          64,
+          66,
+          65
+        ],
+        [
+          65,
+          66,
+          67
+        ],
+        [
+          65,
+          67,
+          47
+        ],
+        [
+          66,
+          43,
+          42
+        ],
+        [
+          66,
+          42,
+          67
+        ],
+        [
+          67,
+          42,
+          45
+        ],
+        [
+          67,
+          45,
+          47
+        ],
+        [
+          68,
+          69,
+          70
+        ],
+        [
+          68,
+          70,
+          71
+        ],
+        [
+          71,
+          70,
+          72
+        ],
+        [
+          71,
+          72,
+          73
+        ],
+        [
+          70,
+          69,
+          74
+        ],
+        [
+          70,
+          74,
+          72
+        ],
+        [
+          72,
+          74,
+          75
+        ],
+        [
+          72,
+          75,
+          73
+        ],
+        [
+          74,
+          69,
+          76
+        ],
+        [
+          74,
+          76,
+          75
+        ],
+        [
+          75,
+          76,
+          77
+        ],
+        [
+          75,
+          77,
+          73
+        ],
+        [
+          76,
+          69,
+          78
+        ],
+        [
+          76,
+          78,
+          77
+        ],
+        [
+          77,
+          78,
+          79
+        ],
+        [
+          77,
+          79,
+          73
+        ],
+        [
+          78,
+          69,
+          80
+        ],
+        [
+          78,
+          80,
+          79
+        ],
+        [
+          79,
+          80,
+          81
+        ],
+        [
+          79,
+          81,
+          73
+        ],
+        [
+          80,
+          69,
+          82
+        ],
+        [
+          80,
+          82,
+          81
+        ],
+        [
+          81,
+          82,
+          83
+        ],
+        [
+          81,
+          83,
+          73
+        ],
+        [
+          82,
+          69,
+          84
+        ],
+        [
+          82,
+          84,
+          83
+        ],
+        [
+          83,
+          84,
+          85
+        ],
+        [
+          83,
+          85,
+          73
+        ],
+        [
+          84,
+          69,
+          86
+        ],
+        [
+          84,
+          86,
+          85
+        ],
+        [
+          85,
+          86,
+          87
+        ],
+        [
+          85,
+          87,
+          73
+        ],
+        [
+          86,
+          69,
+          88
+        ],
+        [
+          86,
+          88,
+          87
+        ],
+        [
+          87,
+          88,
+          89
+        ],
+        [
+          87,
+          89,
+          73
+        ],
+        [
+          88,
+          69,
+          90
+        ],
+        [
+          88,
+          90,
+          89
+        ],
+        [
+          89,
+          90,
+          91
+        ],
+        [
+          89,
+          91,
+          73
+        ],
+        [
+          90,
+          69,
+          92
+        ],
+        [
+          90,
+          92,
+          91
+        ],
+        [
+          91,
+          92,
+          93
+        ],
+        [
+          91,
+          93,
+          73
+        ],
+        [
+          92,
+          69,
+          68
+        ],
+        [
+          92,
+          68,
+          93
+        ],
+        [
+          93,
+          68,
+          71
+        ],
+        [
+          93,
+          71,
+          73
+        ],
+        [
+          94,
+          95,
+          96
+        ],
+        [
+          94,
+          96,
+          97
+        ],
+        [
+          97,
+          96,
+          98
+        ],
+        [
+          97,
+          98,
+          99
+        ],
+        [
+          96,
+          95,
+          100
+        ],
+        [
+          96,
+          100,
+          98
+        ],
+        [
+          98,
+          100,
+          101
+        ],
+        [
+          98,
+          101,
+          99
+        ],
+        [
+          100,
+          95,
+          102
+        ],
+        [
+          100,
+          102,
+          101
+        ],
+        [
+          101,
+          102,
+          103
+        ],
+        [
+          101,
+          103,
+          99
+        ],
+        [
+          102,
+          95,
+          104
+        ],
+        [
+          102,
+          104,
+          103
+        ],
+        [
+          103,
+          104,
+          105
+        ],
+        [
+          103,
+          105,
+          99
+        ],
+        [
+          104,
+          95,
+          106
+        ],
+        [
+          104,
+          106,
+          105
+        ],
+        [
+          105,
+          106,
+          107
+        ],
+        [
+          105,
+          107,
+          99
+        ],
+        [
+          106,
+          95,
+          108
+        ],
+        [
+          106,
+          108,
+          107
+        ],
+        [
+          107,
+          108,
+          109
+        ],
+        [
+          107,
+          109,
+          99
+        ],
+        [
+          108,
+          95,
+          110
+        ],
+        [
+          108,
+          110,
+          109
+        ],
+        [
+          109,
+          110,
+          111
+        ],
+        [
+          109,
+          111,
+          99
+        ],
+        [
+          110,
+          95,
+          112
+        ],
+        [
+          110,
+          112,
+          111
+        ],
+        [
+          111,
+          112,
+          113
+        ],
+        [
+          111,
+          113,
+          99
+        ],
+        [
+          112,
+          95,
+          114
+        ],
+        [
+          112,
+          114,
+          113
+        ],
+        [
+          113,
+          114,
+          115
+        ],
+        [
+          113,
+          115,
+          99
+        ],
+        [
+          114,
+          95,
+          116
+        ],
+        [
+          114,
+          116,
+          115
+        ],
+        [
+          115,
+          116,
+          117
+        ],
+        [
+          115,
+          117,
+          99
+        ],
+        [
+          116,
+          95,
+          118
+        ],
+        [
+          116,
+          118,
+          117
+        ],
+        [
+          117,
+          118,
+          119
+        ],
+        [
+          117,
+          119,
+          99
+        ],
+        [
+          118,
+          95,
+          94
+        ],
+        [
+          118,
+          94,
+          119
+        ],
+        [
+          119,
+          94,
+          97
+        ],
+        [
+          119,
+          97,
+          99
+        ],
+        [
+          120,
+          121,
+          122
+        ],
+        [
+          123,
+          120,
+          122
+        ],
+        [
+          122,
+          121,
+          124
+        ],
+        [
+          124,
+          123,
+          122
+        ],
+        [
+          120,
+          125,
+          121
+        ],
+        [
+          126,
+          120,
+          123
+        ],
+        [
+          126,
+          125,
+          120
+        ],
+        [
+          121,
+          125,
+          124
+        ],
+        [
+          127,
+          123,
+          124
+        ],
+        [
+          124,
+          125,
+          127
+        ],
+        [
+          127,
+          126,
+          123
+        ],
+        [
+          125,
+          126,
+          127
+        ],
+        [
+          128,
+          129,
+          130
+        ],
+        [
+          131,
+          128,
+          130
+        ],
+        [
+          130,
+          129,
+          132
+        ],
+        [
+          132,
+          131,
+          130
+        ],
+        [
+          128,
+          133,
+          129
+        ],
+        [
+          134,
+          128,
+          131
+        ],
+        [
+          134,
+          133,
+          128
+        ],
+        [
+          129,
+          133,
+          132
+        ],
+        [
+          135,
+          131,
+          132
+        ],
+        [
+          132,
+          133,
+          135
+        ],
+        [
+          135,
+          134,
+          131
+        ],
+        [
+          133,
+          134,
+          135
+        ]
+      ]
+    }
+  ]
+}

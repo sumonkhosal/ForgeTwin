@@ -1,0 +1,1025 @@
+{
+  "schema_version": "forgetwin-robot-program-validation-v035-1",
+  "origin": "SIMULATED",
+  "hardware_output": false,
+  "controller_validated": false,
+  "physical_approval": false,
+  "status": "ISSUES_FOUND",
+  "station_sha256": "574bc4d7181f904881fd89974084eb2f3590ca299db4b1f7bd24e8d44bc01f30",
+  "robot_model": "ur10e",
+  "program_complete": true,
+  "scene_completeness": "DECLARED_ONLY",
+  "collision_geometry": "UNIFORM_PROXY",
+  "summary": {
+    "instructions": 4,
+    "previewed_instructions": 4,
+    "trajectory_samples": 10,
+    "collision_samples": 16,
+    "contact_samples": 16,
+    "margin_samples": 0,
+    "singularity_samples": 0,
+    "min_clearance_mm": -35.0,
+    "min_joint_headroom_deg": 265.462,
+    "reference_duration_s": 2.4577,
+    "axis_stop_estimate_s": 2.4577,
+    "counts": {
+      "ERROR": 16,
+      "WARNING": 0,
+      "REVIEW": 1
+    }
+  },
+  "instructions": [
+    {
+      "index": 0,
+      "name": "Approach \u00b7 joint",
+      "type": "MoveJ",
+      "status": "ERROR",
+      "issue_count": 6,
+      "start_s": 0.0,
+      "end_s": 0.6733,
+      "duration_s": 0.6733
+    },
+    {
+      "index": 1,
+      "name": "Process \u00b7 linear 6D",
+      "type": "MoveL",
+      "status": "ERROR",
+      "issue_count": 2,
+      "start_s": 0.6733,
+      "end_s": 1.1088,
+      "duration_s": 0.4355
+    },
+    {
+      "index": 2,
+      "name": "Process dwell",
+      "type": "Wait",
+      "status": "ERROR",
+      "issue_count": 1,
+      "start_s": 1.1088,
+      "end_s": 1.7088,
+      "duration_s": 0.6
+    },
+    {
+      "index": 3,
+      "name": "Return \u00b7 joint",
+      "type": "MoveJ",
+      "status": "ERROR",
+      "issue_count": 6,
+      "start_s": 1.7088,
+      "end_s": 2.4577,
+      "duration_s": 0.7489
+    }
+  ],
+  "events": [
+    {
+      "code": "PROXY_MODEL",
+      "severity": "REVIEW",
+      "message": "Collision geometry is approximate; link meshes are visual or bounded proxies, not validated OEM bodies.",
+      "instruction_index": null,
+      "time_s": null
+    },
+    {
+      "code": "PROXY_CONTACT",
+      "severity": "ERROR",
+      "message": "Link 1 \u2194 Teaching fixture: modeled -35.0 mm clearance",
+      "instruction_index": -1,
+      "time_s": 0.0,
+      "clearance_mm": -35.0,
+      "pair": {
+        "source": "Link 1",
+        "target": "Teaching fixture",
+        "clearance_mm": -35.0,
+        "category": "CONTACT"
+      }
+    },
+    {
+      "code": "PROXY_CONTACT",
+      "severity": "ERROR",
+      "message": "Link 1 \u2194 Teaching fixture: modeled -35.0 mm clearance",
+      "instruction_index": 0,
+      "time_s": 0.1122,
+      "clearance_mm": -35.0,
+      "pair": {
+        "source": "Link 1",
+        "target": "Teaching fixture",
+        "clearance_mm": -35.0,
+        "category": "CONTACT"
+      }
+    },
+    {
+      "code": "PROXY_CONTACT",
+      "severity": "ERROR",
+      "message": "Link 1 \u2194 Teaching fixture: modeled -35.0 mm clearance",
+      "instruction_index": 0,
+      "time_s": 0.2244,
+      "clearance_mm": -35.0,
+      "pair": {
+        "source": "Link 1",
+        "target": "Teaching fixture",
+        "clearance_mm": -35.0,
+        "category": "CONTACT"
+      }
+    },
+    {
+      "code": "PROXY_CONTACT",
+      "severity": "ERROR",
+      "message": "Link 1 \u2194 Teaching fixture: modeled -35.0 mm clearance",
+      "instruction_index": 0,
+      "time_s": 0.3367,
+      "clearance_mm": -35.0,
+      "pair": {
+        "source": "Link 1",
+        "target": "Teaching fixture",
+        "clearance_mm": -35.0,
+        "category": "CONTACT"
+      }
+    },
+    {
+      "code": "PROXY_CONTACT",
+      "severity": "ERROR",
+      "message": "Link 1 \u2194 Teaching fixture: modeled -35.0 mm clearance",
+      "instruction_index": 0,
+      "time_s": 0.4489,
+      "clearance_mm": -35.0,
+      "pair": {
+        "source": "Link 1",
+        "target": "Teaching fixture",
+        "clearance_mm": -35.0,
+        "category": "CONTACT"
+      }
+    },
+    {
+      "code": "PROXY_CONTACT",
+      "severity": "ERROR",
+      "message": "Link 1 \u2194 Teaching fixture: modeled -35.0 mm clearance",
+      "instruction_index": 0,
+      "time_s": 0.5611,
+      "clearance_mm": -35.0,
+      "pair": {
+        "source": "Link 1",
+        "target": "Teaching fixture",
+        "clearance_mm": -35.0,
+        "category": "CONTACT"
+      }
+    },
+    {
+      "code": "PROXY_CONTACT",
+      "severity": "ERROR",
+      "message": "Link 1 \u2194 Teaching fixture: modeled -35.0 mm clearance",
+      "instruction_index": 0,
+      "time_s": 0.6733,
+      "clearance_mm": -35.0,
+      "pair": {
+        "source": "Link 1",
+        "target": "Teaching fixture",
+        "clearance_mm": -35.0,
+        "category": "CONTACT"
+      }
+    },
+    {
+      "code": "PROXY_CONTACT",
+      "severity": "ERROR",
+      "message": "Link 1 \u2194 Teaching fixture: modeled -35.0 mm clearance",
+      "instruction_index": 1,
+      "time_s": 0.8911,
+      "clearance_mm": -35.0,
+      "pair": {
+        "source": "Link 1",
+        "target": "Teaching fixture",
+        "clearance_mm": -35.0,
+        "category": "CONTACT"
+      }
+    },
+    {
+      "code": "PROXY_CONTACT",
+      "severity": "ERROR",
+      "message": "Link 1 \u2194 Teaching fixture: modeled -35.0 mm clearance",
+      "instruction_index": 1,
+      "time_s": 1.1088,
+      "clearance_mm": -35.0,
+      "pair": {
+        "source": "Link 1",
+        "target": "Teaching fixture",
+        "clearance_mm": -35.0,
+        "category": "CONTACT"
+      }
+    },
+    {
+      "code": "PROXY_CONTACT",
+      "severity": "ERROR",
+      "message": "Link 1 \u2194 Teaching fixture: modeled -35.0 mm clearance",
+      "instruction_index": 2,
+      "time_s": 1.7088,
+      "clearance_mm": -35.0,
+      "pair": {
+        "source": "Link 1",
+        "target": "Teaching fixture",
+        "clearance_mm": -35.0,
+        "category": "CONTACT"
+      }
+    },
+    {
+      "code": "PROXY_CONTACT",
+      "severity": "ERROR",
+      "message": "Link 1 \u2194 Teaching fixture: modeled -35.0 mm clearance",
+      "instruction_index": 3,
+      "time_s": 1.8336,
+      "clearance_mm": -35.0,
+      "pair": {
+        "source": "Link 1",
+        "target": "Teaching fixture",
+        "clearance_mm": -35.0,
+        "category": "CONTACT"
+      }
+    },
+    {
+      "code": "PROXY_CONTACT",
+      "severity": "ERROR",
+      "message": "Link 1 \u2194 Teaching fixture: modeled -35.0 mm clearance",
+      "instruction_index": 3,
+      "time_s": 1.9584,
+      "clearance_mm": -35.0,
+      "pair": {
+        "source": "Link 1",
+        "target": "Teaching fixture",
+        "clearance_mm": -35.0,
+        "category": "CONTACT"
+      }
+    },
+    {
+      "code": "PROXY_CONTACT",
+      "severity": "ERROR",
+      "message": "Link 1 \u2194 Teaching fixture: modeled -35.0 mm clearance",
+      "instruction_index": 3,
+      "time_s": 2.0832,
+      "clearance_mm": -35.0,
+      "pair": {
+        "source": "Link 1",
+        "target": "Teaching fixture",
+        "clearance_mm": -35.0,
+        "category": "CONTACT"
+      }
+    },
+    {
+      "code": "PROXY_CONTACT",
+      "severity": "ERROR",
+      "message": "Link 1 \u2194 Teaching fixture: modeled -35.0 mm clearance",
+      "instruction_index": 3,
+      "time_s": 2.2081,
+      "clearance_mm": -35.0,
+      "pair": {
+        "source": "Link 1",
+        "target": "Teaching fixture",
+        "clearance_mm": -35.0,
+        "category": "CONTACT"
+      }
+    },
+    {
+      "code": "PROXY_CONTACT",
+      "severity": "ERROR",
+      "message": "Link 1 \u2194 Teaching fixture: modeled -35.0 mm clearance",
+      "instruction_index": 3,
+      "time_s": 2.3329,
+      "clearance_mm": -35.0,
+      "pair": {
+        "source": "Link 1",
+        "target": "Teaching fixture",
+        "clearance_mm": -35.0,
+        "category": "CONTACT"
+      }
+    },
+    {
+      "code": "PROXY_CONTACT",
+      "severity": "ERROR",
+      "message": "Link 1 \u2194 Teaching fixture: modeled -35.0 mm clearance",
+      "instruction_index": 3,
+      "time_s": 2.4577,
+      "clearance_mm": -35.0,
+      "pair": {
+        "source": "Link 1",
+        "target": "Teaching fixture",
+        "clearance_mm": -35.0,
+        "category": "CONTACT"
+      }
+    }
+  ],
+  "events_truncated": false,
+  "trajectory": [
+    {
+      "t_s": 0.0,
+      "instruction_index": -1,
+      "motion_type": "Start",
+      "joints_rad": [
+        0.35,
+        -1.45,
+        1.65,
+        -0.45,
+        1.45,
+        0.15
+      ],
+      "tcp_world_m": [
+        -0.664182,
+        -0.442786,
+        0.587886
+      ],
+      "tcp_pose_world": {
+        "translation_m": [
+          -0.6641815205422208,
+          -0.4427858923593199,
+          0.5878864508979922
+        ],
+        "rpy_deg": [
+          75.68512838310073,
+          -6.621757575693862,
+          -61.120100498940204
+        ]
+      },
+      "link_points_world_m": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.1807
+        ],
+        [
+          -0.069356,
+          -0.025317,
+          0.788935
+        ],
+        [
+          -0.595552,
+          -0.217393,
+          0.675386
+        ],
+        [
+          -0.535836,
+          -0.380985,
+          0.675386
+        ],
+        [
+          -0.56369,
+          -0.391153,
+          0.559262
+        ],
+        [
+          -0.664182,
+          -0.442786,
+          0.587886
+        ]
+      ]
+    },
+    {
+      "t_s": 0.22443,
+      "instruction_index": 0,
+      "motion_type": "MoveJ",
+      "joints_rad": [
+        0.4066667,
+        -1.4166667,
+        1.6233333,
+        -0.4433333,
+        1.46,
+        0.1933333
+      ],
+      "tcp_world_m": [
+        -0.655406,
+        -0.485912,
+        0.579505
+      ],
+      "tcp_pose_world": {
+        "translation_m": [
+          -0.655405958434048,
+          -0.48591156538103064,
+          0.5795054685300216
+        ],
+        "rpy_deg": [
+          76.34240313246936,
+          -9.284330733956656,
+          -57.92608646305612
+        ]
+      },
+      "link_points_world_m": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.1807
+        ],
+        [
+          -0.086391,
+          -0.037206,
+          0.786137
+        ],
+        [
+          -0.600157,
+          -0.258472,
+          0.668855
+        ],
+        [
+          -0.531272,
+          -0.418419,
+          0.668855
+        ],
+        [
+          -0.557081,
+          -0.429534,
+          0.552346
+        ],
+        [
+          -0.655406,
+          -0.485912,
+          0.579505
+        ]
+      ]
+    },
+    {
+      "t_s": 0.44887,
+      "instruction_index": 0,
+      "motion_type": "MoveJ",
+      "joints_rad": [
+        0.4633333,
+        -1.3833333,
+        1.5966667,
+        -0.4366667,
+        1.47,
+        0.2366667
+      ],
+      "tcp_world_m": [
+        -0.643675,
+        -0.52937,
+        0.570467
+      ],
+      "tcp_pose_world": {
+        "translation_m": [
+          -0.6436749903999889,
+          -0.5293698726647088,
+          0.5704668814152525
+        ],
+        "rpy_deg": [
+          76.98333733035216,
+          -11.945140445762767,
+          -54.79233873812777
+        ]
+      },
+      "link_points_world_m": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.1807
+        ],
+        [
+          -0.102148,
+          -0.051034,
+          0.782666
+        ],
+        [
+          -0.601848,
+          -0.300687,
+          0.661658
+        ],
+        [
+          -0.524014,
+          -0.456476,
+          0.661658
+        ],
+        [
+          -0.54776,
+          -0.46834,
+          0.544784
+        ],
+        [
+          -0.643675,
+          -0.52937,
+          0.570467
+        ]
+      ]
+    },
+    {
+      "t_s": 0.6733,
+      "instruction_index": 0,
+      "motion_type": "MoveJ",
+      "joints_rad": [
+        0.52,
+        -1.35,
+        1.57,
+        -0.43,
+        1.48,
+        0.28
+      ],
+      "tcp_world_m": [
+        -0.62891,
+        -0.572942,
+        0.560775
+      ],
+      "tcp_pose_world": {
+        "translation_m": [
+          -0.6289095288793972,
+          -0.5729424318748495,
+          0.5607754774593171
+        ],
+        "rpy_deg": [
+          77.61196317315134,
+          -14.602943729435934,
+          -51.71813628412459
+        ]
+      },
+      "link_points_world_m": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.1807
+        ],
+        [
+          -0.116449,
+          -0.066674,
+          0.778526
+        ],
+        [
+          -0.600496,
+          -0.343821,
+          0.653797
+        ],
+        [
+          -0.513964,
+          -0.494952,
+          0.653797
+        ],
+        [
+          -0.535646,
+          -0.507366,
+          0.53658
+        ],
+        [
+          -0.62891,
+          -0.572942,
+          0.560775
+        ]
+      ]
+    },
+    {
+      "t_s": 0.89105,
+      "instruction_index": 1,
+      "motion_type": "MoveL",
+      "joints_rad": [
+        0.5405702,
+        -1.3313686,
+        1.5573871,
+        -0.4417342,
+        1.4998219,
+        0.3000414
+      ],
+      "tcp_world_m": [
+        -0.627664,
+        -0.589477,
+        0.55565
+      ],
+      "tcp_pose_world": {
+        "translation_m": [
+          -0.6276644001638305,
+          -0.5894772811920992,
+          0.5556501882094919
+        ],
+        "rpy_deg": [
+          77.17243702596791,
+          -15.914868527631137,
+          -51.29216089118462
+        ]
+      },
+      "link_points_world_m": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.1807
+        ],
+        [
+          -0.124582,
+          -0.074775,
+          0.775922
+        ],
+        [
+          -0.602174,
+          -0.361428,
+          0.647838
+        ],
+        [
+          -0.512552,
+          -0.510747,
+          0.647838
+        ],
+        [
+          -0.534548,
+          -0.523949,
+          0.530766
+        ],
+        [
+          -0.627664,
+          -0.589477,
+          0.55565
+        ]
+      ]
+    },
+    {
+      "t_s": 1.10879,
+      "instruction_index": 1,
+      "motion_type": "MoveL",
+      "joints_rad": [
+        0.5603138,
+        -1.3112193,
+        1.5420233,
+        -0.4515683,
+        1.5196176,
+        0.3199839
+      ],
+      "tcp_world_m": [
+        -0.627247,
+        -0.606151,
+        0.550673
+      ],
+      "tcp_pose_world": {
+        "translation_m": [
+          -0.627246521068755,
+          -0.6061512672119325,
+          0.5506726993153332
+        ],
+        "rpy_deg": [
+          76.76358878827305,
+          -17.234537307144013,
+          -50.9046751473081
+        ]
+      },
+      "link_points_world_m": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.1807
+        ],
+        [
+          -0.133215,
+          -0.083578,
+          0.772874
+        ],
+        [
+          -0.60453,
+          -0.379274,
+          0.642126
+        ],
+        [
+          -0.511978,
+          -0.526795,
+          0.642126
+        ],
+        [
+          -0.534209,
+          -0.540742,
+          0.525185
+        ],
+        [
+          -0.627247,
+          -0.606151,
+          0.550673
+        ]
+      ]
+    },
+    {
+      "t_s": 1.70879,
+      "instruction_index": 2,
+      "motion_type": "Wait",
+      "joints_rad": [
+        0.5603138,
+        -1.3112193,
+        1.5420233,
+        -0.4515683,
+        1.5196176,
+        0.3199839
+      ],
+      "tcp_world_m": [
+        -0.627247,
+        -0.606151,
+        0.550673
+      ],
+      "tcp_pose_world": {
+        "translation_m": [
+          -0.627246521068755,
+          -0.6061512672119325,
+          0.5506726993153332
+        ],
+        "rpy_deg": [
+          76.76358878827305,
+          -17.234537307144013,
+          -50.9046751473081
+        ]
+      },
+      "link_points_world_m": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.1807
+        ],
+        [
+          -0.133215,
+          -0.083578,
+          0.772874
+        ],
+        [
+          -0.60453,
+          -0.379274,
+          0.642126
+        ],
+        [
+          -0.511978,
+          -0.526795,
+          0.642126
+        ],
+        [
+          -0.534209,
+          -0.540742,
+          0.525185
+        ],
+        [
+          -0.627247,
+          -0.606151,
+          0.550673
+        ]
+      ]
+    },
+    {
+      "t_s": 1.95842,
+      "instruction_index": 3,
+      "motion_type": "MoveJ",
+      "joints_rad": [
+        0.4902092,
+        -1.3574795,
+        1.5780155,
+        -0.4510455,
+        1.4964117,
+        0.2633226
+      ],
+      "tcp_world_m": [
+        -0.64438,
+        -0.551092,
+        0.56436
+      ],
+      "tcp_pose_world": {
+        "translation_m": [
+          -0.6443795121730994,
+          -0.5510917970720522,
+          0.5643595340708266
+        ],
+        "rpy_deg": [
+          76.43642295200961,
+          -13.71021836883619,
+          -54.26322373355106
+        ]
+      },
+      "link_points_world_m": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.1807
+        ],
+        [
+          -0.114435,
+          -0.061069,
+          0.779513
+        ],
+        [
+          -0.606463,
+          -0.323643,
+          0.654485
+        ],
+        [
+          -0.524472,
+          -0.477284,
+          0.654485
+        ],
+        [
+          -0.54863,
+          -0.490176,
+          0.537805
+        ],
+        [
+          -0.64438,
+          -0.551092,
+          0.56436
+        ]
+      ]
+    },
+    {
+      "t_s": 2.20805,
+      "instruction_index": 3,
+      "motion_type": "MoveJ",
+      "joints_rad": [
+        0.4201046,
+        -1.4037398,
+        1.6140078,
+        -0.4505228,
+        1.4732059,
+        0.2066613
+      ],
+      "tcp_world_m": [
+        -0.656625,
+        -0.496486,
+        0.576769
+      ],
+      "tcp_pose_world": {
+        "translation_m": [
+          -0.6566250854733773,
+          -0.4964858602772868,
+          0.5767687616272031
+        ],
+        "rpy_deg": [
+          76.07805453138053,
+          -10.172259986317732,
+          -57.66731071125501
+        ]
+      },
+      "link_points_world_m": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.1807
+        ],
+        [
+          -0.093021,
+          -0.041552,
+          0.78487
+        ],
+        [
+          -0.603379,
+          -0.269528,
+          0.665575
+        ],
+        [
+          -0.532351,
+          -0.428535,
+          0.665575
+        ],
+        [
+          -0.55839,
+          -0.440167,
+          0.549168
+        ],
+        [
+          -0.656625,
+          -0.496486,
+          0.576769
+        ]
+      ]
+    },
+    {
+      "t_s": 2.45768,
+      "instruction_index": 3,
+      "motion_type": "MoveJ",
+      "joints_rad": [
+        0.35,
+        -1.45,
+        1.65,
+        -0.45,
+        1.45,
+        0.15
+      ],
+      "tcp_world_m": [
+        -0.664182,
+        -0.442786,
+        0.587886
+      ],
+      "tcp_pose_world": {
+        "translation_m": [
+          -0.6641815205422208,
+          -0.4427858923593199,
+          0.5878864508979922
+        ],
+        "rpy_deg": [
+          75.68512838310073,
+          -6.621757575693862,
+          -61.120100498940204
+        ]
+      },
+      "link_points_world_m": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.1807
+        ],
+        [
+          -0.069356,
+          -0.025317,
+          0.788935
+        ],
+        [
+          -0.595552,
+          -0.217393,
+          0.675386
+        ],
+        [
+          -0.535836,
+          -0.380985,
+          0.675386
+        ],
+        [
+          -0.56369,
+          -0.391153,
+          0.559262
+        ],
+        [
+          -0.664182,
+          -0.442786,
+          0.587886
+        ]
+      ]
+    }
+  ],
+  "operation_timing": [
+    {
+      "index": 0,
+      "name": "Approach \u00b7 joint",
+      "type": "MoveJ",
+      "preview_duration_s": 0.6733,
+      "model": "REST_TO_REST_AXIS_ESTIMATE",
+      "independent_axis_estimate_s": 0.6733,
+      "limiting_joint": 1,
+      "limiting_profile": "TRIANGULAR"
+    },
+    {
+      "index": 1,
+      "name": "Process \u00b7 linear 6D",
+      "type": "MoveL",
+      "preview_duration_s": 0.4355,
+      "model": "CARTESIAN_HEURISTIC_ONLY"
+    },
+    {
+      "index": 2,
+      "name": "Process dwell",
+      "type": "Wait",
+      "preview_duration_s": 0.6,
+      "model": "PROGRAMMED_DWELL",
+      "independent_axis_estimate_s": 0.6
+    },
+    {
+      "index": 3,
+      "name": "Return \u00b7 joint",
+      "type": "MoveJ",
+      "preview_duration_s": 0.7489,
+      "model": "REST_TO_REST_AXIS_ESTIMATE",
+      "independent_axis_estimate_s": 0.7489,
+      "limiting_joint": 1,
+      "limiting_profile": "TRIANGULAR"
+    }
+  ],
+  "unverified": [
+    "Actual robot CAD and controller calibration",
+    "Continuous collision checking between sampled poses",
+    "Tools, cables, payload, dynamics and process forces",
+    "Workcell geometry and installation clearances",
+    "Controller timing and controller-specific robot programs",
+    "Safe retracts, operator safety and physical testing"
+  ],
+  "notice": "Reference simulation and review only. REVIEW_REQUIRED is not a pass; even no reported contacts does not authorize robot motion."
+}

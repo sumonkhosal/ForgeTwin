@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>ForgeTwin 3.0 · Engineering Hub</title><meta name="theme-color" content="#F1F5F9"/><link rel="stylesheet" href="/home_v050.css"/><link rel="stylesheet" href="/navigation_v050.css"/><script src="/navigation_v050.js" defer></script><script src="/home_v050.js" defer></script><link rel="stylesheet" href="/industrial_theme_v066.css">
+</head><body>
+<main class="hub">
+<header class="hub-header"><a href="/home" class="hub-brand"><span class="hub-glyph">FT</span><span>ForgeTwin<small>INDUSTRIAL DIGITAL TWIN · v3.0.0</small></span></a><div class="hub-header-actions"><span class="hub-local"><i></i> Local Simulation</span><button id="hubSearch" class="hub-search" type="button">Find workspace <kbd>Ctrl+K</kbd></button></div></header>
+<div class="hub-content">
+<div class="hub-breadcrumb">PROJECT HUB <span>/</span> ENGINEERING WORKSPACES <span class="hub-revision">v3.0.0</span></div>
+<section class="hub-hero">
+  <div>
+    <p class="hub-kicker">FORGETWIN 3.0.0</p>
+    <h1>Multi-Plant Simulation, Robotics, and CAM</h1>
+    <p class="hub-intro">Select a plant model or engineering workbench. All solvers run locally with programmatic safety interlocks.</p>
+    <div class="hub-hero-actions">
+      <a href="/app" class="hub-primary">Open Unified Studio</a>
+      <a href="/project-builder" class="hub-secondary">Universal Project Builder</a>
+      <a href="/automotive" class="hub-secondary">Automotive Plant</a>
+      <a href="/world3d" class="hub-secondary">3D Factory Hall</a>
+    </div>
+  </div>
+</section>
+<div class="hub-sectionhead"><div><p>REFERENCE PLANTS</p><h2>Plant Models</h2></div><span>Pre-configured multi-stage lines</span></div>
+<section class="hub-projects">
+<a class="hub-project" href="/automotive"><div class="hub-project-visual auto"><img src="/home_automotive.png" alt="ForgeTwin automotive assembly plant"/><span class="hub-project-chip">AUTOMOTIVE</span></div><div class="hub-project-text"><div><h3>Automotive Assembly Plant</h3><p>Welding cells, vehicle flow, conveyors, and cycle-time analysis.</p></div><span class="hub-project-action">Open</span></div><div class="hub-project-meta"><span>24 robots</span><span>14 conveyors</span><span>13 stages</span></div></a>
+<a class="hub-project" href="/fries"><div class="hub-project-visual fries"><span class="hub-project-chip">FOOD PROCESSING</span></div><div class="hub-project-text"><div><h3>Foodworks Processing Line</h3><p>Continuous thermal, washing, sorting, and packaging stages.</p></div><span class="hub-project-action">Open</span></div><div class="hub-project-meta"><span>18 stages</span><span>DES + PID</span><span>Scenarios</span></div></a>
+</section>
+<div class="hub-sectionhead hub-recent-head"><div><p>SESSION</p><h2>Recent Workspaces</h2></div><span>Browser local storage</span></div><div class="hub-recents" id="hubRecents"></div>
+<div class="hub-sectionhead"><div><p>WORKBENCHES</p><h2>Engineering Modules</h2></div><span>Grouped by discipline</span></div>
+<section class="hub-module-grid">
+<a href="/world3d" class="hub-module"><strong>3D Factory Hall</strong><small>Hall layout, motion playback, and equipment placement</small><span class="hub-open">Open</span></a>
+<a href="/robot-workcell" class="hub-module"><strong>Robot Workcell</strong><small>6-axis kinematics, collision checks, and controller gate</small><span class="hub-open">Open</span></a>
+<a href="/manufacturing" class="hub-module"><strong>Manufacturing &amp; CAM</strong><small>STEP inspection, 2.5D/3D toolpaths, and gated .ngc export</small><span class="hub-open">Open</span></a>
+<a href="/analytics-studio" class="hub-module"><strong>Analytics Studio</strong><small>Telemetry pipelines, SPC baselines, and regression</small><span class="hub-open">Open</span></a>
+</section>
+<div class="hub-sectionhead"><div><p>PIPELINES</p><h2>Connected Workflows</h2></div><span>End-to-end engineering sequences</span></div>
+<section class="hub-workflows">
+  <div class="hub-flow"><div class="hub-flow-title"><strong>Automotive Line</strong><span>Layout &rarr; Motion &rarr; Workcell &rarr; Validation</span></div><div class="hub-flow-steps"><a href="/automotive">Automotive</a><span>&rarr;</span><a href="/world3d">3D Hall</a><span>&rarr;</span><a href="/robot-workcell">Workcell</a><span>&rarr;</span><a href="/robot-validation">Validation</a></div></div>
+  <div class="hub-flow"><div class="hub-flow-title"><strong>CAM to Robot</strong><span>Toolpath &rarr; Transfer &rarr; Gantry &rarr; Hall</span></div><div class="hub-flow-steps"><a href="/manufacturing">CAM Studio</a><span>&rarr;</span><a href="/robot-manufacturing">CAM-to-Robot</a><span>&rarr;</span><a href="/gantry-optimizer">Gantry</a><span>&rarr;</span><a href="/world3d">3D Hall</a></div></div>
+</section>
+<div class="hub-notice"><p><strong>Local simulation mode.</strong> No physical PLC, CNC, or robot hardware connections are active.</p></div>
+</div><footer class="hub-footer"><span>FORGETWIN 3.0.0</span><a href="/workbench">Classic Workbench</a></footer>
+</main><script src="/industrial_interaction_v066.js"></script></body></html>

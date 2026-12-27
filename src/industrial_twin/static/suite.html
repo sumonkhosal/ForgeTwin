@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#E9EDF1" />
+  <title>ForgeTwin Studio</title>
+  <link rel="stylesheet" href="/suite.css" />
+<link rel="stylesheet" href="/industrial_theme_v066.css">
+</head>
+<body>
+  <div class="ft-shell" id="ftShell">
+    <!-- Classic CAD Quick-Access Title Strip + Ribbon Tabs -->
+    <header class="ft-topbar" role="banner">
+      <div class="ft-qat-row">
+        <div class="ft-brand-wrap">
+          <button class="ft-brand" id="brandHome" type="button" title="Start Page">
+            <span class="ft-brand-mark">FT</span>
+            <span class="ft-brand-name">ForgeTwin Studio</span>
+          </button>
+          <span class="ft-qat-sep"></span>
+          <span class="ft-qat-doc" id="docTitle">Gateway — Start</span>
+        </div>
+
+        <div class="ft-topbar-right">
+          <button class="ft-cmd-trigger" id="cmdOpenBtn" type="button" title="Command Finder (Ctrl+K)">
+            <span>Command Finder…</span>
+            <kbd>Ctrl+K</kbd>
+          </button>
+
+          <div class="ft-sim-strip" id="simPill" title="Simulation clock for the active supported workspace">
+            <span class="ft-dot" id="healthDot"></span><span class="ft-sim-context" id="simContext">Live Ops</span>
+            <span class="ft-sim-clock" id="simClock">T+0000s</span>
+            <button class="ft-mini-btn" id="simToggleBtn" type="button">Pause</button>
+            <button class="ft-mini-btn" id="simStepBtn" type="button">+10s</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="ft-tab-row">
+        <button class="ft-file-tab" id="exportDrawerBtn" type="button" title="File, exports, and session status">File</button>
+        <nav class="ft-primary-nav" id="primaryNav" aria-label="Application tabs"></nav>
+      </div>
+    </header>
+
+    <!-- Classic CAD Ribbon Sub-Toolbar -->
+    <div class="ft-subbar" id="subBar" hidden>
+      <div class="ft-subtabs" id="subTabs" role="tablist" aria-label="Module commands"></div>
+      <div class="ft-sub-actions">
+        <span class="ft-sub-desc" id="subDesc"></span>
+        <div class="ft-classic-wrap" id="classicWrap" hidden>
+          <button class="ft-sub-btn" id="classicMenuBtn" type="button" aria-haspopup="true" aria-expanded="false">Legacy Tools ▾</button>
+          <div class="ft-popover" id="classicPopover" hidden></div>
+        </div>
+        <button class="ft-sub-btn" id="reloadTabBtn" type="button" title="Reload current module">Reload</button>
+        <a class="ft-sub-btn" id="popoutTabBtn" href="/home" target="_blank" rel="noopener noreferrer" title="Open module in separate browser tab">Separate Window</a>
+      </div>
+    </div>
+
+    <!-- Main CAD Workspace Stage -->
+    <main class="ft-stage" id="stage">
+      <!-- Gateway / Inventor-style Light-Gray Start Page -->
+      <section class="ft-overview" id="overviewView" aria-label="Gateway Start Page">
+        <div class="ft-start-layout">
+          <div class="ft-start-main">
+            <div class="ft-gateway-bar">
+              <div class="ft-gateway-title">
+                <h1>Gateway</h1>
+                
+              </div>
+              <div class="ft-start-actions">
+                <button class="ft-btn ft-btn-primary" type="button" data-go="builder/universal">Build your own company</button>
+                <button class="ft-btn" type="button" data-go="factory/world3d">3D Factory</button>
+                <button class="ft-btn" type="button" data-go="robotics/workcell">Robot Workcell</button>
+                <button class="ft-btn" type="button" data-go="cam/cam-studio">CAM Studio</button>
+                <button class="ft-btn" type="button" data-go="analytics/visual-analytics">Analytics</button>
+              </div>
+            </div>
+
+            <div class="ft-panel">
+              <div class="ft-panel-head">
+                <h2>Plant Models</h2>
+                
+              </div>
+              <table class="ft-table">
+                <thead>
+                  <tr>
+                    <th>Model Name</th>
+                    <th>Type</th>
+                    <th>Configuration</th>
+                    <th class="ft-col-act">Command</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Your own manufacturing network / PulseForge Energy</strong><div class="ft-td-sub">Create a new project, open a saved project, or load the seven-plant beverage example</div></td><td>Editable builder</td><td>2D / 3D / simulation</td><td class="ft-col-act"><button class="ft-btn ft-btn-sm" type="button" data-go="builder/universal">Open builder</button> <button class="ft-btn ft-btn-sm" type="button" data-go="network/universal3d">Open 3D network</button></td></tr>
+                  <tr><td><strong>FT Classic 1600 Manufacturing Network</strong><div class="ft-td-sub">Discrete events · Logistics · Genealogy</div></td><td>Network</td><td class="ft-mono">11 locations / 25 processes / 11 routes</td><td class="ft-col-act"><button class="ft-btn ft-btn-sm" type="button" data-go="network/classic1600">Open</button></td></tr>
+<tr><td><strong>FT Survey UAV Manufacturing Network</strong><div class="ft-td-sub">Civilian inspection product · Enterprise records · Genealogy</div></td><td>Network</td><td class="ft-mono">8 locations / 16 processes / 7 routes</td><td class="ft-col-act"><button class="ft-btn ft-btn-sm" type="button" data-go="network/survey-uav">Open</button></td></tr>
+                  <tr>
+                    <td>
+                      <strong>Automotive_Assembly_Plant</strong>
+                      <div class="ft-td-sub">Fictional assembly · Line balance</div>
+                    </td>
+                    <td>Assembly</td>
+                    <td class="ft-mono">13 stages / 24 robots / 14 conveyors</td>
+                    <td class="ft-col-act"><button class="ft-btn ft-btn-sm" type="button" data-go="plants/automotive">Open</button></td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>French_Fry_Processing_Plant</strong>
+                      <div class="ft-td-sub">Thermal processing · Staffing · Logistics</div>
+                    </td>
+                    <td>Process</td>
+                    <td class="ft-mono">18 stages / thermal / staffing</td>
+                    <td class="ft-col-act"><button class="ft-btn ft-btn-sm" type="button" data-go="plants/fries">Open</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="ft-panel">
+              <div class="ft-panel-head">
+                <h2>Applications &amp; Modules</h2>
+                
+              </div>
+              <table class="ft-table ft-dir-table">
+                <thead>
+                  <tr>
+                    <th class="ft-col-disc">Discipline</th>
+                    <th class="ft-col-mod">Module</th>
+                    <th>Function</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>3D Factory</td><td><button class="ft-tbl-link" type="button" data-go="factory/world3d">3D Factory &amp; Motion</button></td><td>Layout editor, unified robot+gantry timeline, interference, Godot 4 export</td></tr>
+                  <tr><td>3D Factory</td><td><button class="ft-tbl-link" type="button" data-go="factory/ops">Live Ops &amp; Replay</button></td><td>Monitoring, discrete simulation, hybrid compare, virtual commissioning</td></tr>
+                  <tr><td>3D Factory</td><td><button class="ft-tbl-link" type="button" data-go="factory/engineering">Engineering Lab</button></td><td>Lot material flow, staffing coverage, PID thermal loop, forklift routing</td></tr>
+                  <tr><td>Robotics</td><td><button class="ft-tbl-link" type="button" data-go="robotics/workcell">Workcell Editor</button></td><td>3D station hierarchy, MoveJ/MoveL programs, frames, calibration, schedule</td></tr>
+                  <tr><td>Robotics</td><td><button class="ft-tbl-link" type="button" data-go="robotics/validation">Program Validation</button></td><td>Program diagnostics, proxy collision clearance, simulated motion playback</td></tr>
+                  <tr><td>Robotics</td><td><button class="ft-tbl-link" type="button" data-go="robotics/cam-robot">CAM to Robot</button></td><td>CAM-to-robot operation feasibility and placement study</td></tr>
+                  <tr><td>Robotics</td><td><button class="ft-tbl-link" type="button" data-go="robotics/axes">External Axes</button></td><td>Linear rail and XYZ gantry coordinated robot motion study</td></tr>
+                  <tr><td>Robotics</td><td><button class="ft-tbl-link" type="button" data-go="robotics/gantry-opt">Gantry Optimizer</button></td><td>Operation-wise placement, relocation study, articulated link geometry</td></tr>
+                  <tr><td>Robotics</td><td><button class="ft-tbl-link" type="button" data-go="robotics/heavy">Heavy Robots</button></td><td>High-payload industrial robot reference catalog (10 models)</td></tr>
+                  <tr><td>Robotics</td><td><button class="ft-tbl-link" type="button" data-go="robotics/cobots">OEM Cobot CAD</button></td><td>Manufacturer-sourced cobot GLB geometry import and registration</td></tr>
+                  <tr><td>Robotics</td><td><button class="ft-tbl-link" type="button" data-go="robotics/accuracy">Joint Accuracy</button></td><td>Source-backed kinematics inspection and URDF parser</td></tr>
+                  <tr><td>CAM &amp; CNC</td><td><button class="ft-tbl-link" type="button" data-go="cam/cam-studio">CNC / CAM Studio</button></td><td>STEP/STL B-Rep, Smart CAM, Solid Boolean, Holder check, Strategy/Process Lab, FreeCAD</td></tr>
+                  <tr><td>CAM &amp; CNC</td><td><button class="ft-tbl-link" type="button" data-go="cam/xyz-gantry">XYZ Gantry Planner</button></td><td>Overhead Cartesian gantry path calculation and obstacle screening</td></tr>
+                  <tr><td>CAM &amp; CNC</td><td><button class="ft-tbl-link" type="button" data-go="cam/cad-assist">CAD to CAM Wizard</button></td><td>Guided STEP/STL hole inspection and toolpath preview</td></tr>
+                  <tr><td>Analytics</td><td><button class="ft-tbl-link" type="button" data-go="analytics/visual-analytics">Visual Analytics Studio</button></td><td>5-phase visual DAG workflow editor, data profiling, tree/forest/ridge ML</td></tr>
+                  <tr><td>Analytics</td><td><button class="ft-tbl-link" type="button" data-go="analytics/motion">Motion &amp; Timing</button></td><td>Velocity, acceleration, dwell and cycle-time profile analyzer</td></tr>
+                  <tr><td>Analytics</td><td><button class="ft-tbl-link" type="button" data-go="analytics/flow-spc">Quick Flow &amp; SPC</button></td><td>Tabular CSV regression pipeline and statistical process control</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <aside class="ft-start-side" aria-label="Session navigator">
+            <div class="ft-side-panel">
+              <div class="ft-panel-head">
+                <h2>Simulation Runtime</h2>
+                <span class="ft-status-text" id="ovHealthBadge">Connecting</span>
+              </div>
+              <div class="ft-side-body">
+                <dl class="ft-kv">
+                  <div><dt>Virtual Clock</dt><dd class="ft-mono" id="ovClock">—</dd></div>
+                  <div><dt>Delivered Parts</dt><dd class="ft-mono" id="ovDelivered">—</dd></div>
+                  <div><dt>Work in Progress</dt><dd class="ft-mono" id="ovWip">—</dd></div>
+                  <div><dt>Throughput / hr</dt><dd class="ft-mono" id="ovThroughput">—</dd></div>
+                  <div><dt>Run ID</dt><dd class="ft-mono ft-trunc" id="ovRunId">—</dd></div>
+                </dl>
+                <div class="ft-side-foot">
+                  <button class="ft-tbl-link" type="button" data-go="factory/ops">Open Live Operations</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="ft-side-panel" id="recentSection" hidden>
+              <div class="ft-panel-head">
+                <h2>Recent Documents</h2>
+              </div>
+              <div class="ft-side-body ft-recent-list" id="recentRow"></div>
+            </div>
+
+            <div class="ft-side-panel">
+              <div class="ft-panel-head">
+                <h2>Standard Sequences</h2>
+              </div>
+              <div class="ft-side-body ft-seq-list">
+                <div>
+                  <strong>Plant to Cell</strong>
+                  <div class="ft-seq-links">
+                    <button class="ft-tbl-link" type="button" data-go="plants/automotive">Plant</button> &gt;
+                    <button class="ft-tbl-link" type="button" data-go="factory/world3d">3D Factory</button> &gt;
+                    <button class="ft-tbl-link" type="button" data-go="robotics/workcell">Workcell</button> &gt;
+                    <button class="ft-tbl-link" type="button" data-go="robotics/validation">Validate</button>
+                  </div>
+                </div>
+                <div>
+                  <strong>CAD to Robot</strong>
+                  <div class="ft-seq-links">
+                    <button class="ft-tbl-link" type="button" data-go="cam/cam-studio">CAM</button> &gt;
+                    <button class="ft-tbl-link" type="button" data-go="robotics/cam-robot">CAM-Robot</button> &gt;
+                    <button class="ft-tbl-link" type="button" data-go="robotics/gantry-opt">Gantry</button> &gt;
+                    <button class="ft-tbl-link" type="button" data-go="factory/world3d">3D Factory</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ft-side-panel">
+              <div class="ft-panel-head">
+                <h2>File Exports</h2>
+              </div>
+              <div class="ft-side-body ft-file-links">
+                <a href="/api/v1/evidence.zip" download>Evidence Archive (.zip)</a>
+                <a href="/api/v1/events.csv" download>Event Log (.csv)</a>
+                <a href="/api/v1/robotcells/export" target="_blank" rel="noopener noreferrer">Robot Cell Bridge (.json)</a>
+                <button class="ft-tbl-link" type="button" data-go="factory/world3d">Godot 4 Export (3D Factory)</button>
+              </div>
+            </div>
+
+            <div class="ft-side-note">
+              Simulation only. No physical PLC, CNC, or industrial robot connection is enabled.
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Cached Embedded Module Viewports Container -->
+      <div class="ft-frames" id="frameHost" hidden></div>
+    </main>
+
+    <!-- Classic Desktop CAD Status Bar -->
+    <footer class="ft-statusbar" role="status">
+      <span class="ft-sb-left" id="sbPath">Ready — ForgeTwin &gt; Gateway</span>
+      <span class="ft-sb-mid" id="sbRuntime">Local Simulation</span>
+      <span class="ft-sb-right">Units: SI (m / mm) · Offline · No Hardware Output</span>
+    </footer>
+  </div>
+
+  <!-- Command Finder Dialog (Ctrl+K) -->
+  <div class="ft-modal-mask" id="cmdMask" hidden></div>
+  <div class="ft-cmd-modal" id="cmdModal" role="dialog" aria-modal="true" aria-label="Command Finder" hidden>
+    <div class="ft-dlg-titlebar">
+      <strong>Command Finder</strong>
+      <button class="ft-mini-btn" id="cmdCloseBtn" type="button">Close</button>
+    </div>
+    <div class="ft-cmd-input-wrap">
+      <input id="cmdInput" type="search" placeholder="Enter command, module, or plant name…" autocomplete="off" />
+    </div>
+    <div class="ft-cmd-results" id="cmdResults" role="listbox"></div>
+    <div class="ft-cmd-footer">
+      <span>Up/Down: Select · Enter: Open · Esc: Close</span>
+      <span>ForgeTwin Studio</span>
+    </div>
+  </div>
+
+  <!-- File / Session Backstage Drawer -->
+  <div class="ft-drawer-mask" id="drawerMask" hidden></div>
+  <aside class="ft-sys-drawer" id="sysDrawer" aria-label="File and session panel" hidden>
+    <div class="ft-drawer-head">
+      <strong>File &amp; Session</strong>
+      <button class="ft-mini-btn" id="drawerCloseBtn" type="button">Close</button>
+    </div>
+    <div class="ft-drawer-body">
+      <section class="ft-drawer-sec">
+        <h3>Export Data</h3>
+        <div class="ft-drawer-links">
+          <a href="/api/v1/evidence.zip" download>Evidence Archive (.zip)<span>Run report, events, layout, manifest</span></a>
+          <a href="/api/v1/events.csv" download>Event Log (.csv)<span>Recent 1,000 simulated events</span></a>
+          <a href="/api/v1/robotcells/export" target="_blank" rel="noopener noreferrer">Robot Cell Bridge (.json)<span>Saved trajectory document</span></a>
+        </div>
+      </section>
+
+      <section class="ft-drawer-sec">
+        <h3>Godot 4 Playback</h3>
+        <div class="ft-drawer-box">
+          <p>Project: <code>godot_factory/project.godot</code><br />Sync script: <code>sync_to_godot_windows.bat</code></p>
+          <button class="ft-btn ft-btn-sm" type="button" id="drawerGoGodot">Open 3D Factory Export</button>
+        </div>
+      </section>
+
+      <section class="ft-drawer-sec">
+        <h3>Open Modules (In Memory)</h3>
+        <div class="ft-warm-list" id="warmList"></div>
+        <button class="ft-btn ft-btn-sm" type="button" id="clearWarmBtn">Close All Background Modules</button>
+      </section>
+
+      <section class="ft-drawer-sec">
+        <h3>Session Properties</h3>
+        <dl class="ft-kv">
+          <div><dt>Server</dt><dd id="sysHealthy">—</dd></div>
+          <div><dt>Run ID</dt><dd class="ft-mono ft-trunc" id="sysRun">—</dd></div>
+          <div><dt>Layout Rev</dt><dd class="ft-mono" id="sysRev">—</dd></div>
+          <div><dt>Control Output</dt><dd>Disabled</dd></div>
+        </dl>
+      </section>
+    </div>
+  </aside>
+
+  <script src="/suite.js" defer></script>
+<script src="/industrial_interaction_v066.js"></script></body>
+</html>

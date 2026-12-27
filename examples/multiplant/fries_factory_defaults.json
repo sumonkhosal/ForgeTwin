@@ -1,0 +1,140 @@
+{
+  "raw_input_kg_h": 3200.0,
+  "availability_pct": 88.0,
+  "shift_hours": 8,
+  "cut_mm": 10.0,
+  "grade_min_mm": 46.0,
+  "grade_max_mm": 102.0,
+  "conveyor_speed_mps": 0.55,
+  "belt_width_m": 1.0,
+  "bag_kg": 2.5,
+  "forklift_count": 2,
+  "forklift_speed_mps": 0.9,
+  "autonomous_dispatch": true,
+  "workers": {
+    "receiving": 1,
+    "destone": 0,
+    "wash": 0,
+    "grade": 1,
+    "peeler": 0,
+    "trim": 3,
+    "cutter": 1,
+    "rinse": 0,
+    "blanch": 1,
+    "dryer": 0,
+    "fryer": 1,
+    "deoil": 0,
+    "freezer": 1,
+    "optical_sort": 2,
+    "bagger": 1,
+    "casepack": 2,
+    "palletizer": 1,
+    "coldstore": 1
+  },
+  "support_workers": {
+    "quality": 2,
+    "maintenance": 1,
+    "sanitation": 2,
+    "shift_lead": 1,
+    "logistics": 1
+  },
+  "targets_c": {
+    "blanch": 82.0,
+    "dryer": 76.0,
+    "fryer": 173.0,
+    "freezer": -32.0,
+    "coldstore": -20.0
+  },
+  "layout": {
+    "receiving": {
+      "x": -24.0,
+      "z": -7.5,
+      "yaw": 0
+    },
+    "destone": {
+      "x": -18.0,
+      "z": -7.5,
+      "yaw": 0
+    },
+    "wash": {
+      "x": -12.0,
+      "z": -7.5,
+      "yaw": 0
+    },
+    "grade": {
+      "x": -6.0,
+      "z": -7.5,
+      "yaw": 0
+    },
+    "peeler": {
+      "x": 0.0,
+      "z": -7.5,
+      "yaw": 0
+    },
+    "trim": {
+      "x": 6.0,
+      "z": -7.5,
+      "yaw": 0
+    },
+    "cutter": {
+      "x": 12.0,
+      "z": -7.5,
+      "yaw": 0
+    },
+    "rinse": {
+      "x": 18.0,
+      "z": -7.5,
+      "yaw": 0
+    },
+    "blanch": {
+      "x": 24.0,
+      "z": -7.5,
+      "yaw": 0
+    },
+    "dryer": {
+      "x": 24.0,
+      "z": 2.5,
+      "yaw": 180
+    },
+    "fryer": {
+      "x": 18.0,
+      "z": 2.5,
+      "yaw": 180
+    },
+    "deoil": {
+      "x": 12.0,
+      "z": 2.5,
+      "yaw": 180
+    },
+    "freezer": {
+      "x": 6.0,
+      "z": 2.5,
+      "yaw": 180
+    },
+    "optical_sort": {
+      "x": 0.0,
+      "z": 2.5,
+      "yaw": 180
+    },
+    "bagger": {
+      "x": -6.0,
+      "z": 2.5,
+      "yaw": 180
+    },
+    "casepack": {
+      "x": -12.0,
+      "z": 2.5,
+      "yaw": 180
+    },
+    "palletizer": {
+      "x": -18.0,
+      "z": 2.5,
+      "yaw": 180
+    },
+    "coldstore": {
+      "x": -24.0,
+      "z": 2.5,
+      "yaw": 180
+    }
+  }
+}

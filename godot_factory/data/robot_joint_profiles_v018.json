@@ -1,0 +1,219 @@
+{
+  "schema": "forge-source-backed-robot-joints-v018",
+  "coordinate_frame": "ROS right-handed Z-up, metres, joint angles degrees",
+  "binding_status": "DATA_REFERENCE_ONLY_NOT_RIGGED_IN_GODOT",
+  "profiles": {
+    "abb_irb6700": {
+      "source_url": "https://github.com/ros-industrial/abb/blob/noetic-devel/abb_irb6700_support/urdf/irb6700_235_265_macro.xacro",
+      "joints": [
+        {
+          "name": "J1",
+          "origin_m": [
+            0,
+            0,
+            0.78
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "min_deg": -170,
+          "max_deg": 170,
+          "max_deg_s": 100
+        },
+        {
+          "name": "J2",
+          "origin_m": [
+            0.32,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min_deg": -65,
+          "max_deg": 85,
+          "max_deg_s": 90
+        },
+        {
+          "name": "J3",
+          "origin_m": [
+            0,
+            0,
+            1.135
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min_deg": -180,
+          "max_deg": 70,
+          "max_deg_s": 90
+        },
+        {
+          "name": "J4",
+          "origin_m": [
+            0,
+            0,
+            0.2
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "min_deg": -300,
+          "max_deg": 300,
+          "max_deg_s": 170
+        },
+        {
+          "name": "J5",
+          "origin_m": [
+            1.1825,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min_deg": -130,
+          "max_deg": 130,
+          "max_deg_s": 120
+        },
+        {
+          "name": "J6",
+          "origin_m": [
+            0.2,
+            0,
+            0
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "min_deg": -360,
+          "max_deg": 360,
+          "max_deg_s": 190
+        }
+      ],
+      "flange_offset_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    "yaskawa_gp225": {
+      "source_url": "https://github.com/ros-industrial/motoman/blob/kinetic-devel/motoman_gp225_support/urdf/gp225_macro.xacro",
+      "joints": [
+        {
+          "name": "S",
+          "origin_m": [
+            0,
+            0,
+            0.65
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "min_deg": -180,
+          "max_deg": 180,
+          "max_deg_s": 120
+        },
+        {
+          "name": "L",
+          "origin_m": [
+            0.325,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min_deg": -60,
+          "max_deg": 76,
+          "max_deg_s": 97
+        },
+        {
+          "name": "U",
+          "origin_m": [
+            0,
+            0,
+            1.15
+          ],
+          "axis": [
+            0,
+            -1,
+            0
+          ],
+          "min_deg": -86,
+          "max_deg": 90,
+          "max_deg_s": 115
+        },
+        {
+          "name": "R",
+          "origin_m": [
+            1.225,
+            0,
+            0.3
+          ],
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "min_deg": -360,
+          "max_deg": 360,
+          "max_deg_s": 145
+        },
+        {
+          "name": "B",
+          "origin_m": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            -1,
+            0
+          ],
+          "min_deg": -125,
+          "max_deg": 125,
+          "max_deg_s": 145
+        },
+        {
+          "name": "T",
+          "origin_m": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "min_deg": -360,
+          "max_deg": 360,
+          "max_deg_s": 220
+        }
+      ],
+      "flange_offset_m": [
+        0.25,
+        0,
+        0
+      ]
+    }
+  }
+}

@@ -1,0 +1,956 @@
+{
+  "schema": "forgetwin-classic-car-network-1",
+  "name": "FT Classic 1600 | Fictional production network",
+  "plants": [
+    {
+      "id": "engine",
+      "location": "Hannover",
+      "name": "Engine manufacturing",
+      "workers_per_shift": 12
+    },
+    {
+      "id": "gear",
+      "location": "Kassel",
+      "name": "Transmission manufacturing",
+      "workers_per_shift": 10
+    },
+    {
+      "id": "axle",
+      "location": "Braunschweig",
+      "name": "Axles and suspension",
+      "workers_per_shift": 10
+    },
+    {
+      "id": "press",
+      "location": "Wolfsburg",
+      "name": "Press shop",
+      "workers_per_shift": 10
+    },
+    {
+      "id": "body",
+      "location": "Wolfsburg",
+      "name": "Body-in-white",
+      "workers_per_shift": 14
+    },
+    {
+      "id": "paint",
+      "location": "Wolfsburg",
+      "name": "Paint shop",
+      "workers_per_shift": 10
+    },
+    {
+      "id": "assembly",
+      "location": "Wolfsburg",
+      "name": "Chassis & final assembly",
+      "workers_per_shift": 24
+    },
+    {
+      "id": "quality",
+      "location": "Wolfsburg",
+      "name": "Testing & dispatch",
+      "workers_per_shift": 12
+    },
+    {
+      "id": "port",
+      "location": "Emden",
+      "name": "Export terminal",
+      "workers_per_shift": 4
+    },
+    {
+      "id": "dealer_eu",
+      "location": "Regional distribution",
+      "name": "European PDI & delivery",
+      "workers_per_shift": 5
+    },
+    {
+      "id": "dealer_ex",
+      "location": "Overseas distribution",
+      "name": "Overseas PDI & delivery",
+      "workers_per_shift": 5
+    }
+  ],
+  "stages": [
+    {
+      "id": "E10",
+      "plant": "engine",
+      "name": "Crankcase machining",
+      "kind": "cnc",
+      "inputs": [
+        "castings"
+      ],
+      "output": "case",
+      "minutes": 24,
+      "machines": 3,
+      "workers": 1,
+      "kw": 22
+    },
+    {
+      "id": "E20",
+      "plant": "engine",
+      "name": "Rotating assembly & long block",
+      "kind": "bench",
+      "inputs": [
+        "case",
+        "engine_parts"
+      ],
+      "output": "longblock",
+      "minutes": 30,
+      "machines": 4,
+      "workers": 2,
+      "kw": 4
+    },
+    {
+      "id": "E30",
+      "plant": "engine",
+      "name": "Engine dress & test",
+      "kind": "test",
+      "inputs": [
+        "longblock"
+      ],
+      "output": "engines",
+      "minutes": 20,
+      "machines": 3,
+      "workers": 1,
+      "kw": 18
+    },
+    {
+      "id": "G10",
+      "plant": "gear",
+      "name": "Housing machining",
+      "kind": "cnc",
+      "inputs": [
+        "gear_castings"
+      ],
+      "output": "housing",
+      "minutes": 20,
+      "machines": 3,
+      "workers": 1,
+      "kw": 19
+    },
+    {
+      "id": "G20",
+      "plant": "gear",
+      "name": "Gear cutting & shaft set",
+      "kind": "lathe",
+      "inputs": [
+        "gear_steel"
+      ],
+      "output": "gearset",
+      "minutes": 30,
+      "machines": 4,
+      "workers": 1,
+      "kw": 17
+    },
+    {
+      "id": "G30",
+      "plant": "gear",
+      "name": "Transaxle assembly & test",
+      "kind": "bench",
+      "inputs": [
+        "housing",
+        "gearset",
+        "bearings"
+      ],
+      "output": "gearboxes",
+      "minutes": 26,
+      "machines": 4,
+      "workers": 2,
+      "kw": 7
+    },
+    {
+      "id": "A10",
+      "plant": "axle",
+      "name": "Beam fabrication & welding",
+      "kind": "weld",
+      "inputs": [
+        "axle_steel"
+      ],
+      "output": "beam",
+      "minutes": 18,
+      "machines": 3,
+      "workers": 1,
+      "kw": 21
+    },
+    {
+      "id": "A20",
+      "plant": "axle",
+      "name": "Axle & brake assembly",
+      "kind": "bench",
+      "inputs": [
+        "beam",
+        "brake_kit"
+      ],
+      "output": "axles",
+      "minutes": 25,
+      "machines": 4,
+      "workers": 2,
+      "kw": 5
+    },
+    {
+      "id": "P10",
+      "plant": "press",
+      "name": "Body panel stamping",
+      "kind": "press",
+      "inputs": [
+        "body_steel"
+      ],
+      "output": "panels",
+      "minutes": 10,
+      "machines": 2,
+      "workers": 2,
+      "kw": 90
+    },
+    {
+      "id": "P20",
+      "plant": "press",
+      "name": "Floorpan & tunnel forming",
+      "kind": "press",
+      "inputs": [
+        "pan_steel"
+      ],
+      "output": "pans",
+      "minutes": 12,
+      "machines": 2,
+      "workers": 2,
+      "kw": 85
+    },
+    {
+      "id": "B10",
+      "plant": "body",
+      "name": "Subassembly joining",
+      "kind": "weld",
+      "inputs": [
+        "panels_at_body"
+      ],
+      "output": "subshell",
+      "minutes": 24,
+      "machines": 3,
+      "workers": 1,
+      "kw": 25
+    },
+    {
+      "id": "B20",
+      "plant": "body",
+      "name": "Framing & body inspection",
+      "kind": "weld",
+      "inputs": [
+        "subshell"
+      ],
+      "output": "bare_shell",
+      "minutes": 26,
+      "machines": 4,
+      "workers": 2,
+      "kw": 28
+    },
+    {
+      "id": "T10",
+      "plant": "paint",
+      "name": "Pretreatment",
+      "kind": "tank",
+      "inputs": [
+        "bare_at_paint",
+        "paint_chem"
+      ],
+      "output": "prepared",
+      "minutes": 40,
+      "machines": 5,
+      "workers": 1,
+      "kw": 12
+    },
+    {
+      "id": "T20",
+      "plant": "paint",
+      "name": "Primer / topcoat application",
+      "kind": "paint",
+      "inputs": [
+        "prepared"
+      ],
+      "output": "coated",
+      "minutes": 22,
+      "machines": 3,
+      "workers": 1,
+      "kw": 30
+    },
+    {
+      "id": "T30",
+      "plant": "paint",
+      "name": "Curing oven dwell",
+      "kind": "oven",
+      "inputs": [
+        "coated"
+      ],
+      "output": "painted_shell",
+      "minutes": 90,
+      "machines": 12,
+      "workers": 0,
+      "kw": 15
+    },
+    {
+      "id": "C10",
+      "plant": "assembly",
+      "name": "Platform welding",
+      "kind": "weld",
+      "inputs": [
+        "pans_at_assembly"
+      ],
+      "output": "platform",
+      "minutes": 21,
+      "machines": 3,
+      "workers": 1,
+      "kw": 25
+    },
+    {
+      "id": "C20",
+      "plant": "assembly",
+      "name": "Rolling chassis & drivetrain",
+      "kind": "bench",
+      "inputs": [
+        "platform",
+        "engine_at_assembly",
+        "gearbox_at_assembly",
+        "axle_at_assembly",
+        "wheel_kit"
+      ],
+      "output": "rolling_chassis",
+      "minutes": 32,
+      "machines": 4,
+      "workers": 2,
+      "kw": 8
+    },
+    {
+      "id": "C30",
+      "plant": "assembly",
+      "name": "Body trim, wiring & glazing",
+      "kind": "bench",
+      "inputs": [
+        "paint_at_assembly",
+        "trim_kit"
+      ],
+      "output": "trimmed_shell",
+      "minutes": 35,
+      "machines": 5,
+      "workers": 2,
+      "kw": 5
+    },
+    {
+      "id": "C40",
+      "plant": "assembly",
+      "name": "Body-to-platform marriage",
+      "kind": "lift",
+      "inputs": [
+        "rolling_chassis",
+        "trimmed_shell"
+      ],
+      "output": "married",
+      "minutes": 18,
+      "machines": 3,
+      "workers": 2,
+      "kw": 8
+    },
+    {
+      "id": "C50",
+      "plant": "assembly",
+      "name": "Final assembly & fluids",
+      "kind": "bench",
+      "inputs": [
+        "married",
+        "final_kit"
+      ],
+      "output": "untested",
+      "minutes": 24,
+      "machines": 4,
+      "workers": 2,
+      "kw": 6
+    },
+    {
+      "id": "Q10",
+      "plant": "quality",
+      "name": "Rolling-road / leak inspection",
+      "kind": "test",
+      "inputs": [
+        "untested_at_quality"
+      ],
+      "output": "finished",
+      "minutes": 18,
+      "machines": 3,
+      "workers": 1,
+      "kw": 15
+    },
+    {
+      "id": "Q20",
+      "plant": "quality",
+      "name": "Quality rework",
+      "kind": "bench",
+      "inputs": [
+        "rework"
+      ],
+      "output": "repaired",
+      "minutes": 45,
+      "machines": 2,
+      "workers": 2,
+      "kw": 6
+    },
+    {
+      "id": "Q30",
+      "plant": "quality",
+      "name": "Retest",
+      "kind": "test",
+      "inputs": [
+        "repaired"
+      ],
+      "output": "finished",
+      "minutes": 15,
+      "machines": 1,
+      "workers": 1,
+      "kw": 15
+    },
+    {
+      "id": "D10",
+      "plant": "dealer_eu",
+      "name": "Pre-delivery inspection",
+      "kind": "bench",
+      "inputs": [
+        "eu_inbound"
+      ],
+      "output": "delivered_eu",
+      "minutes": 24,
+      "machines": 3,
+      "workers": 1,
+      "kw": 4
+    },
+    {
+      "id": "D20",
+      "plant": "dealer_ex",
+      "name": "Pre-delivery inspection",
+      "kind": "bench",
+      "inputs": [
+        "ex_inbound"
+      ],
+      "output": "delivered_ex",
+      "minutes": 24,
+      "machines": 3,
+      "workers": 1,
+      "kw": 4
+    }
+  ],
+  "routes": [
+    {
+      "id": "EG",
+      "source": "engines",
+      "destination": "engine_at_assembly",
+      "from_plant": "engine",
+      "to_plant": "assembly",
+      "mode": "truck",
+      "lead_min": 110,
+      "interval_min": 180,
+      "capacity": 30,
+      "fleet": 2,
+      "cost_eur": 185
+    },
+    {
+      "id": "GG",
+      "source": "gearboxes",
+      "destination": "gearbox_at_assembly",
+      "from_plant": "gear",
+      "to_plant": "assembly",
+      "mode": "truck",
+      "lead_min": 220,
+      "interval_min": 240,
+      "capacity": 40,
+      "fleet": 3,
+      "cost_eur": 300
+    },
+    {
+      "id": "AG",
+      "source": "axles",
+      "destination": "axle_at_assembly",
+      "from_plant": "axle",
+      "to_plant": "assembly",
+      "mode": "truck",
+      "lead_min": 80,
+      "interval_min": 180,
+      "capacity": 36,
+      "fleet": 2,
+      "cost_eur": 140
+    },
+    {
+      "id": "PB",
+      "source": "panels",
+      "destination": "panels_at_body",
+      "from_plant": "press",
+      "to_plant": "body",
+      "mode": "tugger",
+      "lead_min": 12,
+      "interval_min": 30,
+      "capacity": 8,
+      "fleet": 2,
+      "cost_eur": 14
+    },
+    {
+      "id": "PC",
+      "source": "pans",
+      "destination": "pans_at_assembly",
+      "from_plant": "press",
+      "to_plant": "assembly",
+      "mode": "tugger",
+      "lead_min": 15,
+      "interval_min": 30,
+      "capacity": 8,
+      "fleet": 2,
+      "cost_eur": 15
+    },
+    {
+      "id": "BT",
+      "source": "bare_shell",
+      "destination": "bare_at_paint",
+      "from_plant": "body",
+      "to_plant": "paint",
+      "mode": "carrier",
+      "lead_min": 15,
+      "interval_min": 30,
+      "capacity": 8,
+      "fleet": 2,
+      "cost_eur": 15
+    },
+    {
+      "id": "TA",
+      "source": "painted_shell",
+      "destination": "paint_at_assembly",
+      "from_plant": "paint",
+      "to_plant": "assembly",
+      "mode": "carrier",
+      "lead_min": 15,
+      "interval_min": 30,
+      "capacity": 8,
+      "fleet": 2,
+      "cost_eur": 15
+    },
+    {
+      "id": "AQ",
+      "source": "untested",
+      "destination": "untested_at_quality",
+      "from_plant": "assembly",
+      "to_plant": "quality",
+      "mode": "carrier",
+      "lead_min": 10,
+      "interval_min": 30,
+      "capacity": 8,
+      "fleet": 2,
+      "cost_eur": 12
+    },
+    {
+      "id": "EU",
+      "source": "finished",
+      "destination": "eu_inbound",
+      "from_plant": "quality",
+      "to_plant": "dealer_eu",
+      "mode": "car carrier",
+      "lead_min": 480,
+      "interval_min": 360,
+      "capacity": 18,
+      "fleet": 4,
+      "cost_eur": 650
+    },
+    {
+      "id": "PE",
+      "source": "finished",
+      "destination": "port_stock",
+      "from_plant": "quality",
+      "to_plant": "port",
+      "mode": "rail",
+      "lead_min": 420,
+      "interval_min": 720,
+      "capacity": 32,
+      "fleet": 2,
+      "cost_eur": 1250
+    },
+    {
+      "id": "EX",
+      "source": "port_stock",
+      "destination": "ex_inbound",
+      "from_plant": "port",
+      "to_plant": "dealer_ex",
+      "mode": "RoRo",
+      "lead_min": 10080,
+      "interval_min": 1440,
+      "capacity": 40,
+      "fleet": 8,
+      "cost_eur": 5400
+    }
+  ],
+  "buffers": {
+    "castings": {
+      "plant": "engine",
+      "capacity": 220,
+      "unit": "component kit"
+    },
+    "engine_parts": {
+      "plant": "engine",
+      "capacity": 220,
+      "unit": "component kit"
+    },
+    "gear_castings": {
+      "plant": "gear",
+      "capacity": 220,
+      "unit": "component kit"
+    },
+    "gear_steel": {
+      "plant": "gear",
+      "capacity": 220,
+      "unit": "component kit"
+    },
+    "bearings": {
+      "plant": "gear",
+      "capacity": 220,
+      "unit": "component kit"
+    },
+    "axle_steel": {
+      "plant": "axle",
+      "capacity": 220,
+      "unit": "component kit"
+    },
+    "brake_kit": {
+      "plant": "axle",
+      "capacity": 220,
+      "unit": "component kit"
+    },
+    "body_steel": {
+      "plant": "press",
+      "capacity": 220,
+      "unit": "component kit"
+    },
+    "pan_steel": {
+      "plant": "press",
+      "capacity": 220,
+      "unit": "component kit"
+    },
+    "paint_chem": {
+      "plant": "paint",
+      "capacity": 220,
+      "unit": "component kit"
+    },
+    "wheel_kit": {
+      "plant": "assembly",
+      "capacity": 220,
+      "unit": "component kit"
+    },
+    "trim_kit": {
+      "plant": "assembly",
+      "capacity": 220,
+      "unit": "component kit"
+    },
+    "final_kit": {
+      "plant": "assembly",
+      "capacity": 220,
+      "unit": "component kit"
+    },
+    "case": {
+      "plant": "engine",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "longblock": {
+      "plant": "engine",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "engines": {
+      "plant": "engine",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "housing": {
+      "plant": "gear",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "gearset": {
+      "plant": "gear",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "gearboxes": {
+      "plant": "gear",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "beam": {
+      "plant": "axle",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "axles": {
+      "plant": "axle",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "panels": {
+      "plant": "press",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "pans": {
+      "plant": "press",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "subshell": {
+      "plant": "body",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "bare_shell": {
+      "plant": "body",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "prepared": {
+      "plant": "paint",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "coated": {
+      "plant": "paint",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "painted_shell": {
+      "plant": "paint",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "platform": {
+      "plant": "assembly",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "rolling_chassis": {
+      "plant": "assembly",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "trimmed_shell": {
+      "plant": "assembly",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "married": {
+      "plant": "assembly",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "untested": {
+      "plant": "assembly",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "finished": {
+      "plant": "quality",
+      "capacity": 100,
+      "unit": "vehicle"
+    },
+    "repaired": {
+      "plant": "quality",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "delivered_eu": {
+      "plant": "dealer_eu",
+      "capacity": 60,
+      "unit": "vehicle"
+    },
+    "delivered_ex": {
+      "plant": "dealer_ex",
+      "capacity": 60,
+      "unit": "vehicle"
+    },
+    "engine_at_assembly": {
+      "plant": "assembly",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "gearbox_at_assembly": {
+      "plant": "assembly",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "axle_at_assembly": {
+      "plant": "assembly",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "panels_at_body": {
+      "plant": "body",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "pans_at_assembly": {
+      "plant": "assembly",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "bare_at_paint": {
+      "plant": "paint",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "paint_at_assembly": {
+      "plant": "assembly",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "untested_at_quality": {
+      "plant": "quality",
+      "capacity": 60,
+      "unit": "component kit"
+    },
+    "eu_inbound": {
+      "plant": "dealer_eu",
+      "capacity": 100,
+      "unit": "vehicle"
+    },
+    "port_stock": {
+      "plant": "port",
+      "capacity": 100,
+      "unit": "vehicle"
+    },
+    "ex_inbound": {
+      "plant": "dealer_ex",
+      "capacity": 100,
+      "unit": "vehicle"
+    },
+    "rework": {
+      "plant": "quality",
+      "capacity": 60,
+      "unit": "component kit"
+    }
+  },
+  "suppliers": [
+    {
+      "buffer": "castings",
+      "supplier": "Foundry",
+      "plant": "engine",
+      "lead_h": 30,
+      "cost_eur": 225
+    },
+    {
+      "buffer": "engine_parts",
+      "supplier": "Precision powertrain supplier",
+      "plant": "engine",
+      "lead_h": 42,
+      "cost_eur": 380
+    },
+    {
+      "buffer": "gear_castings",
+      "supplier": "Foundry",
+      "plant": "gear",
+      "lead_h": 30,
+      "cost_eur": 95
+    },
+    {
+      "buffer": "gear_steel",
+      "supplier": "Steel & forgings",
+      "plant": "gear",
+      "lead_h": 36,
+      "cost_eur": 105
+    },
+    {
+      "buffer": "bearings",
+      "supplier": "Bearing supplier",
+      "plant": "gear",
+      "lead_h": 36,
+      "cost_eur": 75
+    },
+    {
+      "buffer": "axle_steel",
+      "supplier": "Steel & forgings",
+      "plant": "axle",
+      "lead_h": 30,
+      "cost_eur": 88
+    },
+    {
+      "buffer": "brake_kit",
+      "supplier": "Brake supplier",
+      "plant": "axle",
+      "lead_h": 42,
+      "cost_eur": 135
+    },
+    {
+      "buffer": "body_steel",
+      "supplier": "Steel service centre",
+      "plant": "press",
+      "lead_h": 36,
+      "cost_eur": 310
+    },
+    {
+      "buffer": "pan_steel",
+      "supplier": "Steel service centre",
+      "plant": "press",
+      "lead_h": 36,
+      "cost_eur": 160
+    },
+    {
+      "buffer": "paint_chem",
+      "supplier": "Coatings supplier",
+      "plant": "paint",
+      "lead_h": 24,
+      "cost_eur": 125
+    },
+    {
+      "buffer": "wheel_kit",
+      "supplier": "Wheel and tyre supplier",
+      "plant": "assembly",
+      "lead_h": 30,
+      "cost_eur": 220
+    },
+    {
+      "buffer": "trim_kit",
+      "supplier": "Glass / electrical / trim suppliers",
+      "plant": "assembly",
+      "lead_h": 48,
+      "cost_eur": 395
+    },
+    {
+      "buffer": "final_kit",
+      "supplier": "Fasteners / fluids / exterior supplier",
+      "plant": "assembly",
+      "lead_h": 24,
+      "cost_eur": 145
+    }
+  ],
+  "config": {
+    "schema": "forgetwin-classic-car-network-1",
+    "days": 21,
+    "demand_per_day": 64,
+    "export_pct": 25,
+    "seed": 42,
+    "shift_hours": 16,
+    "initial_kits": 72,
+    "reorder_point": 90,
+    "reorder_target": 180,
+    "buffer_multiplier": 1.0,
+    "labor_multiplier": 1.0,
+    "cycle_multiplier": {},
+    "route_multiplier": {},
+    "outages": [],
+    "quality_fail_pct": 4.0,
+    "retest_fail_pct": 10.0,
+    "engine_scrap_pct": 1.0,
+    "electricity_eur_kwh": 0.19,
+    "labor_eur_hour": 35.0,
+    "planning_mode": "demand",
+    "finished_target": 24
+  },
+  "units": {
+    "time": "minute",
+    "materials": "integer kits / assemblies",
+    "cost": "EUR",
+    "geometry": "m"
+  },
+  "limits": [
+    "Fictional modernised Beetle-inspired architecture. No actual VW production figures.",
+    "One kit per required input; not an exploded engineering BOM or mass balance.",
+    "Assumed resources, cycle times, quality probabilities and transport lead times. No physical control.",
+    "Demand mode authorises marriage against released orders plus target stock; preceding processes are push-to-buffer. Reorder-point procurement, not full time-phased MRP."
+  ]
+}

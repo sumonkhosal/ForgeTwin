@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ForgeTwin | Robot Manufacturing v0.32</title><link rel="stylesheet" href="/robot_manufacturing_v032.css"><link rel="stylesheet" href="/navigation_v050.css"><link rel="stylesheet" href="/industrial_theme_v066.css">
+</head>
+<body>
+<div class="app">
+<header class="top"><div class="identity"><div class="logo">F<span>◈</span></div><div><strong>FORGETWIN <em>ROBOT MANUFACTURING</em></strong><small>CAM → ROBOT • WORKPIECE FRAMES • 6D IK • PLACEMENT STUDIES · v0.32</small></div></div><nav><a href="/manufacturing">CAM Studio</a><a href="/robot-studio">Robot Studio</a><a href="/external-axis-studio">External Axes</a><a href="/gantry-optimizer">Gantry Optimizer</a><a href="/workbench">Workbench</a><span class="offline">● LOCAL SIMULATION</span></nav></header>
+<div class="ribbon"><div class="actionGroup"><small>WORKFLOW</small><div><button id="demo" class="primary">▣ Demo setup</button><label class="fakeButton">↥ Import CAM JSON<input id="import" type="file" accept=".json,application/json"></label><button id="run">▶ Compare placements</button><button id="export" disabled>⇩ Evidence JSON</button></div></div><div class="actionGroup"><small>SCENE</small><div><button id="fixture">▤ Add test fixture</button><button id="orbitReset">⊞ Reset view</button><button id="pathToggle">◉ Path overlay</button></div></div><div class="ribbonNote">SIMULATION-ONLY • NOT A CNC OR ROBOT CONTROLLER • NO POSTPROCESSING</div></div>
+<div class="mainGrid">
+ <aside class="sidebar">
+  <section class="paneHead"><small>PROGRAM SOURCE</small><strong>CAM Operation Navigator</strong><span id="sourceTag" class="quietTag">DEMO</span></section>
+  <div class="sourceInfo"><div><small>Source SHA-256</small><code id="sha">Rebuild required</code></div><div><small>Stock / setup</small><strong id="stock">—</strong></div><div><small>Motion segments</small><strong id="segments">—</strong></div></div>
+  <div class="treeTitle">▾ OPERATIONS <span id="opCount">0</span></div><div id="opTree" class="tree"><p class="muted">Load a reviewed CAM job to inspect operations.</p></div>
+  <div class="workflow"><small>WORKFLOW GATES</small><label class="check"><input type="checkbox" id="review"><span>I reviewed CAM geometry, stock coordinates, orientation, tools and fixtures for this simulation study.</span></label><div id="reviewHint">CAM coordinates are not robot commands.</div></div>
+  <div class="scope"><b>Not included</b><p>Robot milling force, deflection, torque, spindle process, true external-axis synchronization, calibrated OEM geometry or robot postprocessors.</p></div>
+ </aside>
+ <main class="center">
+  <div class="sceneTop"><div><small>MANUFACTURING / SETUP_1 / ROBOT CELL</small><strong id="sceneTitle">CAM toolpath + UR-class robot</strong></div><span id="statusBadge" class="resultPill">NO STUDY</span></div>
+  <div class="sceneWrap"><canvas id="view" aria-label="Interactive robot manufacturing path viewport"></canvas><div class="sceneLegend"><span><i class="legendCut"></i> Cut motion</span><span><i class="legendRapid"></i> Rapid</span><span><i class="legendRobot"></i> Robot links</span><span><i class="legendFixture"></i> Fixture</span></div><div class="sceneWatermark">KINEMATIC PROXY ONLY<br>DRAG TO ORBIT · SCROLL TO ZOOM</div></div>
+  <div class="player"><button id="back">|◀</button><button id="play">▶</button><button id="ahead">▶|</button><label>TOOLPATH &amp; JOINT PREVIEW <input id="scrub" type="range" min="0" max="1000" value="0"></label><span id="timecode">0.00 / 0.00 s</span><select id="speed"><option value="1">1×</option><option value="3">3×</option><option value="8">8×</option></select></div>
+  <div class="dashboard"><div class="metric"><small>CAM EST. CYCLE</small><strong id="camTime">—</strong><span>Not robot time</span></div><div class="metric"><small>SELECTED ROBOT MODEL TIME</small><strong id="robotTime">—</strong><span>Assumed speed bounds + changes</span></div><div class="metric"><small>6D IK TARGETS</small><strong id="ikStat">—</strong><span>Sampled / required</span></div><div class="metric"><small>PROXY CONTACT STATES</small><strong id="contactStat">—</strong><span>Not continuous detection</span></div></div>
+  <div class="results"><div class="panelTitle"><div><small>ROBOT PLACEMENT STUDY</small><h2>Candidate placements and evidence</h2></div><span>Offsets are static, not moving rail paths</span></div><div class="tableScroll"><table><thead><tr><th>Rail X offset</th><th>6D IK</th><th>Screened status</th><th>Estimated time</th><th>Contacts</th><th>Minimum clearance</th><th>Inspect</th></tr></thead><tbody id="placementRows"><tr><td colspan="7">Run a simulation study to compare placements.</td></tr></tbody></table></div><div id="evidence" class="evidence">No geometry/collision evidence calculated.</div></div>
+ </main>
+ <aside class="inspector"><section class="paneHead"><small>STUDY PROPERTIES</small><strong>CAM → Robot Mapping</strong><span class="quietTag">mm → m</span></section>
+ <div class="fields"><label>Robot family<select id="model"><option value="ur10e">UR10e-class DH</option><option value="ur5e">UR5e-class DH</option><option value="ur16e">UR16e-class DH</option></select></label>
+ <div class="sectionLabel">WORKPIECE POSITION (WORLD m)</div><div class="triple"><label>X<input id="workX" type="number" step=".01"></label><label>Y<input id="workY" type="number" step=".01"></label><label>Z<input id="workZ" type="number" step=".01"></label></div>
+ <div class="sectionLabel">TOOL ORIENTATION (WORLD degrees)</div><div class="triple"><label>Rx<input id="rx" type="number" step="1"></label><label>Ry<input id="ry" type="number" step="1"></label><label>Rz<input id="rz" type="number" step="1"></label></div>
+ <label>Static rail placements (m, comma separated)<input id="positions" type="text" spellcheck="false" value="0, 0.10, -0.10"></label>
+ <div class="twoCol"><label>IK sample max (mm)<input id="sampleStep" type="number" min="10" max="65" step="5" value="30"></label><label>Feed scale<input id="feedScale" type="number" min="0.1" max="2" step=".1" value="1"></label></div>
+ <div class="twoCol"><label>Robot rapid (mm/min)<input id="rapid" type="number" min="100" max="12000" step="100" value="6500"></label><label>Joint speed (rad/s)<input id="jointSpeed" type="number" min=".1" max="2.5" step=".1" value="1.1"></label></div>
+ <label>Assumed tool-change duration (s)<input id="toolChange" type="number" min="0" max="180" step="1" value="14"></label>
+ <div class="sectionLabel">SCENE CHECKS</div><div id="sceneDetails" class="sceneDetails">No fixture geometry declared.</div>
+ <button id="saveConfig" class="primary block">▶ Run current study</button>
+ <div id="message" role="status" class="message">Load the demo, review your setup, and run a simulation study.</div>
+ </div>
+ </aside>
+</div>
+<div class="foot">FORGETWIN v0.32 • NO DIRECT CONTROLLER CONNECTIVITY • SIMULATION EVIDENCE ONLY • sampled IK may fail or miss collisions • never approve a physical process from these results.</div>
+</div><script src="/robot_manufacturing_v032.js"></script><script src="/navigation_v050.js" defer></script><script src="/industrial_interaction_v066.js"></script></body></html>

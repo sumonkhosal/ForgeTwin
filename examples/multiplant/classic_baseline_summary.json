@@ -1,0 +1,557 @@
+{
+  "config": {
+    "schema": "forgetwin-classic-car-network-1",
+    "days": 21,
+    "demand_per_day": 64,
+    "export_pct": 25,
+    "seed": 42,
+    "shift_hours": 16,
+    "initial_kits": 72,
+    "reorder_point": 90,
+    "reorder_target": 180,
+    "buffer_multiplier": 1.0,
+    "labor_multiplier": 1.0,
+    "cycle_multiplier": {},
+    "route_multiplier": {},
+    "outages": [],
+    "quality_fail_pct": 4.0,
+    "retest_fail_pct": 10.0,
+    "engine_scrap_pct": 1.0,
+    "electricity_eur_kwh": 0.19,
+    "labor_eur_hour": 35.0,
+    "planning_mode": "demand",
+    "finished_target": 24
+  },
+  "fingerprint": "79b93f03bae21d44c6f34ebcdd56f0f0116d63b0e27049ab61873bd99797ddfd",
+  "summary": {
+    "ordered": 1344,
+    "delivered": 785,
+    "backlog": 559,
+    "unallocated": 373,
+    "allocated_in_flight": 186,
+    "made": 1036,
+    "scrap": 12,
+    "rework": 31,
+    "mean_delivered_lead_h": 116.5263694267516,
+    "energy_kwh": 204358.149999999,
+    "busy_labor_h": 14291.166666666666,
+    "cost": {
+      "purchased_eur": 2950811,
+      "transport_eur": 182567,
+      "opening_stock_eur": 176976,
+      "labor_eur": 500190.8333333333,
+      "energy_eur": 38828.04849999981,
+      "total_modeled_eur": 3849372.8818333335
+    },
+    "identity_balance_errors": {},
+    "token_balance": {
+      "created": 42045,
+      "consumed": 39081,
+      "live": 2964
+    },
+    "orders_by_channel": {
+      "EU": 1008,
+      "PE": 336
+    },
+    "delivered_by_channel": {
+      "EU": 662,
+      "PE": 123
+    }
+  },
+  "stage_metrics": [
+    {
+      "id": "E10",
+      "plant": "engine",
+      "busy_machine_min": 28464,
+      "staff_min": 28464,
+      "energy_kwh": 10436.800000000841,
+      "shift_machine_min": 30893,
+      "started": 1186,
+      "completed": 1186,
+      "labor_machine_min": 11924,
+      "starved_machine_min": 1415,
+      "blocked_machine_min": 18024,
+      "utilization_pct": 31.375661375661377,
+      "available_capacity_pct": 47.57718087151286
+    },
+    {
+      "id": "E20",
+      "plant": "engine",
+      "busy_machine_min": 33960,
+      "staff_min": 67920,
+      "energy_kwh": 2264.0000000000086,
+      "shift_machine_min": 41596,
+      "starved_machine_min": 44792,
+      "started": 1132,
+      "completed": 1132,
+      "labor_machine_min": 612,
+      "utilization_pct": 28.075396825396826,
+      "available_capacity_pct": 42.79018194647447
+    },
+    {
+      "id": "E30",
+      "plant": "engine",
+      "busy_machine_min": 22640,
+      "staff_min": 22640,
+      "energy_kwh": 6792.000000000007,
+      "shift_machine_min": 31237,
+      "starved_machine_min": 34347,
+      "started": 1132,
+      "completed": 1132,
+      "labor_machine_min": 2496,
+      "utilization_pct": 24.955908289241624,
+      "available_capacity_pct": 38.06129482373115
+    },
+    {
+      "id": "G10",
+      "plant": "gear",
+      "busy_machine_min": 24160,
+      "staff_min": 24160,
+      "energy_kwh": 7650.666666666089,
+      "shift_machine_min": 31014,
+      "started": 1208,
+      "completed": 1208,
+      "labor_machine_min": 19761,
+      "starved_machine_min": 2004,
+      "blocked_machine_min": 13781,
+      "utilization_pct": 26.631393298059965,
+      "available_capacity_pct": 40.4649448966603
+    },
+    {
+      "id": "G20",
+      "plant": "gear",
+      "busy_machine_min": 36540,
+      "staff_min": 36540,
+      "energy_kwh": 10352.99999999995,
+      "shift_machine_min": 42104,
+      "started": 1218,
+      "completed": 1218,
+      "labor_machine_min": 10792,
+      "starved_machine_min": 23820,
+      "blocked_machine_min": 7704,
+      "utilization_pct": 30.208333333333332,
+      "available_capacity_pct": 46.3376280815664
+    },
+    {
+      "id": "G30",
+      "plant": "gear",
+      "busy_machine_min": 30238,
+      "staff_min": 60476,
+      "energy_kwh": 3527.7666666666787,
+      "shift_machine_min": 42193,
+      "starved_machine_min": 20522,
+      "started": 1163,
+      "labor_machine_min": 7581,
+      "completed": 1163,
+      "blocked_machine_min": 20426,
+      "utilization_pct": 24.99834656084656,
+      "available_capacity_pct": 38.38917313087968
+    },
+    {
+      "id": "A10",
+      "plant": "axle",
+      "busy_machine_min": 21816,
+      "staff_min": 21816,
+      "energy_kwh": 7635.599999999496,
+      "shift_machine_min": 31058,
+      "started": 1212,
+      "completed": 1212,
+      "labor_machine_min": 6635,
+      "starved_machine_min": 3774,
+      "blocked_machine_min": 27437,
+      "utilization_pct": 24.047619047619047,
+      "available_capacity_pct": 36.56598840132748
+    },
+    {
+      "id": "A20",
+      "plant": "axle",
+      "busy_machine_min": 28800,
+      "staff_min": 57600,
+      "energy_kwh": 2399.999999999999,
+      "shift_machine_min": 41976,
+      "starved_machine_min": 48650,
+      "started": 1152,
+      "labor_machine_min": 254,
+      "completed": 1152,
+      "blocked_machine_min": 1280,
+      "utilization_pct": 23.80952380952381,
+      "available_capacity_pct": 36.46308113035551
+    },
+    {
+      "id": "P10",
+      "plant": "press",
+      "busy_machine_min": 15600,
+      "staff_min": 31200,
+      "energy_kwh": 23400.0,
+      "shift_machine_min": 20394,
+      "started": 1560,
+      "completed": 1560,
+      "starved_machine_min": 23524,
+      "blocked_machine_min": 962,
+      "utilization_pct": 25.793650793650794,
+      "available_capacity_pct": 38.91632989073492
+    },
+    {
+      "id": "P20",
+      "plant": "press",
+      "busy_machine_min": 14100,
+      "staff_min": 28200,
+      "energy_kwh": 19975.00000000025,
+      "shift_machine_min": 20524,
+      "started": 1175,
+      "completed": 1175,
+      "starved_machine_min": 13624,
+      "blocked_machine_min": 12232,
+      "utilization_pct": 23.313492063492063,
+      "available_capacity_pct": 35.28881769946942
+    },
+    {
+      "id": "B10",
+      "plant": "body",
+      "busy_machine_min": 35088,
+      "staff_min": 35088,
+      "energy_kwh": 14619.999999999998,
+      "shift_machine_min": 31091,
+      "starved_machine_min": 17904,
+      "started": 1462,
+      "completed": 1462,
+      "blocked_machine_min": 6637,
+      "utilization_pct": 38.67724867724868,
+      "available_capacity_pct": 58.84385114625434
+    },
+    {
+      "id": "B20",
+      "plant": "body",
+      "busy_machine_min": 36504,
+      "staff_min": 73008,
+      "energy_kwh": 17035.199999998782,
+      "shift_machine_min": 42076,
+      "starved_machine_min": 27632,
+      "started": 1404,
+      "completed": 1404,
+      "blocked_machine_min": 14748,
+      "utilization_pct": 30.178571428571427,
+      "available_capacity_pct": 46.27554383651945
+    },
+    {
+      "id": "T10",
+      "plant": "paint",
+      "busy_machine_min": 51360,
+      "staff_min": 51360,
+      "energy_kwh": 10272.00000000005,
+      "shift_machine_min": 53384,
+      "starved_machine_min": 22498,
+      "started": 1284,
+      "completed": 1284,
+      "blocked_machine_min": 23958,
+      "utilization_pct": 33.96825396825397,
+      "available_capacity_pct": 52.5067473623947
+    },
+    {
+      "id": "T20",
+      "plant": "paint",
+      "busy_machine_min": 27082,
+      "staff_min": 27082,
+      "energy_kwh": 13541.0,
+      "shift_machine_min": 31258,
+      "starved_machine_min": 11280,
+      "started": 1231,
+      "completed": 1231,
+      "blocked_machine_min": 21100,
+      "utilization_pct": 29.852292768959437,
+      "available_capacity_pct": 45.54505398405704
+    },
+    {
+      "id": "T30",
+      "plant": "paint",
+      "busy_machine_min": 105750,
+      "staff_min": 0,
+      "energy_kwh": 26437.5,
+      "starved_machine_min": 84896,
+      "started": 1175,
+      "completed": 1175,
+      "blocked_machine_min": 172234,
+      "utilization_pct": 29.14186507936508,
+      "available_capacity_pct": 29.14186507936508
+    },
+    {
+      "id": "C10",
+      "plant": "assembly",
+      "busy_machine_min": 22197,
+      "staff_min": 22197,
+      "energy_kwh": 9248.74999999997,
+      "shift_machine_min": 31376,
+      "starved_machine_min": 3299,
+      "started": 1057,
+      "completed": 1057,
+      "blocked_machine_min": 18799,
+      "labor_machine_min": 15049,
+      "utilization_pct": 24.46759259259259,
+      "available_capacity_pct": 37.40394985171205
+    },
+    {
+      "id": "C20",
+      "plant": "assembly",
+      "busy_machine_min": 33664,
+      "staff_min": 67328,
+      "energy_kwh": 4488.533333333301,
+      "shift_machine_min": 42605,
+      "starved_machine_min": 19994,
+      "started": 1052,
+      "completed": 1052,
+      "labor_machine_min": 11153,
+      "blocked_machine_min": 13544,
+      "utilization_pct": 27.83068783068783,
+      "available_capacity_pct": 42.96343564545977
+    },
+    {
+      "id": "C30",
+      "plant": "assembly",
+      "busy_machine_min": 36925,
+      "staff_min": 73850,
+      "energy_kwh": 3077.083333333314,
+      "shift_machine_min": 53229,
+      "starved_machine_min": 56211,
+      "started": 1055,
+      "completed": 1055,
+      "labor_machine_min": 4835,
+      "utilization_pct": 24.421296296296298,
+      "available_capacity_pct": 37.68972451031428
+    },
+    {
+      "id": "C40",
+      "plant": "assembly",
+      "busy_machine_min": 18864,
+      "staff_min": 37728,
+      "energy_kwh": 2515.200000000177,
+      "shift_machine_min": 31181,
+      "starved_machine_min": 35439,
+      "started": 1048,
+      "completed": 1048,
+      "labor_machine_min": 5236,
+      "utilization_pct": 20.793650793650794,
+      "available_capacity_pct": 31.6834343875443
+    },
+    {
+      "id": "C50",
+      "plant": "assembly",
+      "busy_machine_min": 25008,
+      "staff_min": 50016,
+      "energy_kwh": 2500.800000000071,
+      "shift_machine_min": 42115,
+      "starved_machine_min": 46021,
+      "started": 1042,
+      "completed": 1042,
+      "labor_machine_min": 7816,
+      "utilization_pct": 20.674603174603174,
+      "available_capacity_pct": 31.717927579427993
+    },
+    {
+      "id": "Q10",
+      "plant": "quality",
+      "busy_machine_min": 18702,
+      "staff_min": 18702,
+      "energy_kwh": 4675.5,
+      "shift_machine_min": 31065,
+      "starved_machine_min": 40953,
+      "started": 1039,
+      "completed": 1039,
+      "utilization_pct": 20.615079365079364,
+      "available_capacity_pct": 31.3502640181041
+    },
+    {
+      "id": "Q20",
+      "plant": "quality",
+      "busy_machine_min": 1395,
+      "staff_min": 2790,
+      "energy_kwh": 139.49999999999864,
+      "shift_machine_min": 22008,
+      "starved_machine_min": 37077,
+      "started": 31,
+      "completed": 31,
+      "utilization_pct": 2.306547619047619,
+      "available_capacity_pct": 3.626013724266999
+    },
+    {
+      "id": "Q30",
+      "plant": "quality",
+      "busy_machine_min": 465,
+      "staff_min": 465,
+      "energy_kwh": 116.25,
+      "shift_machine_min": 10374,
+      "starved_machine_min": 19401,
+      "started": 31,
+      "completed": 31,
+      "utilization_pct": 1.5376984126984128,
+      "available_capacity_pct": 2.340682573240713
+    },
+    {
+      "id": "D10",
+      "plant": "dealer_eu",
+      "busy_machine_min": 15888,
+      "staff_min": 15888,
+      "energy_kwh": 1059.2000000000173,
+      "shift_machine_min": 30723,
+      "starved_machine_min": 44109,
+      "started": 662,
+      "completed": 662,
+      "utilization_pct": 17.513227513227513,
+      "available_capacity_pct": 26.48132406620331
+    },
+    {
+      "id": "D20",
+      "plant": "dealer_ex",
+      "busy_machine_min": 2952,
+      "staff_min": 2952,
+      "energy_kwh": 196.79999999999998,
+      "shift_machine_min": 31689,
+      "starved_machine_min": 56079,
+      "started": 123,
+      "completed": 123,
+      "utilization_pct": 3.253968253968254,
+      "available_capacity_pct": 5.0007623113279465
+    }
+  ],
+  "route_metrics": {
+    "EG": {
+      "fleet_busy_min": 14480,
+      "departures": 66,
+      "units_dispatched": 1110,
+      "units_arrived": 1110
+    },
+    "GG": {
+      "fleet_busy_min": 28400,
+      "departures": 65,
+      "units_dispatched": 1103,
+      "units_arrived": 1103
+    },
+    "AG": {
+      "fleet_busy_min": 10400,
+      "departures": 65,
+      "units_dispatched": 1110,
+      "units_arrived": 1110
+    },
+    "PB": {
+      "fleet_busy_min": 6912,
+      "departures": 288,
+      "units_dispatched": 1522,
+      "units_arrived": 1522
+    },
+    "PC": {
+      "fleet_busy_min": 8580,
+      "departures": 286,
+      "units_dispatched": 1117,
+      "units_arrived": 1117
+    },
+    "BT": {
+      "fleet_busy_min": 10710,
+      "departures": 357,
+      "units_dispatched": 1344,
+      "units_arrived": 1344
+    },
+    "TA": {
+      "fleet_busy_min": 8580,
+      "departures": 286,
+      "units_dispatched": 1115,
+      "units_arrived": 1115
+    },
+    "AQ": {
+      "fleet_busy_min": 5900,
+      "departures": 295,
+      "units_dispatched": 1042,
+      "units_arrived": 1042
+    },
+    "EU": {
+      "fleet_busy_min": 40440,
+      "departures": 43,
+      "units_dispatched": 683,
+      "units_arrived": 665
+    },
+    "PE": {
+      "fleet_busy_min": 18360,
+      "departures": 22,
+      "units_dispatched": 288,
+      "units_arrived": 288
+    },
+    "EX": {
+      "fleet_busy_min": 168480,
+      "departures": 12,
+      "units_dispatched": 223,
+      "units_arrived": 123,
+      "fleet_missed": 5
+    }
+  },
+  "handling_metrics": {
+    "engine": {
+      "carrier_busy_min": 13764,
+      "moves": 3441,
+      "queue_min": 5400
+    },
+    "gear": {
+      "carrier_busy_min": 14356,
+      "moves": 3589,
+      "queue_min": 4206
+    },
+    "axle": {
+      "carrier_busy_min": 9456,
+      "moves": 2364,
+      "queue_min": 3999
+    },
+    "press": {
+      "carrier_busy_min": 10940,
+      "moves": 2735,
+      "queue_min": 1138
+    },
+    "body": {
+      "carrier_busy_min": 17196,
+      "moves": 2866,
+      "queue_min": 4848
+    },
+    "paint": {
+      "carrier_busy_min": 22018,
+      "moves": 3670,
+      "queue_min": 119888
+    },
+    "assembly": {
+      "carrier_busy_min": 31524,
+      "moves": 5254,
+      "queue_min": 4458
+    },
+    "quality": {
+      "carrier_busy_min": 4392,
+      "moves": 1098,
+      "queue_min": 471
+    },
+    "port": {
+      "carrier_busy_min": 0
+    },
+    "dealer_eu": {
+      "carrier_busy_min": 0
+    },
+    "dealer_ex": {
+      "carrier_busy_min": 0
+    }
+  },
+  "event_counts": {
+    "purchase": 135,
+    "order": 21,
+    "departure": 1785,
+    "arrival": 1912,
+    "rework": 31,
+    "delivery": 785,
+    "scrap": 12
+  },
+  "jobs": 25834,
+  "shipments": 1785,
+  "local_moves": 25017,
+  "tokens": 42045,
+  "limitations": [
+    "Fictional modernised Beetle-inspired architecture. No actual VW production figures.",
+    "One kit per required input; not an exploded engineering BOM or mass balance.",
+    "Assumed resources, cycle times, quality probabilities and transport lead times. No physical control.",
+    "Demand mode authorises marriage against released orders plus target stock; preceding processes are push-to-buffer. Reorder-point procurement, not full time-phased MRP.",
+    "Stock conservation is identity/kit accounting, not kg mass conservation.",
+    "Deterministic calendar and transport timetable; non-preemptive shifts, planned outages and assumed quality draws. Local shared carriers use fixed move durations; no traffic or physical routing solver.",
+    "Costs are period commitments and active machine energy/labor only, not actual vehicle unit cost."
+  ]
+}
